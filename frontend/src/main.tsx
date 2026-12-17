@@ -129,7 +129,7 @@ function App() {
                     underline="never"
                     c={githubHovered ? "lightgray" : "grey"}
                   >
-                    This project is an open-source fork for Triumvirate
+                    This project is an open-source fork for WoW: Forever
                   </Anchor>
                 </Group>
                 <Group gap="xs" mx="lg" ref={discordRef}>

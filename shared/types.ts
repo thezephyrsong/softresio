@@ -184,7 +184,7 @@ export interface Boss {
   name: string
 }
 
-export type GameServer = "triumvirate" // | "turtlewow" | "epoch" (temporarily disabled, no instance data)
+export type GameServer = "forever"
 
 export interface Instance {
   id: number

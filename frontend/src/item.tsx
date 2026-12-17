@@ -90,7 +90,7 @@ export const ItemNameAndIcon = (
           onClick={(e) => {
             if (allowImageClick) {
               globalThis.open(
-                `https://wotlkdb.com/?item=${item.id}`,
+                `https://www.wowhead.com/forever/item=${item.id}`,
               )
               e.stopPropagation()
             }

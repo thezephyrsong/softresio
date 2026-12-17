@@ -63,9 +63,9 @@ export const CreateRaid = (
   const [selectedServer, setSelectedServer] = useState<GameServer | null>(
     () => {
       const saved = localStorage.getItem("selectedServer")
-      // Only one server (triumvirate) right now, so default straight to it
+      // Only one game version, so default straight to it
       // instead of making the user pick it manually.
-      return saved === "triumvirate" ? saved : "triumvirate"
+      return saved === "forever" ? saved : "forever"
     },
   )
 
