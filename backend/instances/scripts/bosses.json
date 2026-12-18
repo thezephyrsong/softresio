@@ -11,22 +11,22 @@
       ]
     },
     {
-      "name": "Khalith the Dreadspinner",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 259902,
-          "name": "Khalith the Dreadspinner"
-        }
-      ]
-    },
-    {
       "name": "Amethrax",
       "sources": [
         {
           "kind": "npc",
           "id": 259907,
           "name": "Amethrax"
+        }
+      ]
+    },
+    {
+      "name": "Khalith the Dreadspinner",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259902,
+          "name": "Khalith the Dreadspinner"
         }
       ]
     },
@@ -51,28 +51,13 @@
       ]
     },
     {
-      "name": "Sonya Darkhollow",
-      "sources": [
-        {
-          "kind": "object",
-          "id": 651023,
-          "name": "Sonya Darkhollow"
-        }
-      ]
-    },
-    {
-      "name": "Darlissa",
+      "name": "Darlissa and Ravus",
       "sources": [
         {
           "kind": "npc",
           "id": 259906,
           "name": "Darlissa"
-        }
-      ]
-    },
-    {
-      "name": "Ravus",
-      "sources": [
+        },
         {
           "kind": "npc",
           "id": 259905,
@@ -87,6 +72,16 @@
           "kind": "object",
           "id": 665113,
           "name": "Del'lynar Songwood"
+        }
+      ]
+    },
+    {
+      "name": "Sonya Darkhollow",
+      "sources": [
+        {
+          "kind": "object",
+          "id": 651023,
+          "name": "Sonya Darkhollow"
         }
       ]
     },
@@ -113,72 +108,12 @@
       ]
     },
     {
-      "name": "Time-Lost Battalion",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 250081,
-          "name": "Vaelorian"
-        }
-      ]
-    },
-    {
       "name": "Old Gloomlurker",
       "sources": [
         {
           "kind": "npc",
           "id": 250070,
           "name": "Old Gloomlurker"
-        }
-      ]
-    },
-    {
-      "name": "Kathris the Haunted",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 250077,
-          "name": "Kathris"
-        }
-      ]
-    },
-    {
-      "name": "Elder Minderel",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 253861,
-          "name": "Elder Minderel"
-        }
-      ]
-    },
-    {
-      "name": "Council of Thorns",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 250085,
-          "name": "Mave Whisperwind"
-        }
-      ]
-    },
-    {
-      "name": "Ancient of Decay",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 250076,
-          "name": "Ancient of Decay"
-        }
-      ]
-    },
-    {
-      "name": "Sylvestris Dusksong",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 257638,
-          "name": "Sylvestris Dusksong"
         }
       ]
     },
@@ -193,6 +128,46 @@
       ]
     },
     {
+      "name": "Kathris the Haunted",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250077,
+          "name": "Kathris"
+        }
+      ]
+    },
+    {
+      "name": "Ancient of Decay",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250076,
+          "name": "Ancient of Decay"
+        }
+      ]
+    },
+    {
+      "name": "Time-Lost Battalion",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250081,
+          "name": "Vaelorian"
+        }
+      ]
+    },
+    {
+      "name": "Sylvestris Dusksong",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 257638,
+          "name": "Sylvestris Dusksong"
+        }
+      ]
+    },
+    {
       "name": "Anara Chillwind",
       "sources": [
         {
@@ -203,12 +178,32 @@
       ]
     },
     {
+      "name": "Elder Minderel",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 253861,
+          "name": "Elder Minderel"
+        }
+      ]
+    },
+    {
       "name": "Tracker Stillwind",
       "sources": [
         {
           "kind": "npc",
           "id": 250074,
           "name": "Tracker Stillwind"
+        }
+      ]
+    },
+    {
+      "name": "Council of Thorns",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250085,
+          "name": "Mave Whisperwind"
         }
       ]
     },

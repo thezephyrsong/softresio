@@ -21,8 +21,8 @@ ITEM_XML = "https://www.wowhead.com/forever/item={}&xml"
 EXTRA_SOURCES = {
     "barrow-deeps": [
         ("Sonya Darkhollow", "object", 651023),   # Cache of the Warden
-        ("Darlissa", "npc", 259906),
-        ("Ravus", "npc", 259905),                 # tier pieces
+        ("Darlissa and Ravus", "npc", 259906),  # a two-boss fight: same name = one boss, two NPCs
+        ("Darlissa and Ravus", "npc", 259905),  # Ravus drops the tier pieces
         ("Del'lynar Songwood", "object", 665113), # Del'lynar's Effects
         ("Umbrinoth", "npc", 259913),             # secret boss
     ],
@@ -37,6 +37,15 @@ MANUAL_SOURCES = {
         "The Wild King": [("npc", 256466, "The Wild King")],
     },
     "onyxias-lair-overview": {"Onyxia": [("npc", 10184, "Onyxia")]},
+}
+# Boss order in the loot browser: guide slug -> names, first to last (anything not listed goes at the end)
+BOSS_ORDER = {
+    "barrow-deeps": ["Chillhowl", "Khalith the Dreadspinner", "Amethrax", "Elder Tangleclaw", "Well of Sorrow",
+                     "Darlissa and Ravus", "Del'lynar Songwood", "Sonya Darkhollow", "Umbrinoth"],
+    "hyjal-summit": ["Bandalar", "Old Gloomlurker", "Gharalis the Abyssal", "Kathris the Haunted",
+                     "Ancient of Decay", "Time-Lost Battalion", "Sylvestris Dusksong",
+                     "Anara Chillwind", "Elder Minderel", "Tracker Stillwind",
+                     "Council of Thorns", "Nythus the Dreambound", "The Wild King"],
 }
 # Guide sections to leave out, e.g. one that an extra source above replaces: guide slug -> [section names]
 DROP_SECTIONS = {}
@@ -134,7 +143,7 @@ def source_drops(kind, source_id):
         rows = listing_rows(page)
         CACHE.mkdir(exist_ok=True)
         path.write_text(json.dumps(rows))
-    return {r["id"]: r for r in rows if r.get("outof")}
+    return {r["id"]: r for r in rows if "id" in r}
 
 def npc_drops(npc_id):
     return source_drops("npc", npc_id)
@@ -182,6 +191,10 @@ def find_npcs(sections, reserved=(), skip=()):
 
 BOSSES_FILE = pathlib.Path(__file__).resolve().parent / "bosses.json"
 
+def chance(row):
+    """Drop chance in percent from a boss/chest row; 0 (shown as <1%) when Wowhead has no kill counts for it."""
+    return round(100 * row["count"] / row["outof"], 2) if row.get("outof") and row.get("count") else 0
+
 def build_from_bosses(iid, name, short, bosses_cfg):
     """Build an instance straight from its boss/chest pages: bosses_cfg = [{"name", "sources": [{"kind", "id", "name"}]}]."""
     items, bosses, npcs = {}, [], []
@@ -201,8 +214,11 @@ def build_from_bosses(iid, name, short, bosses_cfg):
                         items[i] = item(i)
                     items[i].pop("chance", None)
                     items[i]["dropsFrom"].append({"npcId": src["id"], "bossId": boss_id,
-                                                  "chance": round(100 * row["count"] / row["outof"], 2)})
+                                                  "chance": chance(row)})
                     found += 1
+            if rows and not found:
+                first = next(iter(rows.values()))
+                print(f"{b['name']}: {len(rows)} rows but none counted as gear, first row: {first}", file=sys.stderr)
         if found:
             bosses.append({"id": boss_id, "name": b["name"]})
         else:
@@ -232,8 +248,14 @@ def discover(slug):
         else:
             print(f"{boss}: boss page not found, add it to MANUAL_SOURCES in the script", file=sys.stderr)
     for boss, kind, source_id in EXTRA_SOURCES.get(slug, []):
-        cfg.append({"name": boss, "sources": [{"kind": kind, "id": source_id, "name": boss}]})
-    return cfg
+        existing = next((b for b in cfg if b["name"] == boss), None)  # same name = another NPC of the same boss
+        entry = {"kind": kind, "id": source_id, "name": boss}
+        if existing:
+            existing["sources"].append(entry)
+        else:
+            cfg.append({"name": boss, "sources": [entry]})
+    order = BOSS_ORDER.get(slug, [])
+    return sorted(cfg, key=lambda b: order.index(b["name"]) if b["name"] in order else len(order))
 
 SNIPPET = r"""// Paste into the browser console on any wowhead.com page. Saves wowhead_drops.json.
 (async () => {
