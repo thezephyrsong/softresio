@@ -1,6 +1,11 @@
-"""Rebuild backend/instances/forever/*.json from Wowhead's Forever loot guides.
-Usage: python scrape_forever.py [barrow hyjal ony] [--refresh]   (needs: requests)
-Items are cached in ./cache; --refresh downloads them again."""
+"""Rebuild backend/instances/forever/*.json from Wowhead's Forever loot guides (item lists) and boss pages (drop chances).
+Usage: python scrape_forever.py [barrow hyjal ony] [--discover | --import FILE | --refresh | --fix-slots]   (needs: requests)
+Wowhead blocks scripts on boss pages, so their drop tables come from your browser:
+  1. --discover (once)   finds each boss page using the loot guides; writes bosses.json and browser_export.js
+  2. paste browser_export.js into the browser console on wowhead.com; it saves wowhead_drops.json
+  3. --import wowhead_drops.json, then run normally (repeat 2-3 to pick up new drops)
+Item data is cached in ./cache; --refresh re-downloads it.
+"""
 import json, pathlib, re, sys, time
 import xml.etree.ElementTree as ET
 import requests
@@ -9,7 +14,33 @@ CACHE = pathlib.Path(__file__).resolve().parent / "cache"
 OUT = pathlib.Path(__file__).resolve().parents[1] / "forever"
 GUIDE = "https://www.wowhead.com/forever/guide/raids/{}/rewards-loot-item-levels"
 OVERVIEW = "https://www.wowhead.com/forever/guide/raids/{}"
+NPC_PAGE = "https://www.wowhead.com/forever/npc={}"
+OBJECT_PAGE = "https://www.wowhead.com/forever/object={}"
 ITEM_XML = "https://www.wowhead.com/forever/item={}&xml"
+# Loot the guides leave out (secret bosses, chests, separate encounters): guide slug -> [(name, "npc"|"object", id)]
+EXTRA_SOURCES = {
+    "barrow-deeps": [
+        ("Sonya Darkhollow", "object", 651023),   # Cache of the Warden
+        ("Darlissa", "npc", 259906),
+        ("Ravus", "npc", 259905),                 # tier pieces
+        ("Del'lynar Songwood", "object", 665113), # Del'lynar's Effects
+        ("Umbrinoth", "npc", 259913),             # secret boss
+    ],
+}
+# Bosses whose pages can't be worked out automatically: guide slug -> {guide section name: [(kind, id, page name)]}
+MANUAL_SOURCES = {
+    "hyjal-summit": {
+        "Time-Lost Battalion": [("npc", 250081, "Vaelorian")],
+        "Council of Thorns": [("npc", 250085, "Mave Whisperwind")],
+        "Gharalis the Abyssal": [("npc", 250075, "Gharalis the Abyssal")],
+        "Nythus the Dreambound": [("npc", 250078, "Nythus the Dreambound")],
+        "The Wild King": [("npc", 256466, "The Wild King")],
+    },
+    "onyxias-lair-overview": {"Onyxia": [("npc", 10184, "Onyxia")]},
+}
+# Guide sections to leave out, e.g. one that an extra source above replaces: guide slug -> [section names]
+DROP_SECTIONS = {}
+
 # file: (instance id, name, shortname, guide slug)
 RAIDS = {
     "barrow": (201, "Barrow Deeps", "bd", "barrow-deeps"),
@@ -18,9 +49,17 @@ RAIDS = {
 }
 CLASSES = ["Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid"]
 
-def get(url):
+# Tier tokens have no slot in the item data, but the name says which slot they are for
+TOKEN_SLOTS = {"Helm": "Head", "Pauldrons": "Shoulder", "Chestguard": "Chest", "Gloves": "Hands",
+               "Boots": "Feet", "Leggings": "Legs", "Belt": "Waist", "Bracers": "Wrist"}
+
+def token_slot(name):
+    m = re.match(r"Corrupted (\w+) of the ", name)
+    return TOKEN_SLOTS.get(m.group(1)) if m else None
+
+def get(url, patient=True):
     """Fetch politely; wait and retry if Wowhead starts refusing requests."""
-    for wait in (30, 120, 300, None):
+    for wait in ((30, 120, 300, None) if patient else (None,)):
         time.sleep(1.5)
         r = requests.get(url, headers={"User-Agent": "Mozilla/5.0 softresio"}, timeout=30)
         if r.status_code not in (403, 429) or wait is None:
@@ -64,7 +103,7 @@ def item(item_id):
     chance = re.search(r"Drop Chance: ([\d.]+)%", tip)
     # drop Wowhead-only lines that the in-game tooltip doesn't show
     tip = re.sub(r'<div class="whtt-(?:sellprice|extra)[^"]*">.*?</div>', "", tip, flags=re.S)
-    slot = x.findtext("inventorySlot", "")
+    slot = x.findtext("inventorySlot", "") or token_slot(x.findtext("name", "")) or ""
     kind = x.findtext("subclass", "")
     limit = re.search(r"Classes:(.*?)(?:<br|</div|</td)", tip, re.S)
     classes = [c for c in CLASSES if limit and c in limit.group(1)] or CLASSES
@@ -74,50 +113,221 @@ def item(item_id):
             "classes": classes, "dropsFrom": [],
             "chance": float(chance.group(1)) if chance else 0}
 
-def helm_tokens():
-    """Onyxia's tier tokens aren't in the guide table, so look for them near the one known ID."""
-    found = []
-    for item_id in range(279028, 279037):
+def listing_rows(page):
+    """The item table of a Wowhead NPC or object page: the 'drops' (NPC) or 'contains' (object) listview."""
+    for name in ("drops", "contains"):
+        m = re.search(r"id: '%s'.*?data:\s*(?=\[)" % name, page, re.S)
+        if m:
+            return json.JSONDecoder().raw_decode(page, m.end())[0]
+    raise RuntimeError("no drop table found")
+
+def source_drops(kind, source_id):
+    """Observed drops of one NPC or object: {item id: row with count/outof/quality/slot/name}, cached on disk."""
+    path = CACHE / f"{kind}_{source_id}.json"
+    if path.exists():
+        rows = json.loads(path.read_text())
+    else:
         try:
-            if item(item_id)["name"].startswith("Corrupted Helm of"):
-                found.append(item_id)
-        except Exception:
-            pass
-    if len(found) != 3:
-        print(f"warning: found {len(found)} of 3 helm tokens", file=sys.stderr)
+            page = get((NPC_PAGE if kind == "npc" else OBJECT_PAGE).format(source_id), patient=False).text
+        except requests.HTTPError as e:
+            raise RuntimeError(f"{e}; Wowhead blocks scripts on these pages, use the browser export (see browser_export.js)")
+        rows = listing_rows(page)
+        CACHE.mkdir(exist_ok=True)
+        path.write_text(json.dumps(rows))
+    return {r["id"]: r for r in rows if r.get("outof")}
+
+def npc_drops(npc_id):
+    return source_drops("npc", npc_id)
+
+SOURCE_KINDS = {1: "npc", 2: "object"}
+
+def sources(item_id):
+    """Where Wowhead says an item drops: [{"kind", "id", "name", "zone", "boss"}] (NPCs and objects such as chests)."""
+    x = ET.fromstring(item_xml(item_id)).find("item")
+    try:
+        more = json.loads("{" + x.findtext("json", "") + "}").get("sourcemore", [])
+    except ValueError:
+        return []
+    return [{"kind": SOURCE_KINDS[m["t"]], "id": m["ti"], "name": m.get("n", ""), "zone": m.get("z"), "boss": bool(m.get("bd"))}
+            for m in more if m.get("t") in SOURCE_KINDS and "ti" in m]
+
+def is_gear(row):
+    """Anything epic or better, plus tier tokens; skips shards, crafting materials and other junk."""
+    return bool(token_slot(row.get("name", "")) or row.get("quality", 0) >= 4)
+
+def find_npcs(sections, reserved=(), skip=()):
+    """Which boss/chest pages belong to each guide section: {section index: {(kind, id): name}}."""
+    seen = [[src for i in ids for src in sources(i)] for _, ids in sections]
+    found, claimed, zones = {}, set(reserved), {}
+    for n, (boss, _) in enumerate(sections):  # exact name matches first
+        if boss in skip:
+            continue
+        for src in seen[n]:
+            if src["name"].lower() == boss.lower():
+                found.setdefault(n, {})[(src["kind"], src["id"])] = src["name"]
+                claimed.add((src["kind"], src["id"]))
+                zones[src["zone"]] = zones.get(src["zone"], 0) + 1
+    raid_zone = max(zones, key=zones.get) if zones else None
+    for n, (boss, _) in enumerate(sections):
+        if n in found or boss in skip or boss.lower().startswith("trash"):
+            continue
+        for src in seen[n]:  # e.g. councils and chests: other sources in the raid that no other boss has claimed
+            key = (src["kind"], src["id"])
+            if key not in claimed and (src["zone"] == raid_zone if raid_zone else src["boss"]):
+                found.setdefault(n, {})[key] = src["name"]
+        if n not in found:
+            print(f"{boss}: sources seen on its items: "
+                  f"{sorted({(s_['kind'], s_['id'], s_['name'], s_['zone']) for s_ in seen[n]})[:6]}", file=sys.stderr)
     return found
 
-def build(iid, name, short, slug):
-    sections = [(b, ids) for b, ids in parse_guide(get((OVERVIEW if slug.endswith("-overview") else GUIDE).format(slug)).text) if ids]
-    if not sections:
-        raise RuntimeError(f"no loot found for {name}; check the URL and page markup")
-    if slug.startswith("onyxias"):
-        sections = [(sections[0][0], sections[0][1] + helm_tokens())]
-    items, chances, bosses, npcs = {}, {}, [], []
-    for n, (boss, ids) in enumerate(sections, 1):
-        bosses.append({"id": n, "name": boss})
-        npcs.append({"id": n, "name": boss, "bossId": n})
-        for i in ids:
-            if i not in items:
-                items[i] = item(i)
-                chances[i] = items[i].pop("chance")
-            items[i]["dropsFrom"].append({"npcId": n, "bossId": n, "chance": chances[i]})
+BOSSES_FILE = pathlib.Path(__file__).resolve().parent / "bosses.json"
+
+def build_from_bosses(iid, name, short, bosses_cfg):
+    """Build an instance straight from its boss/chest pages: bosses_cfg = [{"name", "sources": [{"kind", "id", "name"}]}]."""
+    items, bosses, npcs = {}, [], []
+    for b in bosses_cfg:
+        boss_id = len(bosses) + 1
+        found = 0
+        for src in b["sources"]:
+            try:
+                rows = source_drops(src["kind"], src["id"])
+            except Exception as e:
+                print(f"{b['name']}: could not read {src['kind']} {src['id']} ({e})", file=sys.stderr)
+                continue
+            npcs.append({"id": src["id"], "name": src.get("name", b["name"]), "bossId": boss_id})
+            for i, row in rows.items():
+                if is_gear(row):
+                    if i not in items:
+                        items[i] = item(i)
+                    items[i].pop("chance", None)
+                    items[i]["dropsFrom"].append({"npcId": src["id"], "bossId": boss_id,
+                                                  "chance": round(100 * row["count"] / row["outof"], 2)})
+                    found += 1
+        if found:
+            bosses.append({"id": boss_id, "name": b["name"]})
+        else:
+            npcs = [n for n in npcs if n["bossId"] != boss_id]
+            print(f"{b['name']}: no drops found, left out", file=sys.stderr)
     return {"id": iid, "name": name, "shortname": short, "raid": True,
             "bosses": bosses, "npcs": npcs, "items": list(items.values())}
 
+def discover(slug):
+    """Find the boss/chest pages of a raid from the loot guide and the items' source data (no boss pages needed)."""
+    page = get((OVERVIEW if slug.endswith("-overview") else GUIDE).format(slug)).text
+    sections = [(b, ids) for b, ids in parse_guide(page) if ids and b not in DROP_SECTIONS.get(slug, [])]
+    for _, ids in sections:
+        for i in ids:
+            item_xml(i)  # makes sure the item's source data is saved
+    manual = MANUAL_SOURCES.get(slug, {})
+    reserved = {(k, i) for _, k, i in EXTRA_SOURCES.get(slug, [])} | {(k, i) for v in manual.values() for k, i, _ in v}
+    found = find_npcs(sections, reserved, skip=set(manual))
+    cfg = []
+    for n, (boss, _) in enumerate(sections):
+        if boss.lower().startswith("trash"):
+            continue
+        if boss in manual:
+            cfg.append({"name": boss, "sources": [{"kind": k, "id": i, "name": nm} for k, i, nm in manual[boss]]})
+        elif n in found:
+            cfg.append({"name": boss, "sources": [{"kind": k, "id": i, "name": nm or boss} for (k, i), nm in found[n].items()]})
+        else:
+            print(f"{boss}: boss page not found, add it to MANUAL_SOURCES in the script", file=sys.stderr)
+    for boss, kind, source_id in EXTRA_SOURCES.get(slug, []):
+        cfg.append({"name": boss, "sources": [{"kind": kind, "id": source_id, "name": boss}]})
+    return cfg
+
+SNIPPET = r"""// Paste into the browser console on any wowhead.com page. Saves wowhead_drops.json.
+(async () => {
+  const ids = %s;
+  const out = {};
+  for (const [kind, id] of ids) {
+    const t = await (await fetch(`/forever/${kind}=${id}`)).text();
+    const m = t.match(/id: '(?:drops|contains)'[\s\S]*?data:\s*(?=\[)/);
+    if (!m) { console.warn('no drop table', kind, id); continue; }
+    let i = m.index + m[0].length, j = i, depth = 0, str = false, esc = false;
+    for (; j < t.length; j++) {
+      const c = t[j];
+      if (str) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') str = false; }
+      else if (c === '"') str = true;
+      else if (c === '[') depth++;
+      else if (c === ']' && --depth === 0) { j++; break; }
+    }
+    out[kind + ':' + id] = JSON.parse(t.slice(i, j));
+    console.log('ok', kind, id);
+    await new Promise(r => setTimeout(r, 1500));
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out)], {type: 'application/json'}));
+  a.download = 'wowhead_drops.json';
+  a.click();
+})();
+"""
+
+def write_snippet(config):
+    ids = sorted({(src["kind"], src["id"]) for raid in config.values() for b in raid for src in b["sources"]})
+    (BOSSES_FILE.parent / "browser_export.js").write_text(SNIPPET % json.dumps([list(i) for i in ids]))
+    return len(ids)
+
 if __name__ == "__main__":
     failed = False
-    if "--refresh" in sys.argv:
+    if "--refresh" in sys.argv:  # forget the saved item data (not the boss tables)
         for f in CACHE.glob("*.xml"):
             f.unlink()
+    if "--import" in sys.argv:  # load wowhead_drops.json, saved from the browser with browser_export.js
+        src = pathlib.Path(sys.argv[sys.argv.index("--import") + 1])
+        CACHE.mkdir(exist_ok=True)
+        data = json.loads(src.read_text())
+        for key, rows in data.items():
+            (CACHE / (key.replace(":", "_") + ".json")).write_text(json.dumps(rows))
+        print(f"imported {len(data)} boss/chest drop tables")
+        sys.exit(0)
+    if "--fix-slots" in sys.argv:  # patch the existing files, no downloads
+        for f in sorted(OUT.glob("*.json")):
+            data = json.loads(f.read_text())
+            n = 0
+            for it in data["items"]:
+                slot = token_slot(it["name"])
+                if slot and not it["slots"]:
+                    it["slots"] = [slot]
+                    n += 1
+            f.write_text(json.dumps(data, indent=2) + "\n")
+            print(f"{f.stem}: filled {n} slots")
+        sys.exit(0)
     wanted = [a for a in sys.argv[1:] if a in RAIDS] or list(RAIDS)
+    config = json.loads(BOSSES_FILE.read_text()) if BOSSES_FILE.exists() else {}
+    discovering = "--discover" in sys.argv  # one time: find the boss pages, using the loot guides
     for file, raid in ((f, RAIDS[f]) for f in wanted):
         try:
-            data = build(*raid)
+            if discovering:
+                config[file] = discover(raid[3])
+                BOSSES_FILE.write_text(json.dumps(config, indent=2) + "\n")
+                print(f"{file}: found {len(config[file])} bosses")
+                continue
+            elif file in config:
+                data = build_from_bosses(*raid[:3], config[file])
+            else:
+                raise RuntimeError("boss list not set up yet: run once with --discover")
         except Exception as e:  # keep the existing file if a raid fails
             print(f"{file}: FAILED: {e}", file=sys.stderr)
             failed = True
             continue
-        (OUT / f"{file}.json").write_text(json.dumps(data, indent=2) + "\n")
+        path = OUT / f"{file}.json"
+        before = {}
+        if path.exists():
+            old = json.loads(path.read_text())
+            names = {b["id"]: b["name"] for b in old["bosses"]}
+            before = {(it["id"], d["bossId"]): (it["name"], names.get(d["bossId"], "?"))
+                      for it in old["items"] for d in it["dropsFrom"]}
+        names = {b["id"]: b["name"] for b in data["bosses"]}
+        after = {(it["id"], d["bossId"]): (it["name"], names[d["bossId"]])
+                 for it in data["items"] for d in it["dropsFrom"]}
+        if before:
+            for key in after.keys() - before.keys():
+                print(f"  new: {after[key][0]} ({after[key][1]})")
+            for key in before.keys() - after.keys():
+                print(f"  gone: {before[key][0]} ({before[key][1]})")
+        path.write_text(json.dumps(data, indent=2) + "\n")
         print(f"{file}: {len(data['bosses'])} bosses, {len(data['items'])} items")
+    if discovering:
+        print(f"saved bosses.json and browser_export.js ({write_snippet(config)} pages). Next: paste browser_export.js "
+              "into the console on wowhead.com, then run: python scrape_forever.py --import <path to wowhead_drops.json>")
     sys.exit(failed)

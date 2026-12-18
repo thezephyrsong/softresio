@@ -1,0 +1,248 @@
+{
+  "barrow": [
+    {
+      "name": "Chillhowl",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259867,
+          "name": "Chillhowl"
+        }
+      ]
+    },
+    {
+      "name": "Khalith the Dreadspinner",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259902,
+          "name": "Khalith the Dreadspinner"
+        }
+      ]
+    },
+    {
+      "name": "Amethrax",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259907,
+          "name": "Amethrax"
+        }
+      ]
+    },
+    {
+      "name": "Elder Tangleclaw",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259904,
+          "name": "Elder Tangleclaw"
+        }
+      ]
+    },
+    {
+      "name": "Well of Sorrow",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259866,
+          "name": "Well of Sorrow"
+        }
+      ]
+    },
+    {
+      "name": "Sonya Darkhollow",
+      "sources": [
+        {
+          "kind": "object",
+          "id": 651023,
+          "name": "Sonya Darkhollow"
+        }
+      ]
+    },
+    {
+      "name": "Darlissa",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259906,
+          "name": "Darlissa"
+        }
+      ]
+    },
+    {
+      "name": "Ravus",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259905,
+          "name": "Ravus"
+        }
+      ]
+    },
+    {
+      "name": "Del'lynar Songwood",
+      "sources": [
+        {
+          "kind": "object",
+          "id": 665113,
+          "name": "Del'lynar Songwood"
+        }
+      ]
+    },
+    {
+      "name": "Umbrinoth",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259913,
+          "name": "Umbrinoth"
+        }
+      ]
+    }
+  ],
+  "hyjal": [
+    {
+      "name": "Bandalar",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 249790,
+          "name": "Bandalar, Summit Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Time-Lost Battalion",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250081,
+          "name": "Vaelorian"
+        }
+      ]
+    },
+    {
+      "name": "Old Gloomlurker",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250070,
+          "name": "Old Gloomlurker"
+        }
+      ]
+    },
+    {
+      "name": "Kathris the Haunted",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250077,
+          "name": "Kathris"
+        }
+      ]
+    },
+    {
+      "name": "Elder Minderel",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 253861,
+          "name": "Elder Minderel"
+        }
+      ]
+    },
+    {
+      "name": "Council of Thorns",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250085,
+          "name": "Mave Whisperwind"
+        }
+      ]
+    },
+    {
+      "name": "Ancient of Decay",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250076,
+          "name": "Ancient of Decay"
+        }
+      ]
+    },
+    {
+      "name": "Sylvestris Dusksong",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 257638,
+          "name": "Sylvestris Dusksong"
+        }
+      ]
+    },
+    {
+      "name": "Gharalis the Abyssal",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250075,
+          "name": "Gharalis the Abyssal"
+        }
+      ]
+    },
+    {
+      "name": "Anara Chillwind",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 249787,
+          "name": "Anara Chillwind"
+        }
+      ]
+    },
+    {
+      "name": "Tracker Stillwind",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250074,
+          "name": "Tracker Stillwind"
+        }
+      ]
+    },
+    {
+      "name": "Nythus the Dreambound",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 250078,
+          "name": "Nythus the Dreambound"
+        }
+      ]
+    },
+    {
+      "name": "The Wild King",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 256466,
+          "name": "The Wild King"
+        }
+      ]
+    }
+  ],
+  "ony": [
+    {
+      "name": "Onyxia",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 10184,
+          "name": "Onyxia"
+        }
+      ]
+    }
+  ]
+}

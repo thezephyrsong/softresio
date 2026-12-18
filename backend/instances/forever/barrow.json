@@ -26,104 +26,51 @@
     },
     {
       "id": 6,
-      "name": "Trash Drops"
+      "name": "Darlissa"
+    },
+    {
+      "id": 7,
+      "name": "Ravus"
     }
   ],
   "npcs": [
     {
-      "id": 1,
+      "id": 259867,
       "name": "Chillhowl",
       "bossId": 1
     },
     {
-      "id": 2,
+      "id": 259902,
       "name": "Khalith the Dreadspinner",
       "bossId": 2
     },
     {
-      "id": 3,
+      "id": 259907,
       "name": "Amethrax",
       "bossId": 3
     },
     {
-      "id": 4,
+      "id": 259904,
       "name": "Elder Tangleclaw",
       "bossId": 4
     },
     {
-      "id": 5,
+      "id": 259866,
       "name": "Well of Sorrow",
       "bossId": 5
     },
     {
-      "id": 6,
-      "name": "Trash Drops",
+      "id": 259906,
+      "name": "Darlissa",
       "bossId": 6
+    },
+    {
+      "id": 259905,
+      "name": "Ravus",
+      "bossId": 7
     }
   ],
   "items": [
-    {
-      "id": 278555,
-      "name": "Deepscar Knucklebreaker",
-      "quality": 4,
-      "icon": "8095489.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Deepscar Knucklebreaker</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>One-Hand</td><th><!--scstart2:4--><span class=\"q1\">Mace</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->97 - 181 Damage</span></td>\n    <th>Speed <!--spd-->2.70</th>\n</tr></table><!--dps-->(51.48 damage per second)<br><span><!--stat7-->+5 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 105 / 105</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 0.5%.</span><br><span class=\"q2\">Equip: +<!--rtg38-->18 Attack Power.</span><br><span class=\"q2\">Equip: +<!--rtg125-->42 Attack Power against Humanoids.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278555:1:60:60-->",
-      "slots": [
-        "One-Hand"
-      ],
-      "types": [
-        "One-Handed Maces"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 1,
-          "bossId": 1,
-          "chance": 12.26
-        }
-      ]
-    },
-    {
-      "id": 278666,
-      "name": "Crystalstring Hornbow",
-      "quality": 4,
-      "icon": "inv_bow_1h_raidbarrowc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crystalstring Hornbow</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Ranged</td><th><!--scstart2:2--><span class=\"q1\">Bow</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->76 - 141 Damage</span></td>\n    <th>Speed <!--spd-->2.70</th>\n</tr></table><!--dps-->(40.19 damage per second)<br><span><!--stat7-->+6 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 90 / 90</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.1%.</span><br><span class=\"q2\">Equip: +<!--rtg38-->14 Attack Power.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278666:1:60:60-->",
-      "slots": [
-        "Ranged"
-      ],
-      "types": [
-        "Bows"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 1,
-          "bossId": 1,
-          "chance": 12.02
-        }
-      ]
-    },
     {
       "id": 18204,
       "name": "Eskhandar's Pelt",
@@ -149,23 +96,23 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 0
+          "chance": 5.33
         }
       ]
     },
     {
-      "id": 278615,
-      "name": "Crown of the Hollow Queen",
+      "id": 278555,
+      "name": "Deepscar Knucklebreaker",
       "quality": 4,
-      "icon": "inv_helmet_27.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crown of the Hollow Queen</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->81 Armor</span><br><span><!--stat7-->+19 Stamina</span><br><span><!--stat5-->+18 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 60 / 60</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->29</span>.</span><br><span class=\"q2\">Equip: Your spells pierce <!--rtg47-->3 Magical Resistance.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278615:1:60:60-->",
+      "icon": "8095489.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Deepscar Knucklebreaker</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>One-Hand</td><th><!--scstart2:4--><span class=\"q1\">Mace</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->97 - 181 Damage</span></td>\n    <th>Speed <!--spd-->2.70</th>\n</tr></table><!--dps-->(51.48 damage per second)<br><span><!--stat7-->+5 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 105 / 105</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 0.5%.</span><br><span class=\"q2\">Equip: +<!--rtg38-->18 Attack Power.</span><br><span class=\"q2\">Equip: +<!--rtg125-->42 Attack Power against Humanoids.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278555:1:60:60-->",
       "slots": [
-        "Head"
+        "One-Hand"
       ],
       "types": [
-        "Cloth Armor"
+        "One-Handed Maces"
       ],
       "classes": [
         "Warrior",
@@ -180,9 +127,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 12.11
+          "chance": 12.77
         }
       ]
     },
@@ -211,40 +158,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 5.52
-        }
-      ]
-    },
-    {
-      "id": 278616,
-      "name": "Winterhide Cinch",
-      "quality": 4,
-      "icon": "inv_belt_03.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Winterhide Cinch</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->111 Armor</span><br><span><!--stat4-->+13 Strength</span><br><span><!--stat7-->+14 Stamina</span><br><span><!--stat5-->+13 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 40 / 40</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 0.9%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278616:1:60:60-->",
-      "slots": [
-        "Waist"
-      ],
-      "types": [
-        "Leather Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 1,
-          "bossId": 1,
-          "chance": 10.99
+          "chance": 5.33
         }
       ]
     },
@@ -273,9 +189,71 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 12.92
+          "chance": 12.82
+        }
+      ]
+    },
+    {
+      "id": 278615,
+      "name": "Crown of the Hollow Queen",
+      "quality": 4,
+      "icon": "inv_helmet_27.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crown of the Hollow Queen</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->81 Armor</span><br><span><!--stat7-->+19 Stamina</span><br><span><!--stat5-->+18 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 60 / 60</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->29</span>.</span><br><span class=\"q2\">Equip: Your spells pierce <!--rtg47-->3 Magical Resistance.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278615:1:60:60-->",
+      "slots": [
+        "Head"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259867,
+          "bossId": 1,
+          "chance": 12.55
+        }
+      ]
+    },
+    {
+      "id": 278616,
+      "name": "Winterhide Cinch",
+      "quality": 4,
+      "icon": "inv_belt_03.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Winterhide Cinch</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->111 Armor</span><br><span><!--stat4-->+13 Strength</span><br><span><!--stat7-->+14 Stamina</span><br><span><!--stat5-->+13 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 40 / 40</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 0.9%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278616:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259867,
+          "bossId": 1,
+          "chance": 10.88
         }
       ]
     },
@@ -304,9 +282,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 10.15
+          "chance": 10.56
         }
       ]
     },
@@ -335,9 +313,40 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 11.31
+          "chance": 11.1
+        }
+      ]
+    },
+    {
+      "id": 278666,
+      "name": "Crystalstring Hornbow",
+      "quality": 4,
+      "icon": "inv_bow_1h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crystalstring Hornbow</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Ranged</td><th><!--scstart2:2--><span class=\"q1\">Bow</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->76 - 141 Damage</span></td>\n    <th>Speed <!--spd-->2.70</th>\n</tr></table><!--dps-->(40.19 damage per second)<br><span><!--stat7-->+6 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 90 / 90</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.1%.</span><br><span class=\"q2\">Equip: +<!--rtg38-->14 Attack Power.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278666:1:60:60-->",
+      "slots": [
+        "Ranged"
+      ],
+      "types": [
+        "Bows"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259867,
+          "bossId": 1,
+          "chance": 12.02
         }
       ]
     },
@@ -366,71 +375,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
+          "npcId": 259867,
           "bossId": 1,
-          "chance": 3.02
-        }
-      ]
-    },
-    {
-      "id": 278664,
-      "name": "Gallowsbough",
-      "quality": 4,
-      "icon": "inv_staff_2h_raidbarrowc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gallowsbough</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:10--><span class=\"q1\">Staff</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->131 - 198 Damage</span></td>\n    <th>Speed <!--spd-->3.30</th>\n</tr></table><!--dps-->(49.85 damage per second)<br><span><!--stat7-->+24 Stamina</span><br><span><!--stat5-->+32 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.5%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->184</span> and damage done by up to <span><!--rtg42-->61</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278664:1:60:60-->",
-      "slots": [
-        "Two-Hand"
-      ],
-      "types": [
-        "Staves"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 2,
-          "bossId": 2,
-          "chance": 11.44
-        }
-      ]
-    },
-    {
-      "id": 278939,
-      "name": "The Hanging Thread",
-      "quality": 4,
-      "icon": "spell_nature_web.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">The Hanging Thread</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Trinket</td><th><!--scstart4:-4--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+15 Shadow Resistance<!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: +<!--rtg38-->30 Attack Power.</span><br><br><!--useText:0:2--><span id=\"useText2\" class=\"q2\">Use: <!--useEffect:0:2--><a href=\"https://www.wowhead.com/foreverforever/spell=17330/hanging-thread\" class=\"q2\">Negates the next Knockback effect taken within 10 sec, but prevents jumping while active.</a> (3 Min Cooldown)<!--useEffect:2--></span><!--useText:2--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278939:1:60:60-->",
-      "slots": [
-        "Trinket"
-      ],
-      "types": [
-        "Trinkets"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 2,
-          "bossId": 2,
-          "chance": 12.36
+          "chance": 2.91
         }
       ]
     },
@@ -459,71 +406,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
-          "chance": 9.97
-        }
-      ]
-    },
-    {
-      "id": 278934,
-      "name": "Dreadspun Legwraps",
-      "quality": 4,
-      "icon": "inv_pants_13.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Dreadspun Legwraps</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->92 Armor</span><br><span><!--stat7-->+20 Stamina</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+12 Shadow Resistance<!--e--><!--ps--><br>Durability 75 / 75</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.5%.</span><br><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->21</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278934:1:60:60-->",
-      "slots": [
-        "Legs"
-      ],
-      "types": [
-        "Cloth Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 2,
-          "bossId": 2,
-          "chance": 9.87
-        }
-      ]
-    },
-    {
-      "id": 278936,
-      "name": "Mask of the Dreadmother",
-      "quality": 4,
-      "icon": "inv_misc_bandana_03.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Mask of the Dreadmother</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->167 Armor</span><br><span><!--stat4-->+19 Strength</span><br><span><!--stat3-->+14 Agility</span><br><span><!--stat7-->+28 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 70 / 70</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->10.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1294777/reduce-dispel-type-duration-poison-10\" class=\"q2\">Reduces the duration of all poison effects applied to you by 10%.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278936:1:60:60-->",
-      "slots": [
-        "Head"
-      ],
-      "types": [
-        "Leather Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 2,
-          "bossId": 2,
-          "chance": 11.25
+          "chance": 10.6
         }
       ]
     },
@@ -552,9 +437,71 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
-          "chance": 9.97
+          "chance": 10.6
+        }
+      ]
+    },
+    {
+      "id": 278664,
+      "name": "Gallowsbough",
+      "quality": 4,
+      "icon": "inv_staff_2h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gallowsbough</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:10--><span class=\"q1\">Staff</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->131 - 198 Damage</span></td>\n    <th>Speed <!--spd-->3.30</th>\n</tr></table><!--dps-->(49.85 damage per second)<br><span><!--stat7-->+24 Stamina</span><br><span><!--stat5-->+32 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.5%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->184</span> and damage done by up to <span><!--rtg42-->61</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278664:1:60:60-->",
+      "slots": [
+        "Two-Hand"
+      ],
+      "types": [
+        "Staves"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259902,
+          "bossId": 2,
+          "chance": 12.29
+        }
+      ]
+    },
+    {
+      "id": 278934,
+      "name": "Dreadspun Legwraps",
+      "quality": 4,
+      "icon": "inv_pants_13.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Dreadspun Legwraps</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->92 Armor</span><br><span><!--stat7-->+20 Stamina</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+12 Shadow Resistance<!--e--><!--ps--><br>Durability 75 / 75</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.5%.</span><br><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->21</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278934:1:60:60-->",
+      "slots": [
+        "Legs"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259902,
+          "bossId": 2,
+          "chance": 10.23
         }
       ]
     },
@@ -583,23 +530,23 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
-          "chance": 7.24
+          "chance": 6.77
         }
       ]
     },
     {
-      "id": 278942,
-      "name": "Gravesilk Mantle",
+      "id": 278936,
+      "name": "Mask of the Dreadmother",
       "quality": 4,
-      "icon": "inv_misc_bone_taurenskull_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gravesilk Mantle</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Shoulder</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->326 Armor</span><br><span><!--stat7-->+21 Stamina</span><br><span><!--stat5-->+15 Intellect</span><!--ebstats--><br><span class=\"q2\">Restores +<!--rtg43-->4 mana per 5 sec.</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 85 / 85</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->33</span> and damage done by up to <span><!--rtg42-->11</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278942:1:60:60-->",
+      "icon": "inv_misc_bandana_03.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Mask of the Dreadmother</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->167 Armor</span><br><span><!--stat4-->+19 Strength</span><br><span><!--stat3-->+14 Agility</span><br><span><!--stat7-->+28 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 70 / 70</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->10.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1294777/reduce-dispel-type-duration-poison-10\" class=\"q2\">Reduces the duration of all poison effects applied to you by 10%.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278936:1:60:60-->",
       "slots": [
-        "Shoulder"
+        "Head"
       ],
       "types": [
-        "Mail Armor"
+        "Leather Armor"
       ],
       "classes": [
         "Warrior",
@@ -614,9 +561,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
-          "chance": 11.96
+          "chance": 11.18
         }
       ]
     },
@@ -645,9 +592,71 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
-          "chance": 10.79
+          "chance": 10.74
+        }
+      ]
+    },
+    {
+      "id": 278939,
+      "name": "The Hanging Thread",
+      "quality": 4,
+      "icon": "spell_nature_web.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">The Hanging Thread</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Trinket</td><th><!--scstart4:-4--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+15 Shadow Resistance<!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: +<!--rtg38-->30 Attack Power.</span><br><br><!--useText:0:2--><span id=\"useText2\" class=\"q2\">Use: <!--useEffect:0:2--><a href=\"https://www.wowhead.com/foreverforever/spell=17330/hanging-thread\" class=\"q2\">Negates the next Knockback effect taken within 10 sec, but prevents jumping while active.</a> (3 Min Cooldown)<!--useEffect:2--></span><!--useText:2--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278939:1:60:60-->",
+      "slots": [
+        "Trinket"
+      ],
+      "types": [
+        "Trinkets"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259902,
+          "bossId": 2,
+          "chance": 11.92
+        }
+      ]
+    },
+    {
+      "id": 278942,
+      "name": "Gravesilk Mantle",
+      "quality": 4,
+      "icon": "inv_misc_bone_taurenskull_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gravesilk Mantle</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Shoulder</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->326 Armor</span><br><span><!--stat7-->+21 Stamina</span><br><span><!--stat5-->+15 Intellect</span><!--ebstats--><br><span class=\"q2\">Restores +<!--rtg43-->4 mana per 5 sec.</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 85 / 85</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->33</span> and damage done by up to <span><!--rtg42-->11</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278942:1:60:60-->",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259902,
+          "bossId": 2,
+          "chance": 11.77
         }
       ]
     },
@@ -676,9 +685,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
-          "chance": 2.77
+          "chance": 2.58
         }
       ]
     },
@@ -707,9 +716,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 13.37
+          "chance": 12.27
         }
       ]
     },
@@ -738,40 +747,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 12.5
-        }
-      ]
-    },
-    {
-      "id": 278921,
-      "name": "Ring of Violet Diamonds",
-      "quality": 4,
-      "icon": "inv_jewelry_ring_09.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Violet Diamonds</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+11 Strength</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278921:1:60:60-->",
-      "slots": [
-        "Finger"
-      ],
-      "types": [
-        "Rings"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 3,
-          "bossId": 3,
-          "chance": 6.06
+          "chance": 12.71
         }
       ]
     },
@@ -800,9 +778,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 12.87
+          "chance": 12.97
         }
       ]
     },
@@ -831,9 +809,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 10.14
+          "chance": 10.17
         }
       ]
     },
@@ -862,40 +840,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 5.84
-        }
-      ]
-    },
-    {
-      "id": 279494,
-      "name": "Vambraces of Echoing Stone",
-      "quality": 4,
-      "icon": "inv_bracer_04.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Vambraces of Echoing Stone</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Wrist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->208 Armor</span><br><span><!--stat7-->+8 Stamina</span><br><span><!--stat5-->+7 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->23</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279494:1:60:60-->",
-      "slots": [
-        "Wrist"
-      ],
-      "types": [
-        "Mail Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 3,
-          "bossId": 3,
-          "chance": 2.32
+          "chance": 5.96
         }
       ]
     },
@@ -924,9 +871,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 12.75
+          "chance": 12.36
         }
       ]
     },
@@ -955,9 +902,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 12.25
+          "chance": 12.01
         }
       ]
     },
@@ -986,23 +933,23 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
+          "npcId": 259907,
           "bossId": 3,
-          "chance": 11.51
+          "chance": 12.18
         }
       ]
     },
     {
-      "id": 278669,
-      "name": "Blackmaw Chopper",
+      "id": 278921,
+      "name": "Ring of Violet Diamonds",
       "quality": 4,
-      "icon": "inv_axe_2h_raidbarrowc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Blackmaw Chopper</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:1--><span class=\"q1\">Axe</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->177 - 266 Damage</span></td>\n    <th>Speed <!--spd-->3.30</th>\n</tr></table><!--dps-->(67.12 damage per second)<br><span><!--stat3-->+32 Agility</span><br><span><!--stat7-->+23 Stamina</span><br><span><!--stat5-->+15 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.5%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278669:1:60:60-->",
+      "icon": "inv_jewelry_ring_09.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Violet Diamonds</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+11 Strength</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278921:1:60:60-->",
       "slots": [
-        "Two-Hand"
+        "Finger"
       ],
       "types": [
-        "Two-Handed Axes"
+        "Rings"
       ],
       "classes": [
         "Warrior",
@@ -1017,9 +964,40 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
-          "bossId": 4,
-          "chance": 13.44
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 6.05
+        }
+      ]
+    },
+    {
+      "id": 279494,
+      "name": "Vambraces of Echoing Stone",
+      "quality": 4,
+      "icon": "inv_bracer_04.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Vambraces of Echoing Stone</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Wrist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->208 Armor</span><br><span><!--stat7-->+8 Stamina</span><br><span><!--stat5-->+7 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->23</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279494:1:60:60-->",
+      "slots": [
+        "Wrist"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 2.54
         }
       ]
     },
@@ -1048,23 +1026,23 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 13.97
+          "chance": 14.11
         }
       ]
     },
     {
-      "id": 278963,
-      "name": "Totem of Elders",
+      "id": 278669,
+      "name": "Blackmaw Chopper",
       "quality": 4,
-      "icon": "inv_relics_totemofrebirth.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Totem of Elders</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Relic</td><th><!--scstart4:9--><span class=\"q1\">Totem</span><!--scend--></th></tr></table><!--rf--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1308939/totem-of-elders\" class=\"q2\">Fire Nova damage extends the duration of your Flame Shock on the target by 1 sec. Against Beasts, this duration is extended by an additional 2 sec.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "icon": "inv_axe_2h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Blackmaw Chopper</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:1--><span class=\"q1\">Axe</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->177 - 266 Damage</span></td>\n    <th>Speed <!--spd-->3.30</th>\n</tr></table><!--dps-->(67.12 damage per second)<br><span><!--stat3-->+32 Agility</span><br><span><!--stat7-->+23 Stamina</span><br><span><!--stat5-->+15 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.5%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278669:1:60:60-->",
       "slots": [
-        "Relic"
+        "Two-Hand"
       ],
       "types": [
-        "Totems"
+        "Two-Handed Axes"
       ],
       "classes": [
         "Warrior",
@@ -1079,40 +1057,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 11.23
-        }
-      ]
-    },
-    {
-      "id": 278962,
-      "name": "Omenfur Pelt",
-      "quality": 4,
-      "icon": "inv_cape_mail_raidhunterhyjalc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Omenfur Pelt</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Back</td></tr></table><!--rf--><span><!--amr-->50 Armor</span><br><span><!--stat3-->+18 Agility</span><br><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.3%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278962:1:60:60-->",
-      "slots": [
-        "Back"
-      ],
-      "types": [
-        "Cloaks"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 4,
-          "bossId": 4,
-          "chance": 11.32
+          "chance": 12.99
         }
       ]
     },
@@ -1141,9 +1088,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 6.3
+          "chance": 6.24
         }
       ]
     },
@@ -1172,9 +1119,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 11.23
+          "chance": 10.69
         }
       ]
     },
@@ -1203,40 +1150,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 5.3
-        }
-      ]
-    },
-    {
-      "id": 279497,
-      "name": "Warbelt of the Wildlord",
-      "quality": 4,
-      "icon": "inv_belt_24.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Warbelt of the Wildlord</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->268 Armor</span><br><span><!--stat4-->+26 Strength</span><br><span><!--stat7-->+18 Stamina</span><br><span><!--stat5-->+12 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 0.8%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->9</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279497:1:60:60-->",
-      "slots": [
-        "Waist"
-      ],
-      "types": [
-        "Mail Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 4,
-          "bossId": 4,
-          "chance": 2.92
+          "chance": 5.2
         }
       ]
     },
@@ -1265,9 +1181,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 11.0
+          "chance": 11.58
         }
       ]
     },
@@ -1296,9 +1212,102 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
+          "npcId": 259904,
           "bossId": 4,
-          "chance": 12.33
+          "chance": 11.66
+        }
+      ]
+    },
+    {
+      "id": 278962,
+      "name": "Omenfur Pelt",
+      "quality": 4,
+      "icon": "inv_cape_mail_raidhunterhyjalc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Omenfur Pelt</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Back</td></tr></table><!--rf--><span><!--amr-->50 Armor</span><br><span><!--stat3-->+18 Agility</span><br><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.3%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278962:1:60:60-->",
+      "slots": [
+        "Back"
+      ],
+      "types": [
+        "Cloaks"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259904,
+          "bossId": 4,
+          "chance": 11.95
+        }
+      ]
+    },
+    {
+      "id": 278963,
+      "name": "Totem of Elders",
+      "quality": 4,
+      "icon": "inv_relics_totemofrebirth.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Totem of Elders</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Relic</td><th><!--scstart4:9--><span class=\"q1\">Totem</span><!--scend--></th></tr></table><!--rf--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1308939/totem-of-elders\" class=\"q2\">Fire Nova damage extends the duration of your Flame Shock on the target by 1 sec. Against Beasts, this duration is extended by an additional 2 sec.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Relic"
+      ],
+      "types": [
+        "Totems"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259904,
+          "bossId": 4,
+          "chance": 11.8
+        }
+      ]
+    },
+    {
+      "id": 279497,
+      "name": "Warbelt of the Wildlord",
+      "quality": 4,
+      "icon": "inv_belt_24.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Warbelt of the Wildlord</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->268 Armor</span><br><span><!--stat4-->+26 Strength</span><br><span><!--stat7-->+18 Stamina</span><br><span><!--stat5-->+12 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 0.8%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->9</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279497:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259904,
+          "bossId": 4,
+          "chance": 2.67
         }
       ]
     },
@@ -1327,9 +1336,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 13.52
+          "chance": 14.63
         }
       ]
     },
@@ -1358,9 +1367,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 5.34
+          "chance": 5.53
         }
       ]
     },
@@ -1389,40 +1398,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 11.35
-        }
-      ]
-    },
-    {
-      "id": 278933,
-      "name": "Riptide Pendant",
-      "quality": 4,
-      "icon": "inv_jewelry_necklace_29.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Riptide Pendant</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Neck</td><th><!--scstart4:-3--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+17 Strength</span><br><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+7 Frost Resistance<!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278933:1:60:60-->",
-      "slots": [
-        "Neck"
-      ],
-      "types": [
-        "Amulets"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 5,
-          "bossId": 5,
-          "chance": 11.52
+          "chance": 10.71
         }
       ]
     },
@@ -1451,40 +1429,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 11.35
-        }
-      ]
-    },
-    {
-      "id": 279495,
-      "name": "Leggings of Overwhelming Power",
-      "quality": 4,
-      "icon": "inv_pants_cloth_18.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Leggings of Overwhelming Power</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->100 Armor</span><br><span><!--stat7-->+10 Stamina</span><br><span><!--stat5-->+18 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 75 / 75</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage done by Shadow spells and effects by up to <!--rtg88-->54.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279495:1:60:60-->",
-      "slots": [
-        "Legs"
-      ],
-      "types": [
-        "Cloth Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 5,
-          "bossId": 5,
-          "chance": 1.77
+          "chance": 11.75
         }
       ]
     },
@@ -1513,9 +1460,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 13.18
+          "chance": 13.36
         }
       ]
     },
@@ -1544,9 +1491,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 11.85
+          "chance": 10.94
         }
       ]
     },
@@ -1575,9 +1522,9 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 11.95
+          "chance": 11.52
         }
       ]
     },
@@ -1606,23 +1553,23 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 5,
+          "npcId": 259866,
           "bossId": 5,
-          "chance": 6.68
+          "chance": 7.03
         }
       ]
     },
     {
-      "id": 278991,
-      "name": "Ancient Verdict",
+      "id": 278933,
+      "name": "Riptide Pendant",
       "quality": 4,
-      "icon": "inv_hammer_10.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ancient Verdict</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->62</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:5--><span class=\"q1\">Mace</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->159 - 239 Damage</span></td>\n    <th>Speed <!--spd-->3.40</th>\n</tr></table><!--dps-->(58.53 damage per second)<br><span><!--stat4-->+20 Strength</span><br><span><!--stat7-->+30 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+15 Nature Resistance<!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->7.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278991:1:60:60-->",
+      "icon": "inv_jewelry_necklace_29.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Riptide Pendant</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->68</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Neck</td><th><!--scstart4:-3--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+17 Strength</span><br><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+7 Frost Resistance<!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278933:1:60:60-->",
       "slots": [
-        "Two-Hand"
+        "Neck"
       ],
       "types": [
-        "Two-Handed Maces"
+        "Amulets"
       ],
       "classes": [
         "Warrior",
@@ -1637,82 +1584,20 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 6,
-          "bossId": 6,
-          "chance": 0
+          "npcId": 259866,
+          "bossId": 5,
+          "chance": 10.83
         }
       ]
     },
     {
-      "id": 278992,
-      "name": "Barrow Bastion",
+      "id": 279495,
+      "name": "Leggings of Overwhelming Power",
       "quality": 4,
-      "icon": "inv_shield_1h_raidbarrowc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Barrow Bastion</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Off Hand</td><th><!--scstart4:6--><span class=\"q1\">Shield</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->2468 Armor</span><br>44 Block<br><span><!--stat7-->+15 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Nature Resistance<!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->6.</span><br><span class=\"q2\">Equip: Increases your chance to Dodge an attack by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278992:1:60:60-->",
+      "icon": "inv_pants_cloth_18.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Leggings of Overwhelming Power</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->100 Armor</span><br><span><!--stat7-->+10 Stamina</span><br><span><!--stat5-->+18 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 75 / 75</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage done by Shadow spells and effects by up to <!--rtg88-->54.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279495:1:60:60-->",
       "slots": [
-        "Off Hand"
-      ],
-      "types": [
-        "Shields"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 6,
-          "bossId": 6,
-          "chance": 0
-        }
-      ]
-    },
-    {
-      "id": 279512,
-      "name": "Ring of Feral Hunger",
-      "quality": 4,
-      "icon": "inv_jewelry_ring_24.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Feral Hunger</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+13 Strength</span><br><span><!--stat7-->+12 Stamina</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->13</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279512:1:60:60-->",
-      "slots": [
-        "Finger"
-      ],
-      "types": [
-        "Rings"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 6,
-          "bossId": 6,
-          "chance": 0
-        }
-      ]
-    },
-    {
-      "id": 279511,
-      "name": "Rootsilk Cuffs",
-      "quality": 4,
-      "icon": "inv_bracer_13.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Rootsilk Cuffs</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Wrist</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->44 Armor</span><br><span><!--stat7-->+13 Stamina</span><br><span><!--stat5-->+12 Intellect</span><br><span><!--stat50-->+110 Armor</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 35 / 35</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->22</span> and damage done by up to <span><!--rtg42-->7</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279511:1:60:60-->",
-      "slots": [
-        "Wrist"
+        "Legs"
       ],
       "types": [
         "Cloth Armor"
@@ -1730,21 +1615,23 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 6,
-          "bossId": 6,
-          "chance": 0
+          "npcId": 259866,
+          "bossId": 5,
+          "chance": 1.73
         }
       ]
     },
     {
-      "id": 18291,
-      "name": "Schematic: Force Reactive Disk",
-      "quality": 3,
-      "icon": "inv_scroll_05.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Schematic: Force Reactive Disk</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires <a href=\"https://www.wowhead.com/foreverforever/skill=202/engineering\" class=\"q1\">Engineering</a> (300)<br><span class=\"q2\">Use: <a href=\"https://www.wowhead.com/foreverforever/spell=22797/force-reactive-disk\">Teaches you how to make a Force Reactive Disk.</a></span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><br /><span class=\"q4\"><a href=\"https://www.wowhead.com/foreverforever/item=18168/force-reactive-disk\">Force Reactive Disk</a></span><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Off Hand</td><th><!--scstart4:6--><span class=\"q1\">Shield</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->2468 Armor</span><br>44 Block<br><span><!--stat7-->+11 Stamina</span><br><span><!--stat50-->+80 Armor</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120<br>Requires Level <!--rlvl-->60<br>Requires <a href=\"https://www.wowhead.com/foreverforever/skill=202/engineering\" class=\"q1\">Engineering</a> (300)<br><!--rr--><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=22618/force-reactive-disk\" class=\"q2\">When the shield blocks, it releases an electrical charge that damages all nearby enemies. This also has a chance of damaging the shield. (1s cooldown)</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><div class=\"q1 whtt-extra whtt-reagents\"><br />Requires <a href=\"https://www.wowhead.com/foreverforever/item=12360/arcanite-bar\">Arcanite Bar</a>&nbsp;(6), <a href=\"https://www.wowhead.com/foreverforever/item=16006/delicate-arcanite-converter\">Delicate Arcanite Converter</a>&nbsp;(2), <a href=\"https://www.wowhead.com/foreverforever/item=7082/essence-of-air\">Essence of Air</a>&nbsp;(8), <a href=\"https://www.wowhead.com/foreverforever/item=12803/living-essence\">Living Essence</a>&nbsp;(12), <a href=\"https://www.wowhead.com/foreverforever/item=7076/essence-of-earth\">Essence of Earth</a>&nbsp;(8)</div></td></tr></table>",
-      "slots": [],
+      "id": 278556,
+      "name": "Sayaadstep Sandals",
+      "quality": 4,
+      "icon": "inv_boots_cloth_13.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Sayaadstep Sandals</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Feet</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->74 Armor</span><br><span><!--stat7-->+12 Stamina</span><br><span><!--stat5-->+25 Intellect</span><br><span><!--stat6-->+11 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->37</span> and damage done by up to <span><!--rtg42-->13</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278556:1:60:60-->",
+      "slots": [
+        "Feet"
+      ],
       "types": [
-        "Engineering Schematics"
+        "Cloth Armor"
       ],
       "classes": [
         "Warrior",
@@ -1759,9 +1646,363 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 6,
+          "npcId": 259906,
           "bossId": 6,
-          "chance": 0
+          "chance": 8.06
+        }
+      ]
+    },
+    {
+      "id": 278670,
+      "name": "Edge of Obsession",
+      "quality": 4,
+      "icon": "inv_knife_1h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Edge of Obsession</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>One-Hand</td><th><!--scstart2:15--><span class=\"q1\">Dagger</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->65 - 121 Damage</span></td>\n    <th>Speed <!--spd-->1.80</th>\n</tr></table><!--dps-->(51.67 damage per second)<br><span><!--stat3-->+14 Agility</span><br><span><!--stat7-->+6 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: +<!--rtg127-->33 Attack Power against Demons.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278670:1:60:60-->",
+      "slots": [
+        "One-Hand"
+      ],
+      "types": [
+        "Daggers"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 11.29
+        }
+      ]
+    },
+    {
+      "id": 278916,
+      "name": "Waistguard of Hidden Splendor",
+      "quality": 4,
+      "icon": "inv_belt_28.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Waistguard of Hidden Splendor</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->445 Armor</span><br><span><!--stat7-->+7 Stamina</span><br><span><!--stat5-->+9 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 2.0%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->29</span> and damage done by up to <span><!--rtg42-->10</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278916:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 11.29
+        }
+      ]
+    },
+    {
+      "id": 278964,
+      "name": "Darlissa's Embrace",
+      "quality": 4,
+      "icon": "inv_chest_cloth_17.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Darlissa's Embrace</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Chest</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->107 Armor</span><br><span><!--stat7-->+19 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->30</span>.</span><br><span class=\"q2\">Equip: Your spells pierce <!--rtg47-->6 Magical Resistance.</span><br><span class=\"q2\">Equip: Increases damage done to Demons by magical spells and effects by up to <!--rtg135-->35.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278964:1:60:60-->",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 11.29
+        }
+      ]
+    },
+    {
+      "id": 278965,
+      "name": "Lover's Guile",
+      "quality": 4,
+      "icon": "inv_belt_25.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Lover's Guile</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->118 Armor</span><br><span><!--stat4-->+12 Strength</span><br><span><!--stat3-->+21 Agility</span><br><span><!--stat7-->+16 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.2%.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1294786/resist-charm-05\" class=\"q2\">Reduces the hit chance of Charm effects against you by 5%.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278965:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 20.97
+        }
+      ]
+    },
+    {
+      "id": 278966,
+      "name": "Footpads of Secret Trysts",
+      "quality": 4,
+      "icon": "inv_boots_03.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Footpads of Secret Trysts</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Feet</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->144 Armor</span><br><span><!--stat7-->+11 Stamina</span><br><span><!--stat5-->+10 Intellect</span><br><span><!--stat6-->+20 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278966:1:60:60-->",
+      "slots": [
+        "Feet"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 11.29
+        }
+      ]
+    },
+    {
+      "id": 278967,
+      "name": "Kilt of Eternal Devotion",
+      "quality": 4,
+      "icon": "inv_pants_mail_08.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Kilt of Eternal Devotion</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->390 Armor</span><br><span><!--stat7-->+16 Stamina</span><br><span><!--stat5-->+27 Intellect</span><br><span><!--stat6-->+12 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->44</span> and damage done by up to <span><!--rtg42-->15</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278967:1:60:60-->",
+      "slots": [
+        "Legs"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 1.61
+        }
+      ]
+    },
+    {
+      "id": 278968,
+      "name": "Mantle of Desire",
+      "quality": 4,
+      "icon": "inv_shoulder_31.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Mantle of Desire</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Shoulder</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->594 Armor</span><br><span><!--stat4-->+29 Strength</span><br><span><!--stat5-->+12 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases your attack speed and casting speed by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->14</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278968:1:60:60-->",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 8.06
+        }
+      ]
+    },
+    {
+      "id": 278969,
+      "name": "Idol of Primal Attraction",
+      "quality": 4,
+      "icon": "inv_relics_idolofferocity.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Idol of Primal Attraction</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Relic</td><th><!--scstart4:8--><span class=\"q1\">Idol</span><!--scend--></th></tr></table><!--rf--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1309062/idol-of-primal-attraction\" class=\"q2\">Shred damage extends the duration of your Rake on the target by 1 sec. Against Demons, this duration is extended by an additional 2 sec.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Relic"
+      ],
+      "types": [
+        "Idols"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 9.68
+        }
+      ]
+    },
+    {
+      "id": 279498,
+      "name": "Locket of Forbidden Love",
+      "quality": 4,
+      "icon": "inv_jewelry_necklace_05.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Locket of Forbidden Love</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Neck</td><th><!--scstart4:-3--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat3-->+10 Agility</span><br><span><!--stat7-->+10 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.5%.</span><br><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279498:1:60:60-->",
+      "slots": [
+        "Neck"
+      ],
+      "types": [
+        "Amulets"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259906,
+          "bossId": 6,
+          "chance": 6.45
+        }
+      ]
+    },
+    {
+      "id": 279034,
+      "name": "Corrupted Gloves of the Warden",
+      "quality": 4,
+      "icon": "inv_gauntlets_27.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Corrupted Gloves of the Warden</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><div class=\"wowhead-tooltip-item-classes\">Classes: <a href=\"https://www.wowhead.com/foreverforever/class=3/hunter\" class=\"c3\">Hunter</a>, <a href=\"https://www.wowhead.com/foreverforever/class=8/mage\" class=\"c8\">Mage</a>, <a href=\"https://www.wowhead.com/foreverforever/class=11/druid\" class=\"c11\">Druid</a></div></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Junk"
+      ],
+      "classes": [
+        "Hunter",
+        "Mage",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259905,
+          "bossId": 7,
+          "chance": 28.33
+        }
+      ]
+    },
+    {
+      "id": 279035,
+      "name": "Corrupted Gloves of the Sentinel",
+      "quality": 4,
+      "icon": "inv_gauntlets_27.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Corrupted Gloves of the Sentinel</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><div class=\"wowhead-tooltip-item-classes\">Classes: <a href=\"https://www.wowhead.com/foreverforever/class=2/paladin\" class=\"c2\">Paladin</a>, <a href=\"https://www.wowhead.com/foreverforever/class=4/rogue\" class=\"c4\">Rogue</a>, <a href=\"https://www.wowhead.com/foreverforever/class=5/priest\" class=\"c5\">Priest</a></div></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Junk"
+      ],
+      "classes": [
+        "Paladin",
+        "Rogue",
+        "Priest"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259905,
+          "bossId": 7,
+          "chance": 46.67
+        }
+      ]
+    },
+    {
+      "id": 279036,
+      "name": "Corrupted Gloves of the Harbinger",
+      "quality": 4,
+      "icon": "inv_gauntlets_27.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Corrupted Gloves of the Harbinger</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><div class=\"wowhead-tooltip-item-classes\">Classes: <a href=\"https://www.wowhead.com/foreverforever/class=1/warrior\" class=\"c1\">Warrior</a>, <a href=\"https://www.wowhead.com/foreverforever/class=7/shaman\" class=\"c7\">Shaman</a>, <a href=\"https://www.wowhead.com/foreverforever/class=9/warlock\" class=\"c9\">Warlock</a></div></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Junk"
+      ],
+      "classes": [
+        "Warrior",
+        "Shaman",
+        "Warlock"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259905,
+          "bossId": 7,
+          "chance": 25.0
         }
       ]
     }
