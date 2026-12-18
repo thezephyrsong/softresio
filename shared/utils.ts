@@ -75,9 +75,11 @@ export const sumSrPlus = (srPluses: SrPlus[]) => {
   )
 }
 
+// WoW: Forever names are a first name and a surname ("Zae Zephyrine"), so spaces are kept
+// and each word gets a capital. A trailing space is allowed while typing; the server trims it.
 export const formatCharacterName = (characterName: string) => {
-  const cleaned = characterName.toLowerCase().replace(/[^a-zA-Z]/g, "")
-  return cleaned.charAt(0).toUpperCase() + cleaned.slice(1)
+  return characterName.toLowerCase().replace(/[^\p{L} ]/gu, "").replace(/ {2,}/g, " ")
+    .replace(/^ /, "").replace(/(^| )\p{L}/gu, (m) => m.toUpperCase())
 }
 
 // Generic "this boss wasn't attempted this raid" filter. Used for any

@@ -168,7 +168,7 @@ export const CreateSr = (
           }}
           renderOption={renderClassSpec(myCharacters)}
           w="200"
-          maxLength={12}
+          maxLength={30}
           label="Character name"
           placeholder="Character name"
           data={myCharacters.map((e) => ({
