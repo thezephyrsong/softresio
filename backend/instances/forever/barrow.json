@@ -9,7 +9,7 @@
       "name": "Chillhowl"
     },
     {
-      "id": 2,
+      "id": 2,  
       "name": "Khalith the Dreadspinner"
     },
     {
@@ -298,6 +298,874 @@
     }
   ],
   "items": [
+    {
+      "id": 276786,
+      "name": "Quel'Shalla, the Perfect Darkness",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Quel'Shalla, the Perfect Darkness</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><table width=\"100%\"><tr><td>Main Hand</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Main Hand"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 7,
+          "bossId": 7,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 277172,
+      "name": "Corrupted Chillhowl Shard",
+      "quality": 3,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Corrupted Chillhowl Shard</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 0,
+          "bossId": 0,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 277174,
+      "name": "Corrupted Dreadspinner Shard",
+      "quality": 3,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Corrupted Dreadspinner Shard</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 2,
+          "bossId": 2,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 277175,
+      "name": "Corrupted Tangleclaw Shard",
+      "quality": 3,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Corrupted Tangleclaw Shard</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 1,
+          "bossId": 1,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 277178,
+      "name": "Corrupted Sorrowful Shard",
+      "quality": 3,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Corrupted Sorrowful Shard</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 3,
+          "bossId": 3,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 277179,
+      "name": "Corrupted Amethrax Shard",
+      "quality": 3,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Corrupted Amethrax Shard</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 4,
+          "bossId": 4,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278608,
+      "name": "Demonhide Harness",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Demonhide Harness</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Chest</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278613,
+      "name": "Pit Lord Pauldrons",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pit Lord Pauldrons</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Shoulder</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278655,
+      "name": "Felclaw Gauntlets",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Felclaw Gauntlets</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Hands</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278678,
+      "name": "Drazhuul, Harvester of Empires",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Drazhuul, Harvester of Empires</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><table width=\"100%\"><tr><td>Two-Hand</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Two-Hand"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278913,
+      "name": "Umbrinoth's Heart",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Umbrinoth's Heart</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278917,
+      "name": "Drape of the Black March",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Drape of the Black March</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Back</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Back"
+      ],
+      "types": [
+        "Cloaks"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278922,
+      "name": "Legion Commander Mantle",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Legion Commander Mantle</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Shoulder</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278923,
+      "name": "Grips of Tortured Worlds",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Grips of Tortured Worlds</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Hands</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278924,
+      "name": "Mooncrusher Handguards",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Mooncrusher Handguards</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Hands</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278925,
+      "name": "Skullforged Pauldrons",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Skullforged Pauldrons</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Shoulder</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278944,
+      "name": "Waistguard of the Inexorable",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Waistguard of the Inexorable</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Waist</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 7,
+          "bossId": 7,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278946,
+      "name": "Deepburn Mantle",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Deepburn Mantle</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278956,
+      "name": "Doomseer Breastplate",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Doomseer Breastplate</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Chest</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278978,
+      "name": "Bracers of Unending Watch",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Bracers of Unending Watch</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Wrists</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Wrists"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 7,
+          "bossId": 7,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278985,
+      "name": "Felbrand",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Felbrand</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><table width=\"100%\"><tr><td>Main Hand</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Main Hand"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 278990,
+      "name": "Left Tusk of Umbrinoth",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Left Tusk of Umbrinoth</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Trinket</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Trinket"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 279298,
+      "name": "Formula: Totem of Urgency",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Formula: Totem of Urgency</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 9,
+          "bossId": 9,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 279301,
+      "name": "Pattern: Elderwild Waistcord",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pattern: Elderwild Waistcord</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 9,
+          "bossId": 9,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 279308,
+      "name": "Plans: Ironwood Blade",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Plans: Ironwood Blade</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 9,
+          "bossId": 9,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 279319,
+      "name": "Pattern: Cloak of Earth and Sky",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pattern: Cloak of Earth and Sky</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->1</span></td></tr></table>",
+      "slots": [
+        "Unknown"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 9,
+          "bossId": 9,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 279503,
+      "name": "Talons of the Iron Raven",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Talons of the Iron Raven</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><table width=\"100%\"><tr><td>Hands</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 7,
+          "bossId": 7,
+          "chance": 0.0
+        }
+      ]
+    },
+    {
+      "id": 280573,
+      "name": "Right Tusk of Umbrinoth",
+      "quality": 4,
+      "icon": "inv_misc_questionmark.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Right Tusk of Umbrinoth</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><table width=\"100%\"><tr><td>Trinket</td></tr></table></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br></td></tr></table>",
+      "slots": [
+        "Trinket"
+      ],
+      "types": [
+        "Unknown"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 8,
+          "bossId": 8,
+          "chance": 0.0
+        }
+      ]
+    },
     {
       "id": 18204,
       "name": "Eskhandar's Pelt",
