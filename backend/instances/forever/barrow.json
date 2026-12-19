@@ -9,7 +9,7 @@
       "name": "Chillhowl"
     },
     {
-      "id": 2,  
+      "id": 2,
       "name": "Khalith the Dreadspinner"
     },
     {
@@ -323,7 +323,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 7,
+          "npcId": 665113,
           "bossId": 7,
           "chance": 0.0
         }
@@ -354,8 +354,8 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 0,
-          "bossId": 0,
+          "npcId": 259867,
+          "bossId": 1,
           "chance": 0.0
         }
       ]
@@ -385,7 +385,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 2,
+          "npcId": 259902,
           "bossId": 2,
           "chance": 0.0
         }
@@ -416,8 +416,8 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 1,
-          "bossId": 1,
+          "npcId": 259904,
+          "bossId": 4,
           "chance": 0.0
         }
       ]
@@ -447,8 +447,8 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 3,
-          "bossId": 3,
+          "npcId": 259866,
+          "bossId": 5,
           "chance": 0.0
         }
       ]
@@ -478,8 +478,8 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 4,
-          "bossId": 4,
+          "npcId": 259907,
+          "bossId": 3,
           "chance": 0.0
         }
       ]
@@ -509,7 +509,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -540,7 +540,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -571,7 +571,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -602,7 +602,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -633,7 +633,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -664,7 +664,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -695,7 +695,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -726,7 +726,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -757,7 +757,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -788,7 +788,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -819,7 +819,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 7,
+          "npcId": 665113,
           "bossId": 7,
           "chance": 0.0
         }
@@ -850,7 +850,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -881,7 +881,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -912,7 +912,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 7,
+          "npcId": 665113,
           "bossId": 7,
           "chance": 0.0
         }
@@ -943,7 +943,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -974,7 +974,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -1005,9 +1005,79 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 9,
+          "npcId": 259913,
           "bossId": 9,
           "chance": 0.0
+        },
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.03
+        },
+        {
+          "npcId": 260451,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 260455,
+          "bossId": 10,
+          "chance": 0.12
+        },
+        {
+          "npcId": 265694,
+          "bossId": 10,
+          "chance": 0.55
+        },
+        {
+          "npcId": 266590,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 266592,
+          "bossId": 10,
+          "chance": 0.07
+        },
+        {
+          "npcId": 266598,
+          "bossId": 10,
+          "chance": 0.08
+        },
+        {
+          "npcId": 266605,
+          "bossId": 10,
+          "chance": 0.35
+        },
+        {
+          "npcId": 267531,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 267532,
+          "bossId": 10,
+          "chance": 0.06
+        },
+        {
+          "npcId": 267799,
+          "bossId": 10,
+          "chance": 0.33
+        },
+        {
+          "npcId": 267967,
+          "bossId": 10,
+          "chance": 0.23
+        },
+        {
+          "npcId": 271411,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 271412,
+          "bossId": 10,
+          "chance": 0.25
         }
       ]
     },
@@ -1036,9 +1106,64 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 9,
+          "npcId": 259913,
           "bossId": 9,
           "chance": 0.0
+        },
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.03
+        },
+        {
+          "npcId": 260575,
+          "bossId": 10,
+          "chance": 0.26
+        },
+        {
+          "npcId": 266590,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 266592,
+          "bossId": 10,
+          "chance": 0.07
+        },
+        {
+          "npcId": 266605,
+          "bossId": 10,
+          "chance": 0.35
+        },
+        {
+          "npcId": 267531,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 267533,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 267799,
+          "bossId": 10,
+          "chance": 0.33
+        },
+        {
+          "npcId": 267834,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 267968,
+          "bossId": 10,
+          "chance": 0.2
+        },
+        {
+          "npcId": 271411,
+          "bossId": 10,
+          "chance": 0.11
         }
       ]
     },
@@ -1067,9 +1192,49 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 9,
+          "npcId": 259913,
           "bossId": 9,
           "chance": 0.0
+        },
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.02
+        },
+        {
+          "npcId": 260433,
+          "bossId": 10,
+          "chance": 0.35
+        },
+        {
+          "npcId": 260451,
+          "bossId": 10,
+          "chance": 0.09
+        },
+        {
+          "npcId": 265713,
+          "bossId": 10,
+          "chance": 0.45
+        },
+        {
+          "npcId": 266590,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 267533,
+          "bossId": 10,
+          "chance": 0.08
+        },
+        {
+          "npcId": 267967,
+          "bossId": 10,
+          "chance": 0.23
+        },
+        {
+          "npcId": 271405,
+          "bossId": 10,
+          "chance": 0.07
         }
       ]
     },
@@ -1098,9 +1263,54 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 9,
+          "npcId": 259913,
           "bossId": 9,
           "chance": 0.0
+        },
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.01
+        },
+        {
+          "npcId": 260433,
+          "bossId": 10,
+          "chance": 0.17
+        },
+        {
+          "npcId": 260455,
+          "bossId": 10,
+          "chance": 0.12
+        },
+        {
+          "npcId": 265694,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 266598,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 266749,
+          "bossId": 10,
+          "chance": 0.06
+        },
+        {
+          "npcId": 267531,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 267834,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 271405,
+          "bossId": 10,
+          "chance": 0.07
         }
       ]
     },
@@ -1129,7 +1339,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 7,
+          "npcId": 665113,
           "bossId": 7,
           "chance": 0.0
         }
@@ -1160,7 +1370,7 @@
       ],
       "dropsFrom": [
         {
-          "npcId": 8,
+          "npcId": 651023,
           "bossId": 8,
           "chance": 0.0
         }
@@ -8926,100 +9136,6 @@
       ]
     },
     {
-      "id": 279298,
-      "name": "Formula: Totem of Urgency",
-      "quality": 4,
-      "icon": "inv_scroll_06.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Formula: Totem of Urgency</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->1</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires <a href=\"https://www.wowhead.com/foreverforever/skill=333/enchanting\" class=\"q1\">Enchanting</a> (300)<br><span class=\"q2\">Use: <a href=\"https://www.wowhead.com/foreverforever/spell=1306523/totem-of-urgency\">Teaches you how to craft Totem of Urgency.</a></span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><br /><span class=\"q4\"><a href=\"https://www.wowhead.com/foreverforever/item=279249/totem-of-urgency\">Totem of Urgency</a></span><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Relic</td><th><!--scstart4:9--><span class=\"q1\">Totem</span><!--scend--></th></tr></table><!--rf--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps-->Requires Level <!--rlvl-->60<br><!--rr--><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1306448/lesser-healing-wave-crit-chance\" class=\"q2\">Increases the critical strike chance of your Lesser Healing Wave spell by 4%.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><div class=\"q1 whtt-extra whtt-reagents\"><br />Requires <a href=\"https://www.wowhead.com/foreverforever/item=274030/malleable-essence-of-nature\">Malleable Essence of Nature</a>, <a href=\"https://www.wowhead.com/foreverforever/item=20725/nexus-crystal\">Nexus Crystal</a>, <a href=\"https://www.wowhead.com/foreverforever/item=16203/greater-eternal-essence\">Greater Eternal Essence</a>&nbsp;(2), <a href=\"https://www.wowhead.com/foreverforever/item=16204/illusion-dust\">Illusion Dust</a>&nbsp;(12)</div></td></tr></table>",
-      "slots": [],
-      "types": [
-        "Enchanting Formulae"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.03
-        },
-        {
-          "npcId": 260451,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 260455,
-          "bossId": 10,
-          "chance": 0.12
-        },
-        {
-          "npcId": 265694,
-          "bossId": 10,
-          "chance": 0.55
-        },
-        {
-          "npcId": 266590,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 266592,
-          "bossId": 10,
-          "chance": 0.07
-        },
-        {
-          "npcId": 266598,
-          "bossId": 10,
-          "chance": 0.08
-        },
-        {
-          "npcId": 266605,
-          "bossId": 10,
-          "chance": 0.35
-        },
-        {
-          "npcId": 267531,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 267532,
-          "bossId": 10,
-          "chance": 0.06
-        },
-        {
-          "npcId": 267799,
-          "bossId": 10,
-          "chance": 0.33
-        },
-        {
-          "npcId": 267967,
-          "bossId": 10,
-          "chance": 0.23
-        },
-        {
-          "npcId": 271411,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 271412,
-          "bossId": 10,
-          "chance": 0.25
-        }
-      ]
-    },
-    {
       "id": 279299,
       "name": "Formula: Idol of Swiftness",
       "quality": 4,
@@ -9164,85 +9280,6 @@
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.07
-        },
-        {
-          "npcId": 271411,
-          "bossId": 10,
-          "chance": 0.11
-        }
-      ]
-    },
-    {
-      "id": 279301,
-      "name": "Pattern: Elderwild Waistcord",
-      "quality": 4,
-      "icon": "inv_scroll_06.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pattern: Elderwild Waistcord</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->1</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires <a href=\"https://www.wowhead.com/foreverforever/skill=165/leatherworking\" class=\"q1\">Leatherworking</a> (300)<br><span class=\"q2\">Use: <a href=\"https://www.wowhead.com/foreverforever/spell=1306526/elderwild-waistcord\">Teaches you how to craft Elderwild Waistcord.</a></span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><br /><span class=\"q4\"><a href=\"https://www.wowhead.com/foreverforever/item=279252/elderwild-waistcord\">Elderwild Waistcord</a></span><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->111 Armor</span><br><span><!--stat7-->+21 Stamina</span><br><span><!--stat6-->+18 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->30</span> and damage done by up to <span><!--rtg42-->10</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><!--i?279301:1:60:60--><div class=\"q1 whtt-extra whtt-reagents\"><br />Requires <a href=\"https://www.wowhead.com/foreverforever/item=274030/malleable-essence-of-nature\">Malleable Essence of Nature</a>&nbsp;(2), <a href=\"https://www.wowhead.com/foreverforever/item=248824/fel-hide\">Fel Hide</a>, <a href=\"https://www.wowhead.com/foreverforever/item=248825/fel-leather\">Fel Leather</a>&nbsp;(12)</div></td></tr></table>",
-      "slots": [],
-      "types": [
-        "Leatherworking Patterns"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.03
-        },
-        {
-          "npcId": 260575,
-          "bossId": 10,
-          "chance": 0.26
-        },
-        {
-          "npcId": 266590,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 266592,
-          "bossId": 10,
-          "chance": 0.07
-        },
-        {
-          "npcId": 266605,
-          "bossId": 10,
-          "chance": 0.35
-        },
-        {
-          "npcId": 267531,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 267533,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 267799,
-          "bossId": 10,
-          "chance": 0.33
-        },
-        {
-          "npcId": 267834,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 267968,
-          "bossId": 10,
-          "chance": 0.2
         },
         {
           "npcId": 271411,
@@ -9637,70 +9674,6 @@
       ]
     },
     {
-      "id": 279308,
-      "name": "Plans: Ironwood Blade",
-      "quality": 4,
-      "icon": "inv_scroll_06.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Plans: Ironwood Blade</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->1</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires <a href=\"https://www.wowhead.com/foreverforever/skill=164/blacksmithing\" class=\"q1\">Blacksmithing</a> (300)<br><span class=\"q2\">Use: <a href=\"https://www.wowhead.com/foreverforever/spell=1306533/ironwood-blade\">Teaches you how to craft Ironwood Blade.</a></span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><br /><span class=\"q4\"><a href=\"https://www.wowhead.com/foreverforever/item=279259/ironwood-blade\">Ironwood Blade</a></span><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when equipped<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>One-Hand</td><th><!--scstart2:7--><span class=\"q1\">Sword</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->79 - 148 Damage</span></td>\n    <th>Speed <!--spd-->2.40</th>\n</tr></table><!--dps-->(47.29 damage per second)<br><span><!--stat4-->+8 Strength</span><br><span><!--stat7-->+12 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 105 / 105<br>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><!--i?279308:1:60:60--><div class=\"q1 whtt-extra whtt-reagents\"><br />Requires <a href=\"https://www.wowhead.com/foreverforever/item=274030/malleable-essence-of-nature\">Malleable Essence of Nature</a>&nbsp;(2), <a href=\"https://www.wowhead.com/foreverforever/item=251290/legionite-bar\">Legionite Bar</a>, <a href=\"https://www.wowhead.com/foreverforever/item=251291/heavy-thorium-bar\">Heavy Thorium Bar</a>&nbsp;(14)</div></td></tr></table>",
-      "slots": [],
-      "types": [
-        "Blacksmithing Plans"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.02
-        },
-        {
-          "npcId": 260433,
-          "bossId": 10,
-          "chance": 0.35
-        },
-        {
-          "npcId": 260451,
-          "bossId": 10,
-          "chance": 0.09
-        },
-        {
-          "npcId": 265713,
-          "bossId": 10,
-          "chance": 0.45
-        },
-        {
-          "npcId": 266590,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 267533,
-          "bossId": 10,
-          "chance": 0.08
-        },
-        {
-          "npcId": 267967,
-          "bossId": 10,
-          "chance": 0.23
-        },
-        {
-          "npcId": 271405,
-          "bossId": 10,
-          "chance": 0.07
-        }
-      ]
-    },
-    {
       "id": 279313,
       "name": "Plans: Heavy Thorium Gauntlets",
       "quality": 4,
@@ -10077,68 +10050,6 @@
           "npcId": 271411,
           "bossId": 10,
           "chance": 0.11
-        }
-      ]
-    },
-    {
-      "id": 279319,
-      "name": "Pattern: Cloak of Earth and Sky",
-      "quality": 4,
-      "icon": "inv_scroll_06.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pattern: Cloak of Earth and Sky</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->1</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires <a href=\"https://www.wowhead.com/foreverforever/skill=197/tailoring\" class=\"q1\">Tailoring</a> (300)<br><span class=\"q2\">Use: <a href=\"https://www.wowhead.com/foreverforever/spell=1306544/cloak-of-earth-and-sky\">Teaches you how to craft Cloak of Earth and Sky.</a></span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><br /><span class=\"q4\"><a href=\"https://www.wowhead.com/foreverforever/item=279270/cloak-of-earth-and-sky\">Cloak of Earth and Sky</a></span><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Back</td></tr></table><!--rf--><span><!--amr-->50 Armor</span><br><span><!--stat7-->+16 Stamina</span><br><span><!--stat6-->+14 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><div class=\"wowhead-tooltip-item-classes\">Classes: <a href=\"https://www.wowhead.com/foreverforever/class=7/shaman\" class=\"c7\">Shaman</a>, <a href=\"https://www.wowhead.com/foreverforever/class=11/druid\" class=\"c11\">Druid</a></div>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases damage done by Fire spells and effects by up to <!--rtg85-->15.</span><br><span class=\"q2\">Equip: Increases damage done by Nature spells and effects by up to <!--rtg86-->15.</span><br><span class=\"q2\">Equip: Increases damage done by Arcane spells and effects by up to <!--rtg89-->15.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--><!--i?279319:1:60:60--><div class=\"q1 whtt-extra whtt-reagents\"><br />Requires <a href=\"https://www.wowhead.com/foreverforever/item=274030/malleable-essence-of-nature\">Malleable Essence of Nature</a>, <a href=\"https://www.wowhead.com/foreverforever/item=14342/mooncloth\">Mooncloth</a>, <a href=\"https://www.wowhead.com/foreverforever/item=14048/bolt-of-runecloth\">Bolt of Runecloth</a>&nbsp;(5)</div></td></tr></table>",
-      "slots": [],
-      "types": [
-        "Tailoring Patterns"
-      ],
-      "classes": [
-        "Shaman",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.01
-        },
-        {
-          "npcId": 260433,
-          "bossId": 10,
-          "chance": 0.17
-        },
-        {
-          "npcId": 260455,
-          "bossId": 10,
-          "chance": 0.12
-        },
-        {
-          "npcId": 265694,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 266598,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 266749,
-          "bossId": 10,
-          "chance": 0.06
-        },
-        {
-          "npcId": 267531,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 267834,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 271405,
-          "bossId": 10,
-          "chance": 0.07
         }
       ]
     },
