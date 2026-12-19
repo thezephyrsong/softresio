@@ -16,6 +16,7 @@ GUIDE = "https://www.wowhead.com/forever/guide/raids/{}/rewards-loot-item-levels
 OVERVIEW = "https://www.wowhead.com/forever/guide/raids/{}"
 NPC_PAGE = "https://www.wowhead.com/forever/npc={}"
 OBJECT_PAGE = "https://www.wowhead.com/forever/object={}"
+ZONE_PAGE = "https://www.wowhead.com/forever/zone={}"
 ITEM_XML = "https://www.wowhead.com/forever/item={}&xml"
 # Loot the guides leave out (secret bosses, chests, separate encounters): guide slug -> [(name, "npc"|"object", id)]
 EXTRA_SOURCES = {
@@ -25,6 +26,10 @@ EXTRA_SOURCES = {
         ("Darlissa and Ravus", "npc", 259905),  # Ravus drops the tier pieces
         ("Del'lynar Songwood", "object", 665113), # Del'lynar's Effects
         ("Umbrinoth", "npc", 259913),             # secret boss
+	("Trash", "zone", 16871),
+    ],
+    "hyjal-summit": [
+        ("Trash", "zone", 16597),
     ],
 }
 # Bosses whose pages can't be worked out automatically: guide slug -> {guide section name: [(kind, id, page name)]}
@@ -33,7 +38,7 @@ MANUAL_SOURCES = {
         "Time-Lost Battalion": [("npc", 250081, "Vaelorian")],
         "Council of Thorns": [("npc", 250085, "Mave Whisperwind")],
         "Gharalis the Abyssal": [("npc", 250075, "Gharalis the Abyssal")],
-        "Nythus the Dreambound": [("npc", 250078, "Nythus the Dreambound")],
+        "Nythus the Dreambound": [("object", 673725, "Dreambound Cache")],
         "The Wild King": [("npc", 256466, "The Wild King")],
     },
     "onyxias-lair-overview": {"Onyxia": [("npc", 10184, "Onyxia")]},
@@ -131,18 +136,27 @@ def listing_rows(page):
     raise RuntimeError("no drop table found")
 
 def source_drops(kind, source_id):
-    """Observed drops of one NPC or object: {item id: row with count/outof/quality/slot/name}, cached on disk."""
+    """Observed drops of one NPC, object, or zone: {item id: row}, cached on disk."""
     path = CACHE / f"{kind}_{source_id}.json"
     if path.exists():
         rows = json.loads(path.read_text())
     else:
+        url_map = {"npc": NPC_PAGE, "object": OBJECT_PAGE, "zone": ZONE_PAGE}
         try:
-            page = get((NPC_PAGE if kind == "npc" else OBJECT_PAGE).format(source_id), patient=False).text
+            page = get(url_map[kind].format(source_id), patient=False).text
         except requests.HTTPError as e:
             raise RuntimeError(f"{e}; Wowhead blocks scripts on these pages, use the browser export (see browser_export.js)")
         rows = listing_rows(page)
         CACHE.mkdir(exist_ok=True)
         path.write_text(json.dumps(rows))
+
+    # On a zone page, the 'drops' listview includes BOTH boss drops and zone/trash drops.
+    # Only keep rows where sourcemore has the zone ID ("z") and no NPC/boss fields ("t", "bd").
+    if kind == "zone":
+        rows = [
+            r for r in rows
+            if any("z" in s and "t" not in s and "bd" not in s for s in r.get("sourcemore", []))
+        ]
     return {r["id"]: r for r in rows if "id" in r}
 
 def npc_drops(npc_id):

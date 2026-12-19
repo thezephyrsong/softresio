@@ -55,6 +55,10 @@
     {
       "id": 13,
       "name": "The Wild King"
+    },
+    {
+      "id": 14,
+      "name": "Trash"
     }
   ],
   "npcs": [
@@ -122,6 +126,11 @@
       "id": 256466,
       "name": "The Wild King",
       "bossId": 13
+    },
+    {
+      "id": 16597,
+      "name": "Trash",
+      "bossId": 14
     }
   ],
   "items": [
@@ -2818,6 +2827,11 @@
           "npcId": 250081,
           "bossId": 6,
           "chance": 12.5
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -3097,6 +3111,11 @@
           "npcId": 250081,
           "bossId": 6,
           "chance": 12.07
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -3252,6 +3271,11 @@
           "npcId": 250081,
           "bossId": 6,
           "chance": 11.21
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -5617,6 +5641,11 @@
           "npcId": 250085,
           "bossId": 11,
           "chance": 6.45
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -5828,6 +5857,11 @@
           "npcId": 673725,
           "bossId": 12,
           "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -5890,6 +5924,11 @@
           "npcId": 673725,
           "bossId": 12,
           "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -5951,6 +5990,11 @@
         {
           "npcId": 673725,
           "bossId": 12,
+          "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
           "chance": 0
         }
       ]
@@ -6107,6 +6151,11 @@
           "npcId": 673725,
           "bossId": 12,
           "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -6138,6 +6187,11 @@
           "npcId": 673725,
           "bossId": 12,
           "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -6168,6 +6222,11 @@
         {
           "npcId": 673725,
           "bossId": 12,
+          "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
           "chance": 0
         }
       ]
@@ -6262,6 +6321,11 @@
           "npcId": 256466,
           "bossId": 13,
           "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -6285,6 +6349,11 @@
           "npcId": 256466,
           "bossId": 13,
           "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
         }
       ]
     },
@@ -6307,6 +6376,11 @@
         {
           "npcId": 256466,
           "bossId": 13,
+          "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
           "chance": 0
         }
       ]
@@ -6332,6 +6406,11 @@
         {
           "npcId": 256466,
           "bossId": 13,
+          "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
           "chance": 0
         }
       ]
@@ -6363,6 +6442,257 @@
         {
           "npcId": 256466,
           "bossId": 13,
+          "chance": 0
+        },
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278456,
+      "name": "Rootbinder's Boots",
+      "quality": 4,
+      "icon": "inv_boots_cloth_04.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Rootbinder's Boots</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Feet</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->144 Armor</span><br><span><!--stat7-->+21 Stamina</span><br><span><!--stat5-->+11 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->24</span> and damage done by up to <span><!--rtg42-->8</span> for all magical spells and effects.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Use: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1307519/rootbinders-will\" class=\"q2\">Call upon nature's protection for 10 sec. The first enemy to strike you with a melee attack becomes Rooted for 10 sec.</a> (6 Min Cooldown)<!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278456:1:60:60-->",
+      "slots": [
+        "Feet"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279513,
+      "name": "Dream's Divide",
+      "quality": 4,
+      "icon": "inv_throwingknife_06.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Dream's Divide</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->62</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Main Hand</td><th><!--scstart2:15--><span class=\"q1\">Dagger</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->37 - 70 Damage</span></td>\n    <th>Speed <!--spd-->1.80</th>\n</tr></table><!--dps-->(29.72 damage per second)<br><span><!--stat7-->+11 Stamina</span><br><span><!--stat5-->+7 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 75 / 75</td></tr></table><table><tr><td>Requires Level <!--rlvl-->57<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->90</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279513:1:60:57-->",
+      "slots": [
+        "Main Hand"
+      ],
+      "types": [
+        "Daggers"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279514,
+      "name": "Springtide Sash",
+      "quality": 4,
+      "icon": "inv_belt_21.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Springtide Sash</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->111 Armor</span><br><span><!--stat7-->+16 Stamina</span><br><span><!--stat5-->+24 Intellect</span><!--ebstats--><br><span class=\"q2\">Restores +<!--rtg43-->4 mana per 5 sec.</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 40 / 40</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->24</span> and damage done by up to <span><!--rtg42-->8</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279514:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279515,
+      "name": "Howling Peak Helm",
+      "quality": 4,
+      "icon": "inv_helm_mail_skybornec60_b_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Howling Peak Helm</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->338 Armor</span><br><span><!--stat3-->+27 Agility</span><br><span><!--stat7-->+19 Stamina</span><br><span><!--stat5-->+21 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Frost Resistance<!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><!--itemEffects:0--><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Head"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279516,
+      "name": "Overgrowth Leggings",
+      "quality": 4,
+      "icon": "inv_pants_leather_12.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Overgrowth Leggings</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->364 Armor</span><br><span><!--stat7-->+24 Stamina</span><br><span><!--stat5-->+21 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 105 / 105</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->27</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279516:1:60:60-->",
+      "slots": [
+        "Legs"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279517,
+      "name": "Frost Giant Belt",
+      "quality": 4,
+      "icon": "inv_belt_14.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Frost Giant Belt</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->415 Armor</span><br><span><!--stat4-->+24 Strength</span><br><span><!--stat7-->+11 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Frost Resistance<!--e--><!--ps--><br>Durability 55 / 55</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279517:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279518,
+      "name": "Nordrassil's Ward",
+      "quality": 4,
+      "icon": "inv_jewelry_ring_64.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Nordrassil's Ward</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+8 Strength</span><br><span><!--stat7-->+18 Stamina</span><br><span><!--stat50-->+80 Armor</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->8.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279518:1:60:60-->",
+      "slots": [
+        "Finger"
+      ],
+      "types": [
+        "Rings"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279519,
+      "name": "Gift of Cenarius",
+      "quality": 4,
+      "icon": "ability_druid_forceofnature.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gift of Cenarius</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><br><span class=\"toycolor\">Toy</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Use: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1308250/gift-of-cenarius\" class=\"q2\">Receive Cenarius' Gift for 5 min.</a> (30 Min Cooldown)<!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [],
+      "types": [
+        "Miscellaneous (Armor)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16597,
+          "bossId": 14,
           "chance": 0
         }
       ]

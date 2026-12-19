@@ -11,22 +11,22 @@
       ]
     },
     {
-      "name": "Amethrax",
-      "sources": [
-        {
-          "kind": "npc",
-          "id": 259907,
-          "name": "Amethrax"
-        }
-      ]
-    },
-    {
       "name": "Khalith the Dreadspinner",
       "sources": [
         {
           "kind": "npc",
           "id": 259902,
           "name": "Khalith the Dreadspinner"
+        }
+      ]
+    },
+    {
+      "name": "Amethrax",
+      "sources": [
+        {
+          "kind": "npc",
+          "id": 259907,
+          "name": "Amethrax"
         }
       ]
     },
@@ -56,12 +56,12 @@
         {
           "kind": "npc",
           "id": 259906,
-          "name": "Darlissa"
+          "name": "Darlissa and Ravus"
         },
         {
           "kind": "npc",
           "id": 259905,
-          "name": "Ravus"
+          "name": "Darlissa and Ravus"
         }
       ]
     },
@@ -92,6 +92,16 @@
           "kind": "npc",
           "id": 259913,
           "name": "Umbrinoth"
+        }
+      ]
+    },
+    {
+      "name": "Trash",
+      "sources": [
+        {
+          "kind": "zone",
+          "id": 16871,
+          "name": "Trash"
         }
       ]
     }
@@ -224,6 +234,16 @@
           "kind": "npc",
           "id": 256466,
           "name": "The Wild King"
+        }
+      ]
+    },
+    {
+      "name": "Trash",
+      "sources": [
+        {
+          "kind": "zone",
+          "id": 16597,
+          "name": "Trash"
         }
       ]
     }

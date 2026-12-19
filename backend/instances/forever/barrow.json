@@ -10,11 +10,11 @@
     },
     {
       "id": 2,
-      "name": "Amethrax"
+      "name": "Khalith the Dreadspinner"
     },
     {
       "id": 3,
-      "name": "Khalith the Dreadspinner"
+      "name": "Amethrax"
     },
     {
       "id": 4,
@@ -39,6 +39,10 @@
     {
       "id": 9,
       "name": "Umbrinoth"
+    },
+    {
+      "id": 10,
+      "name": "Trash"
     }
   ],
   "npcs": [
@@ -48,13 +52,13 @@
       "bossId": 1
     },
     {
-      "id": 259907,
-      "name": "Amethrax",
+      "id": 259902,
+      "name": "Khalith the Dreadspinner",
       "bossId": 2
     },
     {
-      "id": 259902,
-      "name": "Khalith the Dreadspinner",
+      "id": 259907,
+      "name": "Amethrax",
       "bossId": 3
     },
     {
@@ -69,12 +73,12 @@
     },
     {
       "id": 259906,
-      "name": "Darlissa",
+      "name": "Darlissa and Ravus",
       "bossId": 6
     },
     {
       "id": 259905,
-      "name": "Ravus",
+      "name": "Darlissa and Ravus",
       "bossId": 6
     },
     {
@@ -91,6 +95,11 @@
       "id": 259913,
       "name": "Umbrinoth",
       "bossId": 9
+    },
+    {
+      "id": 16871,
+      "name": "Trash",
+      "bossId": 10
     }
   ],
   "items": [
@@ -405,316 +414,6 @@
       ]
     },
     {
-      "id": 278614,
-      "name": "Strataspike",
-      "quality": 4,
-      "icon": "inv_polearm_2h_raidbarrowc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Strataspike</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:6--><span class=\"q1\">Polearm</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->193 - 290 Damage</span></td>\n    <th>Speed <!--spd-->3.60</th>\n</tr></table><!--dps-->(67.08 damage per second)<br><span><!--stat3-->+25 Agility</span><br><span><!--stat7-->+14 Stamina</span><br><span><!--stat5-->+24 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: +<!--rtg130-->42 Attack Power against Giants.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278614:1:60:60-->",
-      "slots": [
-        "Two-Hand"
-      ],
-      "types": [
-        "Polearms"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 12.54
-        }
-      ]
-    },
-    {
-      "id": 278658,
-      "name": "Crystalline Rampart",
-      "quality": 4,
-      "icon": "inv_shield_1h_raidbarrowc60_d_01.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crystalline Rampart</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Off Hand</td><th><!--scstart4:6--><span class=\"q1\">Shield</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->2645 Armor</span><br>48 Block<br><span><!--stat7-->+11 Stamina</span><br><span><!--stat5-->+11 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278658:1:60:60-->",
-      "slots": [
-        "Off Hand"
-      ],
-      "types": [
-        "Shields"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 12.83
-        }
-      ]
-    },
-    {
-      "id": 278662,
-      "name": "Garb of Endless Gleam",
-      "quality": 4,
-      "icon": "inv_chest_cloth_12.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Garb of Endless Gleam</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Chest</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->100 Armor</span><br><span><!--stat7-->+26 Stamina</span><br><span><!--stat5-->+12 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+18 Arcane Resistance<!--e--><!--ps--><br>Durability 100 / 100</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->29</span> and damage done by up to <span><!--rtg42-->10</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278662:1:60:60-->",
-      "slots": [
-        "Chest"
-      ],
-      "types": [
-        "Cloth Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 12.83
-        }
-      ]
-    },
-    {
-      "id": 278663,
-      "name": "Cabochon-Stitched Leggings",
-      "quality": 4,
-      "icon": "inv_pants_leather_21.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Cabochon-Stitched Leggings</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->173 Armor</span><br><span><!--stat7-->+23 Stamina</span><br><span><!--stat5-->+13 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Arcane Resistance<!--e--><!--ps--><br>Durability 90 / 90</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->28</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278663:1:60:60-->",
-      "slots": [
-        "Legs"
-      ],
-      "types": [
-        "Leather Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 10.32
-        }
-      ]
-    },
-    {
-      "id": 278914,
-      "name": "Crystalheart Skullcap",
-      "quality": 4,
-      "icon": "inv_helmet_14.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crystalheart Skullcap</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->338 Armor</span><br><span><!--stat5-->+24 Intellect</span><br><span><!--stat6-->+23 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 85 / 85</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->55</span> and damage done by up to <span><!--rtg42-->18</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278914:1:60:60-->",
-      "slots": [
-        "Head"
-      ],
-      "types": [
-        "Mail Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 6.31
-        }
-      ]
-    },
-    {
-      "id": 278918,
-      "name": "Gemcutter's Grips",
-      "quality": 4,
-      "icon": "inv_gauntlets_17.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gemcutter's Grips</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Hands</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->260 Armor</span><br><span><!--stat4-->+21 Strength</span><br><span><!--stat7-->+12 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Arcane Resistance<!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: +<!--rtg126-->33 Attack Power against Elementals.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278918:1:60:60-->",
-      "slots": [
-        "Hands"
-      ],
-      "types": [
-        "Mail Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 12.47
-        }
-      ]
-    },
-    {
-      "id": 278919,
-      "name": "Pulsewalker Boots",
-      "quality": 4,
-      "icon": "inv_boots_chain_05.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pulsewalker Boots</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Feet</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->286 Armor</span><br><span><!--stat3-->+24 Agility</span><br><span><!--stat7-->+12 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 70 / 70</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: +<!--rtg126-->39 Attack Power against Elementals.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278919:1:60:60-->",
-      "slots": [
-        "Feet"
-      ],
-      "types": [
-        "Mail Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 11.9
-        }
-      ]
-    },
-    {
-      "id": 278920,
-      "name": "Talusguard Legplates",
-      "quality": 4,
-      "icon": "inv_pants_04.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Talusguard Legplates</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->646 Armor</span><br><span><!--stat4-->+25 Strength</span><br><span><!--stat7-->+20 Stamina</span><!--ebstats--><br><span class=\"q2\">+<!--rtg48-->30 Block Value</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->9.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1308769/talusguard\" class=\"q2\">Increases your chance to Block attacks with a shield by 1.0%. This effect is doubled in Mountainous areas.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278920:1:60:60-->",
-      "slots": [
-        "Legs"
-      ],
-      "types": [
-        "Plate Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 12.11
-        }
-      ]
-    },
-    {
-      "id": 278921,
-      "name": "Ring of Violet Diamonds",
-      "quality": 4,
-      "icon": "inv_jewelry_ring_09.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Violet Diamonds</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+11 Strength</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278921:1:60:60-->",
-      "slots": [
-        "Finger"
-      ],
-      "types": [
-        "Rings"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 5.3
-        }
-      ]
-    },
-    {
-      "id": 279494,
-      "name": "Vambraces of Echoing Stone",
-      "quality": 4,
-      "icon": "inv_bracer_04.jpg",
-      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Vambraces of Echoing Stone</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Wrist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->208 Armor</span><br><span><!--stat7-->+8 Stamina</span><br><span><!--stat5-->+7 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->23</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279494:1:60:60-->",
-      "slots": [
-        "Wrist"
-      ],
-      "types": [
-        "Mail Armor"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 2,
-          "chance": 2.65
-        }
-      ]
-    },
-    {
       "id": 278659,
       "name": "Webwoven Sash",
       "quality": 4,
@@ -740,7 +439,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 10.43
         }
       ]
@@ -771,7 +470,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 11.08
         }
       ]
@@ -802,7 +501,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 11.86
         }
       ]
@@ -833,7 +532,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 10.49
         }
       ]
@@ -864,7 +563,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 6.34
         }
       ]
@@ -895,7 +594,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 11.38
         }
       ]
@@ -926,7 +625,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 10.85
         }
       ]
@@ -957,7 +656,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 11.91
         }
       ]
@@ -988,7 +687,7 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 11.97
         }
       ]
@@ -1019,8 +718,318 @@
       "dropsFrom": [
         {
           "npcId": 259902,
-          "bossId": 3,
+          "bossId": 2,
           "chance": 2.49
+        }
+      ]
+    },
+    {
+      "id": 278614,
+      "name": "Strataspike",
+      "quality": 4,
+      "icon": "inv_polearm_2h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Strataspike</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:6--><span class=\"q1\">Polearm</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->193 - 290 Damage</span></td>\n    <th>Speed <!--spd-->3.60</th>\n</tr></table><!--dps-->(67.08 damage per second)<br><span><!--stat3-->+25 Agility</span><br><span><!--stat7-->+14 Stamina</span><br><span><!--stat5-->+24 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: +<!--rtg130-->42 Attack Power against Giants.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278614:1:60:60-->",
+      "slots": [
+        "Two-Hand"
+      ],
+      "types": [
+        "Polearms"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 12.54
+        }
+      ]
+    },
+    {
+      "id": 278658,
+      "name": "Crystalline Rampart",
+      "quality": 4,
+      "icon": "inv_shield_1h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crystalline Rampart</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Off Hand</td><th><!--scstart4:6--><span class=\"q1\">Shield</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->2645 Armor</span><br>48 Block<br><span><!--stat7-->+11 Stamina</span><br><span><!--stat5-->+11 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278658:1:60:60-->",
+      "slots": [
+        "Off Hand"
+      ],
+      "types": [
+        "Shields"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 12.83
+        }
+      ]
+    },
+    {
+      "id": 278662,
+      "name": "Garb of Endless Gleam",
+      "quality": 4,
+      "icon": "inv_chest_cloth_12.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Garb of Endless Gleam</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Chest</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->100 Armor</span><br><span><!--stat7-->+26 Stamina</span><br><span><!--stat5-->+12 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+18 Arcane Resistance<!--e--><!--ps--><br>Durability 100 / 100</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->29</span> and damage done by up to <span><!--rtg42-->10</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278662:1:60:60-->",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 12.83
+        }
+      ]
+    },
+    {
+      "id": 278663,
+      "name": "Cabochon-Stitched Leggings",
+      "quality": 4,
+      "icon": "inv_pants_leather_21.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Cabochon-Stitched Leggings</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:2--><span class=\"q1\">Leather</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->173 Armor</span><br><span><!--stat7-->+23 Stamina</span><br><span><!--stat5-->+13 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Arcane Resistance<!--e--><!--ps--><br>Durability 90 / 90</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->28</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278663:1:60:60-->",
+      "slots": [
+        "Legs"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 10.32
+        }
+      ]
+    },
+    {
+      "id": 278914,
+      "name": "Crystalheart Skullcap",
+      "quality": 4,
+      "icon": "inv_helmet_14.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Crystalheart Skullcap</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Head</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->338 Armor</span><br><span><!--stat5-->+24 Intellect</span><br><span><!--stat6-->+23 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 85 / 85</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->55</span> and damage done by up to <span><!--rtg42-->18</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278914:1:60:60-->",
+      "slots": [
+        "Head"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 6.31
+        }
+      ]
+    },
+    {
+      "id": 278918,
+      "name": "Gemcutter's Grips",
+      "quality": 4,
+      "icon": "inv_gauntlets_17.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Gemcutter's Grips</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Hands</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->260 Armor</span><br><span><!--stat4-->+21 Strength</span><br><span><!--stat7-->+12 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Arcane Resistance<!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: +<!--rtg126-->33 Attack Power against Elementals.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278918:1:60:60-->",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 12.47
+        }
+      ]
+    },
+    {
+      "id": 278919,
+      "name": "Pulsewalker Boots",
+      "quality": 4,
+      "icon": "inv_boots_chain_05.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Pulsewalker Boots</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Feet</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->286 Armor</span><br><span><!--stat3-->+24 Agility</span><br><span><!--stat7-->+12 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 70 / 70</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: +<!--rtg126-->39 Attack Power against Elementals.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278919:1:60:60-->",
+      "slots": [
+        "Feet"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 11.9
+        }
+      ]
+    },
+    {
+      "id": 278920,
+      "name": "Talusguard Legplates",
+      "quality": 4,
+      "icon": "inv_pants_04.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Talusguard Legplates</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->646 Armor</span><br><span><!--stat4-->+25 Strength</span><br><span><!--stat7-->+20 Stamina</span><!--ebstats--><br><span class=\"q2\">+<!--rtg48-->30 Block Value</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->9.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1308769/talusguard\" class=\"q2\">Increases your chance to Block attacks with a shield by 1.0%. This effect is doubled in Mountainous areas.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278920:1:60:60-->",
+      "slots": [
+        "Legs"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 12.11
+        }
+      ]
+    },
+    {
+      "id": 278921,
+      "name": "Ring of Violet Diamonds",
+      "quality": 4,
+      "icon": "inv_jewelry_ring_09.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Violet Diamonds</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+11 Strength</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->19</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278921:1:60:60-->",
+      "slots": [
+        "Finger"
+      ],
+      "types": [
+        "Rings"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 5.3
+        }
+      ]
+    },
+    {
+      "id": 279494,
+      "name": "Vambraces of Echoing Stone",
+      "quality": 4,
+      "icon": "inv_bracer_04.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Vambraces of Echoing Stone</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Wrist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->208 Armor</span><br><span><!--stat7-->+8 Stamina</span><br><span><!--stat5-->+7 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 50 / 50</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->23</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279494:1:60:60-->",
+      "slots": [
+        "Wrist"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 2.65
         }
       ]
     },
@@ -2814,6 +2823,159 @@
           "npcId": 259913,
           "bossId": 9,
           "chance": 33.33
+        }
+      ]
+    },
+    {
+      "id": 275985,
+      "name": "Unsullied Owl Statuette",
+      "quality": 3,
+      "icon": "inv_jewelcrafting_azureowl.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q3\">Unsullied Owl Statuette</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q whtt-extra whtt-ilvl\"><br>Item Level <!--ilvl-->60</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><br><a href=\"https://www.wowhead.com/forever/quest=97267/unsullied-owl-statuette\" class=\"q1\">This Item Begins a Quest</a><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<!--itemEffects:1--><br><span class=\"q\">&quot;Return to the Watchers to increase your faction standing slightly.&quot;</span><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [],
+      "types": [
+        "Other (Miscellaneous)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16871,
+          "bossId": 10,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278991,
+      "name": "Ancient Verdict",
+      "quality": 4,
+      "icon": "inv_hammer_10.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ancient Verdict</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->62</span><!--bo--><br>Binds when equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Two-Hand</td><th><!--scstart2:5--><span class=\"q1\">Mace</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->159 - 239 Damage</span></td>\n    <th>Speed <!--spd-->3.40</th>\n</tr></table><!--dps-->(58.53 damage per second)<br><span><!--stat4-->+20 Strength</span><br><span><!--stat7-->+30 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+15 Nature Resistance<!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->7.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278991:1:60:60-->",
+      "slots": [
+        "Two-Hand"
+      ],
+      "types": [
+        "Two-Handed Maces"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16871,
+          "bossId": 10,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278992,
+      "name": "Barrow Bastion",
+      "quality": 4,
+      "icon": "inv_shield_1h_raidbarrowc60_d_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Barrow Bastion</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Off Hand</td><th><!--scstart4:6--><span class=\"q1\">Shield</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->2468 Armor</span><br>44 Block<br><span><!--stat7-->+15 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><br>+10 Nature Resistance<!--e--><!--ps--><br>Durability 120 / 120</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->6.</span><br><span class=\"q2\">Equip: Increases your chance to Dodge an attack by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278992:1:60:60-->",
+      "slots": [
+        "Off Hand"
+      ],
+      "types": [
+        "Shields"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16871,
+          "bossId": 10,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279511,
+      "name": "Rootsilk Cuffs",
+      "quality": 4,
+      "icon": "inv_bracer_13.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Rootsilk Cuffs</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Wrist</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->44 Armor</span><br><span><!--stat7-->+13 Stamina</span><br><span><!--stat5-->+12 Intellect</span><br><span><!--stat50-->+110 Armor</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--><br>Durability 35 / 35</td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->22</span> and damage done by up to <span><!--rtg42-->7</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279511:1:60:60-->",
+      "slots": [
+        "Wrist"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16871,
+          "bossId": 10,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279512,
+      "name": "Ring of Feral Hunger",
+      "quality": 4,
+      "icon": "inv_jewelry_ring_24.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Feral Hunger</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->65</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+13 Strength</span><br><span><!--stat7-->+12 Stamina</span><br><span><!--stat5-->+10 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->13</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?279512:1:60:60-->",
+      "slots": [
+        "Finger"
+      ],
+      "types": [
+        "Rings"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 16871,
+          "bossId": 10,
+          "chance": 0
         }
       ]
     }
