@@ -152,7 +152,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 6.09
+          "chance": 6.57
         }
       ]
     },
@@ -183,7 +183,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.18
+          "chance": 12.31
         }
       ]
     },
@@ -214,7 +214,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.35
+          "chance": 12.27
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.18
+          "chance": 12.04
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 6.42
+          "chance": 6.67
         }
       ]
     },
@@ -307,7 +307,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.02
+          "chance": 12.18
         }
       ]
     },
@@ -338,7 +338,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 11.7
+          "chance": 11.85
         }
       ]
     },
@@ -369,7 +369,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.18
+          "chance": 11.94
         }
       ]
     },
@@ -400,7 +400,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 10.62
+          "chance": 10.65
         }
       ]
     },
@@ -431,7 +431,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 10.57
+          "chance": 10.79
         }
       ]
     },
@@ -462,7 +462,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 6.74
+          "chance": 6.76
         }
       ]
     },
@@ -493,7 +493,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 10.67
+          "chance": 10.74
         }
       ]
     },
@@ -524,7 +524,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.08
+          "chance": 11.67
         }
       ]
     },
@@ -555,7 +555,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 12.78
+          "chance": 12.13
         }
       ]
     },
@@ -586,7 +586,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 11.32
+          "chance": 11.02
         }
       ]
     },
@@ -617,7 +617,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 2.59
+          "chance": 2.64
         }
       ]
     },
@@ -648,7 +648,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 13.64
+          "chance": 13.01
         }
       ]
     },
@@ -679,7 +679,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 9.92
+          "chance": 10.32
         }
       ]
     },
@@ -710,7 +710,7 @@
         {
           "npcId": 249790,
           "bossId": 1,
-          "chance": 10.51
+          "chance": 10.74
         }
       ]
     },
@@ -741,7 +741,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 10.84
+          "chance": 11.21
         }
       ]
     },
@@ -772,7 +772,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 12.36
+          "chance": 12.14
         }
       ]
     },
@@ -803,7 +803,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 11.37
+          "chance": 11.83
         }
       ]
     },
@@ -834,7 +834,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 5.46
+          "chance": 5.6
         }
       ]
     },
@@ -865,7 +865,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 10.24
+          "chance": 10.27
         }
       ]
     },
@@ -896,7 +896,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 11.52
+          "chance": 11.58
         }
       ]
     },
@@ -927,7 +927,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 12.36
+          "chance": 11.89
         }
       ]
     },
@@ -958,7 +958,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 12.96
+          "chance": 13.01
         }
       ]
     },
@@ -989,7 +989,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 11.75
+          "chance": 12.14
         }
       ]
     },
@@ -1020,7 +1020,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 14.1
+          "chance": 13.7
         }
       ]
     },
@@ -1051,7 +1051,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 7.13
+          "chance": 7.04
         }
       ]
     },
@@ -1082,7 +1082,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 11.3
+          "chance": 11.77
         }
       ]
     },
@@ -1113,7 +1113,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 13.72
+          "chance": 13.82
         }
       ]
     },
@@ -1144,7 +1144,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 12.43
+          "chance": 12.02
         }
       ]
     },
@@ -1175,7 +1175,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 3.11
+          "chance": 2.86
         }
       ]
     },
@@ -1206,7 +1206,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 11.22
+          "chance": 11.46
         }
       ]
     },
@@ -1237,7 +1237,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 12.05
+          "chance": 11.46
         }
       ]
     },
@@ -1268,7 +1268,7 @@
         {
           "npcId": 250070,
           "bossId": 2,
-          "chance": 12.59
+          "chance": 13.14
         }
       ]
     },
@@ -1299,7 +1299,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 8.53
+          "chance": 8.54
         }
       ]
     },
@@ -1330,7 +1330,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 8.06
+          "chance": 9.25
         }
       ]
     },
@@ -1361,7 +1361,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 8.06
+          "chance": 8.9
         }
       ]
     },
@@ -1392,7 +1392,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 14.22
+          "chance": 16.73
         }
       ]
     },
@@ -1423,7 +1423,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 12.8
+          "chance": 11.74
         }
       ]
     },
@@ -1454,7 +1454,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 7.58
+          "chance": 8.19
         }
       ]
     },
@@ -1485,7 +1485,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 9.48
+          "chance": 9.25
         }
       ]
     },
@@ -1516,7 +1516,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 14.69
+          "chance": 14.95
         }
       ]
     },
@@ -1547,7 +1547,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 4.74
+          "chance": 5.69
         }
       ]
     },
@@ -1578,7 +1578,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 10.9
+          "chance": 11.39
         }
       ]
     },
@@ -1609,7 +1609,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 9.48
+          "chance": 9.61
         }
       ]
     },
@@ -1640,7 +1640,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 9.0
+          "chance": 9.25
         }
       ]
     },
@@ -1671,7 +1671,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 13.27
+          "chance": 12.1
         }
       ]
     },
@@ -1702,7 +1702,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 3.32
+          "chance": 3.2
         }
       ]
     },
@@ -1733,7 +1733,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 11.37
+          "chance": 11.74
         }
       ]
     },
@@ -1764,7 +1764,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 14.22
+          "chance": 12.1
         }
       ]
     },
@@ -1795,7 +1795,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 13.74
+          "chance": 12.46
         }
       ]
     },
@@ -1826,7 +1826,7 @@
         {
           "npcId": 250075,
           "bossId": 3,
-          "chance": 18.48
+          "chance": 17.08
         }
       ]
     },
@@ -1857,7 +1857,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 13.45
+          "chance": 12.19
         }
       ]
     },
@@ -1888,7 +1888,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 15.97
+          "chance": 15.18
         }
       ]
     },
@@ -1919,7 +1919,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 15.13
+          "chance": 15.18
         }
       ]
     },
@@ -1981,7 +1981,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 15.55
+          "chance": 15.56
         }
       ]
     },
@@ -2012,7 +2012,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 5.67
+          "chance": 5.97
         }
       ]
     },
@@ -2043,7 +2043,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 13.03
+          "chance": 14.27
         }
       ]
     },
@@ -2074,7 +2074,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 3.15
+          "chance": 3.37
         }
       ]
     },
@@ -2097,7 +2097,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 53.36
+          "chance": 53.96
         }
       ]
     },
@@ -2120,7 +2120,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 56.72
+          "chance": 56.16
         }
       ]
     },
@@ -2143,7 +2143,7 @@
         {
           "npcId": 250077,
           "bossId": 4,
-          "chance": 54.83
+          "chance": 55.12
         }
       ]
     },
@@ -2166,7 +2166,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": -0.08
+          "chance": -0.06
         }
       ]
     },
@@ -2197,7 +2197,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.53
+          "chance": 11.49
         }
       ]
     },
@@ -2228,7 +2228,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 9.48
+          "chance": 10.58
         }
       ]
     },
@@ -2259,7 +2259,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.94
+          "chance": 11.68
         }
       ]
     },
@@ -2290,7 +2290,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 12.84
+          "chance": 12.52
         }
       ]
     },
@@ -2321,7 +2321,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 10.14
+          "chance": 10.71
         }
       ]
     },
@@ -2352,7 +2352,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 7.28
+          "chance": 6.94
         }
       ]
     },
@@ -2383,7 +2383,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.37
+          "chance": 11.29
         }
       ]
     },
@@ -2414,7 +2414,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.2
+          "chance": 10.45
         }
       ]
     },
@@ -2445,7 +2445,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 6.38
+          "chance": 5.84
         }
       ]
     },
@@ -2476,7 +2476,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 10.55
+          "chance": 9.99
         }
       ]
     },
@@ -2507,7 +2507,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 10.79
+          "chance": 11.62
         }
       ]
     },
@@ -2538,7 +2538,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.28
+          "chance": 11.1
         }
       ]
     },
@@ -2569,7 +2569,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 10.55
+          "chance": 10.77
         }
       ]
     },
@@ -2600,7 +2600,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.53
+          "chance": 10.64
         }
       ]
     },
@@ -2631,7 +2631,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 2.94
+          "chance": 2.99
         }
       ]
     },
@@ -2662,7 +2662,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.45
+          "chance": 11.16
         }
       ]
     },
@@ -2693,7 +2693,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 10.3
+          "chance": 10.25
         }
       ]
     },
@@ -2724,7 +2724,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 10.55
+          "chance": 11.23
         }
       ]
     },
@@ -2755,7 +2755,7 @@
         {
           "npcId": 250076,
           "bossId": 5,
-          "chance": 11.61
+          "chance": 12.91
         }
       ]
     },
@@ -2786,7 +2786,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 12.48
+          "chance": 12.28
         }
       ]
     },
@@ -2817,7 +2817,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 12.93
+          "chance": 12.5
         }
       ]
     },
@@ -2848,7 +2848,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 11.88
+          "chance": 12.82
         }
       ]
     },
@@ -2879,7 +2879,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 11.13
+          "chance": 11.21
         }
       ]
     },
@@ -2910,7 +2910,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 10.38
+          "chance": 10.34
         }
       ]
     },
@@ -2941,7 +2941,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 11.73
+          "chance": 11.1
         }
       ]
     },
@@ -2972,7 +2972,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 5.11
+          "chance": 5.5
         }
       ]
     },
@@ -3003,7 +3003,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 9.92
+          "chance": 10.88
         }
       ]
     },
@@ -3034,7 +3034,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 11.88
+          "chance": 12.07
         }
       ]
     },
@@ -3065,7 +3065,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 12.18
+          "chance": 12.39
         }
       ]
     },
@@ -3096,7 +3096,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 12.33
+          "chance": 12.07
         }
       ]
     },
@@ -3127,7 +3127,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 11.58
+          "chance": 11.31
         }
       ]
     },
@@ -3158,7 +3158,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 6.02
+          "chance": 6.03
         }
       ]
     },
@@ -3189,7 +3189,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 10.98
+          "chance": 9.7
         }
       ]
     },
@@ -3220,7 +3220,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 2.11
+          "chance": 2.26
         }
       ]
     },
@@ -3251,7 +3251,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 10.98
+          "chance": 11.21
         }
       ]
     },
@@ -3282,7 +3282,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 10.23
+          "chance": 9.7
         }
       ]
     },
@@ -3313,7 +3313,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 8.72
+          "chance": 9.59
         }
       ]
     },
@@ -3344,7 +3344,7 @@
         {
           "npcId": 250081,
           "bossId": 6,
-          "chance": 11.13
+          "chance": 10.78
         }
       ]
     },
@@ -3375,7 +3375,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 5.66
+          "chance": 5.53
         }
       ]
     },
@@ -3398,17 +3398,17 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 0.18
+          "chance": 0.12
         },
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 0.23
+          "chance": 0.14
         },
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 0.43
+          "chance": 0.31
         }
       ]
     },
@@ -3439,7 +3439,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 13.63
+          "chance": 12.21
         }
       ]
     },
@@ -3470,7 +3470,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 12.21
+          "chance": 10.83
         }
       ]
     },
@@ -3501,7 +3501,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 11.68
+          "chance": 13.02
         }
       ]
     },
@@ -3532,7 +3532,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 6.02
+          "chance": 6.45
         }
       ]
     },
@@ -3563,7 +3563,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 11.86
+          "chance": 11.29
         }
       ]
     },
@@ -3594,7 +3594,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 12.39
+          "chance": 12.56
         }
       ]
     },
@@ -3625,7 +3625,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 8.5
+          "chance": 10.48
         }
       ]
     },
@@ -3656,7 +3656,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 16.28
+          "chance": 14.86
         }
       ]
     },
@@ -3687,7 +3687,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 12.21
+          "chance": 13.02
         }
       ]
     },
@@ -3718,7 +3718,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 10.27
+          "chance": 10.48
         }
       ]
     },
@@ -3749,7 +3749,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 11.5
+          "chance": 11.75
         }
       ]
     },
@@ -3780,7 +3780,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 10.44
+          "chance": 10.71
         }
       ]
     },
@@ -3811,7 +3811,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 5.49
+          "chance": 4.95
         }
       ]
     },
@@ -3842,7 +3842,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 9.38
+          "chance": 9.45
         }
       ]
     },
@@ -3873,7 +3873,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 3.54
+          "chance": 3.69
         }
       ]
     },
@@ -3904,7 +3904,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 11.5
+          "chance": 10.48
         }
       ]
     },
@@ -3935,7 +3935,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 12.21
+          "chance": 12.79
         }
       ]
     },
@@ -3966,7 +3966,7 @@
         {
           "npcId": 257638,
           "bossId": 7,
-          "chance": 12.39
+          "chance": 11.41
         }
       ]
     },
@@ -3997,7 +3997,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 10.23
+          "chance": 10.42
         }
       ]
     },
@@ -4028,7 +4028,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 10.47
+          "chance": 11.27
         }
       ]
     },
@@ -4059,7 +4059,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 13.95
+          "chance": 12.68
         }
       ]
     },
@@ -4090,7 +4090,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 3.49
+          "chance": 5.63
         }
       ]
     },
@@ -4121,7 +4121,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 11.63
+          "chance": 10.99
         }
       ]
     },
@@ -4152,7 +4152,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 12.56
+          "chance": 12.39
         }
       ]
     },
@@ -4214,7 +4214,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 10.47
+          "chance": 11.13
         }
       ]
     },
@@ -4245,7 +4245,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 11.86
+          "chance": 10.85
         }
       ]
     },
@@ -4276,7 +4276,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 9.3
+          "chance": 9.58
         }
       ]
     },
@@ -4307,7 +4307,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 4.65
+          "chance": 5.92
         }
       ]
     },
@@ -4338,7 +4338,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 10.0
+          "chance": 11.27
         }
       ]
     },
@@ -4369,7 +4369,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 11.4
+          "chance": 12.11
         }
       ]
     },
@@ -4400,7 +4400,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 12.56
+          "chance": 11.97
         }
       ]
     },
@@ -4431,7 +4431,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 2.33
+          "chance": 2.54
         }
       ]
     },
@@ -4462,7 +4462,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 13.26
+          "chance": 12.82
         }
       ]
     },
@@ -4493,7 +4493,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 13.95
+          "chance": 11.13
         }
       ]
     },
@@ -4524,7 +4524,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 5.81
+          "chance": 6.34
         }
       ]
     },
@@ -4555,7 +4555,7 @@
         {
           "npcId": 249787,
           "bossId": 8,
-          "chance": 10.0
+          "chance": 9.86
         }
       ]
     },
@@ -4586,7 +4586,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 8.58
+          "chance": 10.09
         }
       ]
     },
@@ -4617,7 +4617,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 10.3
+          "chance": 9.79
         }
       ]
     },
@@ -4648,7 +4648,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 15.02
+          "chance": 15.29
         }
       ]
     },
@@ -4679,7 +4679,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 6.87
+          "chance": 8.56
         }
       ]
     },
@@ -4710,7 +4710,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 7.3
+          "chance": 7.03
         }
       ]
     },
@@ -4741,7 +4741,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 11.59
+          "chance": 11.01
         }
       ]
     },
@@ -4772,7 +4772,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 12.45
+          "chance": 11.01
         }
       ]
     },
@@ -4803,7 +4803,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 13.3
+          "chance": 11.62
         }
       ]
     },
@@ -4834,7 +4834,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 14.16
+          "chance": 14.07
         }
       ]
     },
@@ -4865,7 +4865,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 9.44
+          "chance": 10.09
         }
       ]
     },
@@ -4896,7 +4896,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 10.3
+          "chance": 8.87
         }
       ]
     },
@@ -4927,7 +4927,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 13.73
+          "chance": 14.98
         }
       ]
     },
@@ -4958,7 +4958,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 10.73
+          "chance": 9.48
         }
       ]
     },
@@ -4989,7 +4989,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 5.15
+          "chance": 4.89
         }
       ]
     },
@@ -5020,7 +5020,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 9.87
+          "chance": 10.4
         }
       ]
     },
@@ -5051,7 +5051,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 4.29
+          "chance": 5.2
         }
       ]
     },
@@ -5082,7 +5082,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 9.44
+          "chance": 10.4
         }
       ]
     },
@@ -5113,7 +5113,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 13.3
+          "chance": 12.54
         }
       ]
     },
@@ -5144,7 +5144,7 @@
         {
           "npcId": 253861,
           "bossId": 9,
-          "chance": 10.3
+          "chance": 11.01
         }
       ]
     },
@@ -5175,7 +5175,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 8.97
+          "chance": 10.37
         }
       ]
     },
@@ -5206,7 +5206,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 21.38
+          "chance": 18.89
         }
       ]
     },
@@ -5237,7 +5237,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 8.28
+          "chance": 11.85
         }
       ]
     },
@@ -5268,7 +5268,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 8.28
+          "chance": 8.52
         }
       ]
     },
@@ -5299,7 +5299,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 13.1
+          "chance": 14.44
         }
       ]
     },
@@ -5330,7 +5330,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 20.69
+          "chance": 14.44
         }
       ]
     },
@@ -5361,7 +5361,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 11.72
+          "chance": 12.22
         }
       ]
     },
@@ -5392,7 +5392,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 3.45
+          "chance": 2.96
         }
       ]
     },
@@ -5415,7 +5415,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 60.69
+          "chance": 55.56
         }
       ]
     },
@@ -5438,7 +5438,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 45.52
+          "chance": 49.63
         }
       ]
     },
@@ -5461,7 +5461,7 @@
         {
           "npcId": 250074,
           "bossId": 10,
-          "chance": 53.1
+          "chance": 53.7
         }
       ]
     },
@@ -5492,7 +5492,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 8.0
+          "chance": 9.68
         }
       ]
     },
@@ -5523,7 +5523,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 16.0
+          "chance": 13.98
         }
       ]
     },
@@ -5554,7 +5554,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 16.0
+          "chance": 18.28
         }
       ]
     },
@@ -5585,7 +5585,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 10.0
+          "chance": 11.83
         }
       ]
     },
@@ -5616,7 +5616,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 8.0
+          "chance": 6.45
         }
       ]
     },
@@ -5647,7 +5647,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 8.0
+          "chance": 7.53
         }
       ]
     },
@@ -5678,7 +5678,38 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 16.0
+          "chance": 11.83
+        }
+      ]
+    },
+    {
+      "id": 278506,
+      "name": "Ring of Root and Star",
+      "quality": 4,
+      "icon": "inv_misc_root_02.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Ring of Root and Star</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->75</span><!--bo--><br>Binds when picked up<br>Unique-Equipped<!--ue--><!--ue--><table width=\"100%\"><tr><td>Finger</td><th><!--scstart4:-2--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat4-->+7 Strength</span><br><span><!--stat7-->+15 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->4.</span><br><span class=\"q2\">Equip: Reduces chance to be Dodged or Parried by 1.1%.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1307508/bramble-root\" class=\"q2\">When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278506:1:60:60-->",
+      "slots": [
+        "Finger"
+      ],
+      "types": [
+        "Rings"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 250085,
+          "bossId": 11,
+          "chance": 2.15
         }
       ]
     },
@@ -5709,7 +5740,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 14.0
+          "chance": 10.75
         }
       ]
     },
@@ -5740,7 +5771,7 @@
         {
           "npcId": 250085,
           "bossId": 11,
-          "chance": 4.0
+          "chance": 7.53
         }
       ]
     },

@@ -45,6 +45,7 @@ import { CreateSr } from "./create-sr.tsx"
 import { SrList } from "./sr-list.tsx"
 import { ActivityLog } from "./activity-log.tsx"
 import { rollForExport } from "./rollfor-export.ts"
+import { gargulExport } from "./gargul-export.ts"
 import useWebSocket from "react-use-websocket"
 import {
   IconCopy,
@@ -119,11 +120,16 @@ export const RaidElement = (
   const [srPluses, setSrPluses] = useState<SrPlus[]>()
   const [instance, setInstance] = useState<Instance>()
   const [instances, setInstances] = useState<Instance[]>()
+  const [gargulString, setGargulString] = useState("")
   const [exportedLast, setExportedLast] = useState<{
     attendees: Attendee[]
     hardReserves: number[]
   }>()
   const navigate = useNavigate()
+
+  useEffect(() => {
+    if (raid && instance) gargulExport(raid, instance).then(setGargulString)
+  }, [raid, instance])
 
   const loadRaid = (raid?: Raid) => {
     if (raid) {
@@ -405,6 +411,28 @@ export const RaidElement = (
                 toClipboard={rollForExport(raid, srPluses)}
                 label="RollFor"
                 tooltip="Copy RollFor export"
+                onClick={() =>
+                  setExportedLast({
+                    attendees: raid.attendees,
+                    hardReserves: raid.hardReserves.sort(),
+                  })}
+                icon={exportedLast &&
+                    !deepEqual(exportedLast, {
+                      attendees: raid.attendees,
+                      hardReserves: raid.hardReserves.sort(),
+                    })
+                  ? <IconRefreshAlert size={16} />
+                  : <IconCopy size={16} />}
+                orange={exportedLast &&
+                  !deepEqual(exportedLast, {
+                    attendees: raid.attendees,
+                    hardReserves: raid.hardReserves.sort(),
+                  })}
+              />
+              <CopyClipboardButton
+                toClipboard={gargulString}
+                label="Gargul"
+                tooltip="Copy Gargul export"
                 onClick={() =>
                   setExportedLast({
                     attendees: raid.attendees,

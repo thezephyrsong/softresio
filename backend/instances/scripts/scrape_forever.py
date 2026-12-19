@@ -160,9 +160,19 @@ def sources(item_id):
     return [{"kind": SOURCE_KINDS[m["t"]], "id": m["ti"], "name": m.get("n", ""), "zone": m.get("z"), "boss": bool(m.get("bd"))}
             for m in more if m.get("t") in SOURCE_KINDS and "ti" in m]
 
+MIN_QUALITY = 3      # 2 = green, 3 = blue, 4 = epic
+BLUE_MAX_CHANCE = 75 # blues that drop more often than this (shards, currencies) are left out; epics are always kept
+
 def is_gear(row):
-    """Anything epic or better, plus tier tokens; skips shards, crafting materials and other junk."""
-    return bool(token_slot(row.get("name", "")) or row.get("quality", 0) >= 4)
+    """Epics and tier tokens always; blues too, unless they drop almost every time."""
+    if token_slot(row.get("name", "")):
+        return True
+    quality = row.get("quality", 0)
+    if quality >= 4:
+        return True
+    if quality >= MIN_QUALITY:
+        return not (row.get("outof") and 100 * row.get("count", 0) / row["outof"] > BLUE_MAX_CHANCE)
+    return False
 
 def find_npcs(sections, reserved=(), skip=()):
     """Which boss/chest pages belong to each guide section: {section index: {(kind, id): name}}."""
@@ -337,16 +347,14 @@ if __name__ == "__main__":
         if path.exists():
             old = json.loads(path.read_text())
             names = {b["id"]: b["name"] for b in old["bosses"]}
-            before = {(it["id"], d["bossId"]): (it["name"], names.get(d["bossId"], "?"))
-                      for it in old["items"] for d in it["dropsFrom"]}
+            before = {(it["id"], names.get(d["bossId"], "?")): it["name"] for it in old["items"] for d in it["dropsFrom"]}
         names = {b["id"]: b["name"] for b in data["bosses"]}
-        after = {(it["id"], d["bossId"]): (it["name"], names[d["bossId"]])
-                 for it in data["items"] for d in it["dropsFrom"]}
-        if before:
-            for key in after.keys() - before.keys():
-                print(f"  new: {after[key][0]} ({after[key][1]})")
-            for key in before.keys() - after.keys():
-                print(f"  gone: {before[key][0]} ({before[key][1]})")
+        after = {(it["id"], names[d["bossId"]]): it["name"] for it in data["items"] for d in it["dropsFrom"]}
+        if before:  # compared by boss name, so reordering bosses doesn't show up as changes
+            for key in sorted(after.keys() - before.keys(), key=lambda k: (k[1], after[k])):
+                print(f"  new: {after[key]} ({key[1]})")
+            for key in sorted(before.keys() - after.keys(), key=lambda k: (k[1], before[k])):
+                print(f"  gone: {before[key]} ({key[1]})")
         path.write_text(json.dumps(data, indent=2) + "\n")
         print(f"{file}: {len(data['bosses'])} bosses, {len(data['items'])} items")
     if discovering:

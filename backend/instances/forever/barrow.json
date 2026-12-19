@@ -35,6 +35,10 @@
     {
       "id": 8,
       "name": "Sonya Darkhollow"
+    },
+    {
+      "id": 9,
+      "name": "Umbrinoth"
     }
   ],
   "npcs": [
@@ -82,6 +86,11 @@
       "id": 651023,
       "name": "Sonya Darkhollow",
       "bossId": 8
+    },
+    {
+      "id": 259913,
+      "name": "Umbrinoth",
+      "bossId": 9
     }
   ],
   "items": [
@@ -112,7 +121,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 5.33
+          "chance": 5.03
         }
       ]
     },
@@ -143,7 +152,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 12.77
+          "chance": 12.88
         }
       ]
     },
@@ -174,7 +183,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 5.33
+          "chance": 5.31
         }
       ]
     },
@@ -205,7 +214,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 12.82
+          "chance": 12.56
         }
       ]
     },
@@ -236,7 +245,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 12.55
+          "chance": 12.65
         }
       ]
     },
@@ -267,7 +276,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 10.88
+          "chance": 11.4
         }
       ]
     },
@@ -298,7 +307,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 10.56
+          "chance": 10.62
         }
       ]
     },
@@ -329,7 +338,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 11.1
+          "chance": 11.4
         }
       ]
     },
@@ -360,7 +369,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 12.02
+          "chance": 11.82
         }
       ]
     },
@@ -391,7 +400,7 @@
         {
           "npcId": 259867,
           "bossId": 1,
-          "chance": 2.91
+          "chance": 2.95
         }
       ]
     },
@@ -422,7 +431,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 12.27
+          "chance": 12.54
         }
       ]
     },
@@ -453,7 +462,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 12.71
+          "chance": 12.83
         }
       ]
     },
@@ -484,7 +493,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 12.97
+          "chance": 12.83
         }
       ]
     },
@@ -515,7 +524,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 10.17
+          "chance": 10.32
         }
       ]
     },
@@ -546,7 +555,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 5.96
+          "chance": 6.31
         }
       ]
     },
@@ -577,7 +586,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 12.36
+          "chance": 12.47
         }
       ]
     },
@@ -608,7 +617,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 12.01
+          "chance": 11.9
         }
       ]
     },
@@ -639,7 +648,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 12.18
+          "chance": 12.11
         }
       ]
     },
@@ -670,7 +679,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 6.05
+          "chance": 5.3
         }
       ]
     },
@@ -701,7 +710,7 @@
         {
           "npcId": 259907,
           "bossId": 2,
-          "chance": 2.54
+          "chance": 2.65
         }
       ]
     },
@@ -732,7 +741,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 10.6
+          "chance": 10.43
         }
       ]
     },
@@ -763,7 +772,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 10.6
+          "chance": 11.08
         }
       ]
     },
@@ -794,7 +803,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 12.29
+          "chance": 11.86
         }
       ]
     },
@@ -825,7 +834,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 10.23
+          "chance": 10.49
         }
       ]
     },
@@ -856,7 +865,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 6.77
+          "chance": 6.34
         }
       ]
     },
@@ -887,7 +896,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 11.18
+          "chance": 11.38
         }
       ]
     },
@@ -918,7 +927,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 10.74
+          "chance": 10.85
         }
       ]
     },
@@ -949,7 +958,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 11.92
+          "chance": 11.91
         }
       ]
     },
@@ -980,7 +989,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 11.77
+          "chance": 11.97
         }
       ]
     },
@@ -1011,7 +1020,7 @@
         {
           "npcId": 259902,
           "bossId": 3,
-          "chance": 2.58
+          "chance": 2.49
         }
       ]
     },
@@ -1042,7 +1051,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 14.11
+          "chance": 13.31
         }
       ]
     },
@@ -1073,7 +1082,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 12.99
+          "chance": 12.36
         }
       ]
     },
@@ -1104,7 +1113,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 6.24
+          "chance": 6.42
         }
       ]
     },
@@ -1135,7 +1144,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 10.69
+          "chance": 11.11
         }
       ]
     },
@@ -1166,7 +1175,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 5.2
+          "chance": 5.35
         }
       ]
     },
@@ -1197,7 +1206,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 11.58
+          "chance": 11.05
         }
       ]
     },
@@ -1228,7 +1237,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 11.66
+          "chance": 12.24
         }
       ]
     },
@@ -1259,7 +1268,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 11.95
+          "chance": 12.06
         }
       ]
     },
@@ -1290,7 +1299,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 11.8
+          "chance": 12.36
         }
       ]
     },
@@ -1321,7 +1330,7 @@
         {
           "npcId": 259904,
           "bossId": 4,
-          "chance": 2.67
+          "chance": 2.55
         }
       ]
     },
@@ -1352,7 +1361,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 14.63
+          "chance": 13.47
         }
       ]
     },
@@ -1383,7 +1392,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 5.53
+          "chance": 5.55
         }
       ]
     },
@@ -1414,7 +1423,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 10.71
+          "chance": 11.28
         }
       ]
     },
@@ -1445,7 +1454,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 11.75
+          "chance": 12.1
         }
       ]
     },
@@ -1476,7 +1485,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 13.36
+          "chance": 13.01
         }
       ]
     },
@@ -1507,7 +1516,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 10.94
+          "chance": 10.83
         }
       ]
     },
@@ -1538,7 +1547,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 11.52
+          "chance": 11.46
         }
       ]
     },
@@ -1569,7 +1578,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 7.03
+          "chance": 6.73
         }
       ]
     },
@@ -1600,7 +1609,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 10.83
+          "chance": 11.28
         }
       ]
     },
@@ -1631,7 +1640,7 @@
         {
           "npcId": 259866,
           "bossId": 5,
-          "chance": 1.73
+          "chance": 1.91
         }
       ]
     },
@@ -1662,7 +1671,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 8.06
+          "chance": 12.65
         }
       ]
     },
@@ -1693,7 +1702,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 11.29
+          "chance": 7.35
         }
       ]
     },
@@ -1724,7 +1733,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 11.29
+          "chance": 14.69
         }
       ]
     },
@@ -1755,7 +1764,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 11.29
+          "chance": 9.39
         }
       ]
     },
@@ -1786,7 +1795,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 20.97
+          "chance": 14.29
         }
       ]
     },
@@ -1817,7 +1826,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 11.29
+          "chance": 15.51
         }
       ]
     },
@@ -1848,7 +1857,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 1.61
+          "chance": 8.16
         }
       ]
     },
@@ -1879,7 +1888,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 8.06
+          "chance": 4.49
         }
       ]
     },
@@ -1910,7 +1919,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 9.68
+          "chance": 10.2
         }
       ]
     },
@@ -1941,7 +1950,7 @@
         {
           "npcId": 259906,
           "bossId": 6,
-          "chance": 6.45
+          "chance": 3.27
         }
       ]
     },
@@ -1966,7 +1975,7 @@
         {
           "npcId": 259905,
           "bossId": 6,
-          "chance": 28.33
+          "chance": 31.9
         }
       ]
     },
@@ -1991,7 +2000,7 @@
         {
           "npcId": 259905,
           "bossId": 6,
-          "chance": 46.67
+          "chance": 33.19
         }
       ]
     },
@@ -2016,7 +2025,7 @@
         {
           "npcId": 259905,
           "bossId": 6,
-          "chance": 25.0
+          "chance": 34.91
         }
       ]
     },
@@ -2362,6 +2371,68 @@
       ]
     },
     {
+      "id": 278957,
+      "name": "Buriza-Do Kyanon",
+      "quality": 4,
+      "icon": "inv_bow_2h_skybornec60_b_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Buriza-Do Kyanon</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->70</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Ranged</td><th><!--scstart2:18--><span class=\"q1\">Crossbow</span><!--scend--></th></tr></table><!--rf--><table width=\"100%\"><tr>\n    <td><span><!--dmg-->99 - 150 Damage</span></td>\n    <th>Speed <!--spd-->3.10</th>\n</tr></table><!--dps-->(40.16 damage per second)<br><span><!--stat3-->+8 Agility</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Chance on hit: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1309005/buriza-do-spike\" class=\"q2\">Deal 48 to 60 Frost damage and slow movement speed by 40% for 5 sec. Strikes up to 2 additional nearby enemies, may strike the original target multiple times.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table>",
+      "slots": [
+        "Ranged"
+      ],
+      "types": [
+        "Crossbows"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278976,
+      "name": "Footpads of Final Judgment",
+      "quality": 4,
+      "icon": "inv_boots_cloth_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Footpads of Final Judgment</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Feet</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->76 Armor</span><br><span><!--stat7-->+8 Stamina</span><br><span><!--stat5-->+19 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->21</span>.</span><br><span class=\"q2\">Equip: Increases damage done to Humanoids by magical spells and effects by up to <!--rtg133-->30.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278976:1:60:60-->",
+      "slots": [
+        "Feet"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
       "id": 278977,
       "name": "Nightwarden Bindings",
       "quality": 4,
@@ -2372,6 +2443,68 @@
       ],
       "types": [
         "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278979,
+      "name": "Warden's Resolve",
+      "quality": 4,
+      "icon": "inv_chest_plate16.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Warden's Resolve</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Chest</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->814 Armor</span><br><span><!--stat4-->+20 Strength</span><br><span><!--stat7-->+29 Stamina</span><!--ebstats--><br><span class=\"q2\">+<!--rtg48-->30 Block Value</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->10.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278979:1:60:60-->",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278980,
+      "name": "Hunter's Trophy",
+      "quality": 4,
+      "icon": "inv_jewelry_necklace_06.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Hunter's Trophy</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Neck</td><th><!--scstart4:-3--><span class=\"q1\"></span><!--scend--></th></tr></table><!--rf--><span><!--stat3-->+12 Agility</span><br><span><!--stat7-->+11 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.6%.</span><br><span class=\"q2\">Equip: +<!--rtg125-->33 Attack Power against Humanoids.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278980:1:60:60-->",
+      "slots": [
+        "Neck"
+      ],
+      "types": [
+        "Amulets"
       ],
       "classes": [
         "Warrior",
@@ -2495,6 +2628,192 @@
           "npcId": 651023,
           "bossId": 8,
           "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278926,
+      "name": "Fallen World Girdle",
+      "quality": 4,
+      "icon": "inv_belt_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Fallen World Girdle</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:4--><span class=\"q1\">Plate</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->458 Armor</span><br><span><!--stat7-->+22 Stamina</span><!--ebstats--><br><span class=\"q2\">+<!--rtg48-->23 Block Value</span><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Increased Defense +<!--rtg12-->9.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->9</span>.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278926:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 33.33
+        }
+      ]
+    },
+    {
+      "id": 278951,
+      "name": "Darklash Girdle",
+      "quality": 4,
+      "icon": "inv_belt_16.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Darklash Girdle</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->258 Armor</span><br><span><!--stat3-->+22 Agility</span><br><span><!--stat7-->+15 Stamina</span><br><span><!--stat5-->+15 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278951:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 33.33
+        }
+      ]
+    },
+    {
+      "id": 278970,
+      "name": "Legwraps of Gathering Flame",
+      "quality": 4,
+      "icon": "inv_pants_11.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Legwraps of Gathering Flame</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Legs</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->97 Armor</span><br><span><!--stat7-->+25 Stamina</span><br><span><!--stat5-->+17 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><br><!--useText:0:1--><span id=\"useText1\" class=\"q2\">Equip: <!--useEffect:0:1--><a href=\"https://www.wowhead.com/foreverforever/spell=1309241/legwraps-of-gathering-flame\" class=\"q2\">Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects. When you have not moved for 5 sec, this effect is doubled.</a><!--useEffect:1--></span><!--useText:1--><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278970:1:60:60-->",
+      "slots": [
+        "Legs"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 66.67
+        }
+      ]
+    },
+    {
+      "id": 278973,
+      "name": "Warhide Vest",
+      "quality": 4,
+      "icon": "inv_chest_chain_17.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Warhide Vest</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Chest</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->458 Armor</span><br><span><!--stat3-->+29 Agility</span><br><span><!--stat7-->+20 Stamina</span><br><span><!--stat5-->+22 Intellect</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: +<!--rtg127-->33 Attack Power against Demons.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278973:1:60:60-->",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 66.67
+        }
+      ]
+    },
+    {
+      "id": 278986,
+      "name": "Defiance Waistcord",
+      "quality": 4,
+      "icon": "inv_belt_29.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Defiance Waistcord</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Waist</td><th><!--scstart4:1--><span class=\"q1\">Cloth</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->62 Armor</span><br><span><!--stat7-->+11 Stamina</span><br><span><!--stat5-->+12 Intellect</span><br><span><!--stat6-->+19 Spirit</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases healing done by up to <span><!--rtg41-->33</span> and damage done by up to <span><!--rtg42-->11</span> for all magical spells and effects.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278986:1:60:60-->",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 33.33
+        }
+      ]
+    },
+    {
+      "id": 278988,
+      "name": "Legionmaster's Handgrips",
+      "quality": 4,
+      "icon": "inv_glove_leather_skybornec60_b_01.jpg",
+      "tooltip": "<table><tr><td><!--nstart--><b class=\"q4\">Legionmaster's Handgrips</b><!--nend--><!--ndstart--><!--ndend--><span class=\"q\"><br>Item Level <!--ilvl-->72</span><!--bo--><br>Binds when picked up<!--ue--><!--ue--><table width=\"100%\"><tr><td>Hands</td><th><!--scstart4:3--><span class=\"q1\">Mail</span><!--scend--></th></tr></table><!--rf--><span><!--amr-->286 Armor</span><br><span><!--stat7-->+12 Stamina</span><!--ebstats--><!--egstats--><!--eistats--><!--nameDescStats--><!--rs--><!--e--><!--ps--></td></tr></table><table><tr><td>Requires Level <!--rlvl-->60<br><!--rr--><span class=\"q2\">Equip: Improves your chance to hit by 1.2%.</span><br><span class=\"q2\">Equip: Improves your chance to get a critical strike by 1.0%.</span><br><span class=\"q2\">Equip: Increases damage and healing done by magical spells and effects by up to <span><!--rtg41-->23</span>.</span><br><span class=\"q2\">Equip: Your spells pierce <!--rtg47-->4 Magical Resistance.</span><!--itemEffects:1--><br><!--pvpEquip--><!--pvpEquip--></td></tr></table><!--i?278988:1:60:60-->",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 33.33
         }
       ]
     }
