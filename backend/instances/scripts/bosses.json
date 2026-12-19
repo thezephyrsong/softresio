@@ -211,9 +211,9 @@
       "name": "Nythus the Dreambound",
       "sources": [
         {
-          "kind": "npc",
-          "id": 250078,
-          "name": "Nythus the Dreambound"
+          "kind": "object",
+          "id": 673725,
+          "name": "Dreambound Cache"
         }
       ]
     },
