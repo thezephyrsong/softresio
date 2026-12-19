@@ -1,5 +1,5 @@
 """Rebuild backend/instances/forever/*.json from Wowhead's Forever loot guides (item lists) and boss pages (drop chances).
-Usage: python scrape_forever.py [barrow hyjal ony] [--discover | --import FILE | --refresh | --fix-slots | --strip-tooltips]   (needs: requests)
+Usage: python scrape_forever.py [barrow hyjal ony] [--discover | --snippet [--all] | --import FILE | --refresh | --fix-slots | --strip-tooltips]   (needs: requests)
 Wowhead blocks scripts on boss pages, so their drop tables come from your browser:
   1. --discover (once)   finds each boss page using the loot guides; writes bosses.json and browser_export.js
   2. paste browser_export.js into the browser console on wowhead.com; it saves wowhead_drops.json
@@ -337,14 +337,24 @@ def discover(slug):
     order = BOSS_ORDER.get(slug, [])
     return sorted(cfg, key=lambda b: order.index(b["name"]) if b["name"] in order else len(order))
 
-SNIPPET = r"""// Paste into the browser console on any wowhead.com page. Saves wowhead_drops.json.
+SNIPPET = r"""// Paste into the browser console on any wowhead.com page. Saves wowhead_drops.json when it finishes.
+// If Wowhead starts refusing requests it waits and retries; if it keeps refusing it stops and downloads what it has.
+// Progress is kept in this browser, so you can run it again later and it carries on where it stopped.
 (async () => {
   const ids = %s;
-  const out = {};
-  for (const [kind, id] of ids) {
-    const t = await (await fetch(`/forever/${kind}=${id}`)).text();
+  const KEY = 'softresio_export';
+  const out = JSON.parse(localStorage.getItem(KEY) || '{}');
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(out)); } catch (e) { console.warn('could not save progress', e); } };
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const download = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(out)], {type: 'application/json'}));
+    a.download = 'wowhead_drops.json';
+    a.click();
+  };
+  const table = t => {  // the drop table of a page, or null if the page has none
     const m = t.match(/id: '(?:drops|contains)'[\s\S]*?data:\s*(?=\[)/);
-    if (!m) { console.warn('no drop table', kind, id); continue; }
+    if (!m) return null;
     let i = m.index + m[0].length, j = i, depth = 0, str = false, esc = false;
     for (; j < t.length; j++) {
       const c = t[j];
@@ -353,19 +363,38 @@ SNIPPET = r"""// Paste into the browser console on any wowhead.com page. Saves w
       else if (c === '[') depth++;
       else if (c === ']' && --depth === 0) { j++; break; }
     }
-    out[kind + ':' + id] = JSON.parse(t.slice(i, j));
-    console.log('ok', kind, id);
-    await new Promise(r => setTimeout(r, 1500));
+    return JSON.parse(t.slice(i, j));
+  };
+  let todo = ids.filter(([k, i]) => !(k + ':' + i in out)), done = 0, stopped = false;
+  console.log(todo.length + ' pages to fetch (' + (ids.length - todo.length) + ' already saved)');
+  for (const [kind, id] of todo) {
+    const key = kind + ':' + id;
+    let rows = null;
+    for (let attempt = 0; attempt < 4 && rows === null; attempt++) {
+      let res, t = '';
+      try { res = await fetch(`/forever/${kind}=${id}`); t = await res.text(); } catch (e) { res = null; }
+      const normal = res && res.ok && t.length > 30000;  // a real Wowhead page; refusals and challenges are tiny
+      if (normal) { rows = table(t) || []; break; }  // a real page without a drop table means it drops nothing
+      const wait = 30 * (attempt + 1);
+      console.warn(`${key}: Wowhead refused (status ${res ? res.status : 'none'}), waiting ${wait}s (try ${attempt + 1}/4)`);
+      await sleep(wait * 1000);
+    }
+    if (rows === null) { console.error('Still refused at ' + key + '. Stopping; run this again in a while to carry on.'); stopped = true; break; }
+    out[key] = rows; save(); done++;
+    console.log(`ok ${key} (${rows.length} rows) [${done}/${todo.length}]`);
+    await sleep(2500 + Math.random() * 1500);
   }
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify(out)], {type: 'application/json'}));
-  a.download = 'wowhead_drops.json';
-  a.click();
+  download();
+  if (!stopped) { localStorage.removeItem(KEY); console.log('Done. wowhead_drops.json downloaded.'); }
+  else console.log('Partial wowhead_drops.json downloaded. Import it, then paste the script again later to fetch the rest.');
 })();
 """
 
-def write_snippet(config):
+def write_snippet(config, all_pages=False):
+    """browser_export.js: by default only the pages that aren't saved in ./cache yet."""
     ids = sorted({(src["kind"], src["id"]) for raid in config.values() for b in raid for src in b["sources"]})
+    if not all_pages:
+        ids = [i for i in ids if not (CACHE / f"{i[0]}_{i[1]}.json").exists()]
     (BOSSES_FILE.parent / "browser_export.js").write_text(SNIPPET % json.dumps([list(i) for i in ids]))
     return len(ids)
 
@@ -374,6 +403,10 @@ if __name__ == "__main__":
     if "--refresh" in sys.argv:  # forget the saved item data (not the boss tables)
         for f in CACHE.glob("*.xml"):
             f.unlink()
+    if "--snippet" in sys.argv:  # rewrite browser_export.js: only the pages not saved yet (--all for every page)
+        n = write_snippet(json.loads(BOSSES_FILE.read_text()), all_pages="--all" in sys.argv)
+        print(f"browser_export.js now fetches {n} pages")
+        sys.exit(0)
     if "--import" in sys.argv:  # load wowhead_drops.json, saved from the browser with browser_export.js
         src = pathlib.Path(sys.argv[sys.argv.index("--import") + 1])
         CACHE.mkdir(exist_ok=True)

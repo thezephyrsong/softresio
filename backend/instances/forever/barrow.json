@@ -272,6 +272,11 @@
       "bossId": 10
     },
     {
+      "id": 271381,
+      "name": "Trash",
+      "bossId": 10
+    },
+    {
       "id": 271405,
       "name": "Trash",
       "bossId": 10
@@ -298,1084 +303,6 @@
     }
   ],
   "items": [
-    {
-      "id": 276786,
-      "name": "Quel'Shalla, the Perfect Darkness",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Main Hand"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 665113,
-          "bossId": 7,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 277172,
-      "name": "Corrupted Chillhowl Shard",
-      "quality": 3,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259867,
-          "bossId": 1,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 277174,
-      "name": "Corrupted Dreadspinner Shard",
-      "quality": 3,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259902,
-          "bossId": 2,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 277175,
-      "name": "Corrupted Tangleclaw Shard",
-      "quality": 3,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259904,
-          "bossId": 4,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 277178,
-      "name": "Corrupted Sorrowful Shard",
-      "quality": 3,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259866,
-          "bossId": 5,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 277179,
-      "name": "Corrupted Amethrax Shard",
-      "quality": 3,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259907,
-          "bossId": 3,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278608,
-      "name": "Demonhide Harness",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Chest"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278613,
-      "name": "Pit Lord Pauldrons",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Shoulder"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278655,
-      "name": "Felclaw Gauntlets",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Hands"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278678,
-      "name": "Drazhuul, Harvester of Empires",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Two-Hand"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278913,
-      "name": "Umbrinoth's Heart",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278917,
-      "name": "Drape of the Black March",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Back"
-      ],
-      "types": [
-        "Cloaks"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278922,
-      "name": "Legion Commander Mantle",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Shoulder"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278923,
-      "name": "Grips of Tortured Worlds",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Hands"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278924,
-      "name": "Mooncrusher Handguards",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Hands"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278925,
-      "name": "Skullforged Pauldrons",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Shoulder"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278944,
-      "name": "Waistguard of the Inexorable",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Waist"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 665113,
-          "bossId": 7,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278946,
-      "name": "Deepburn Mantle",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278956,
-      "name": "Doomseer Breastplate",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Chest"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278978,
-      "name": "Bracers of Unending Watch",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Wrists"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 665113,
-          "bossId": 7,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278985,
-      "name": "Felbrand",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Main Hand"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 278990,
-      "name": "Left Tusk of Umbrinoth",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Trinket"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 279298,
-      "name": "Formula: Totem of Urgency",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259913,
-          "bossId": 9,
-          "chance": 0.0
-        },
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.03
-        },
-        {
-          "npcId": 260451,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 260455,
-          "bossId": 10,
-          "chance": 0.12
-        },
-        {
-          "npcId": 265694,
-          "bossId": 10,
-          "chance": 0.55
-        },
-        {
-          "npcId": 266590,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 266592,
-          "bossId": 10,
-          "chance": 0.07
-        },
-        {
-          "npcId": 266598,
-          "bossId": 10,
-          "chance": 0.08
-        },
-        {
-          "npcId": 266605,
-          "bossId": 10,
-          "chance": 0.35
-        },
-        {
-          "npcId": 267531,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 267532,
-          "bossId": 10,
-          "chance": 0.06
-        },
-        {
-          "npcId": 267799,
-          "bossId": 10,
-          "chance": 0.33
-        },
-        {
-          "npcId": 267967,
-          "bossId": 10,
-          "chance": 0.23
-        },
-        {
-          "npcId": 271411,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 271412,
-          "bossId": 10,
-          "chance": 0.25
-        }
-      ]
-    },
-    {
-      "id": 279301,
-      "name": "Pattern: Elderwild Waistcord",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259913,
-          "bossId": 9,
-          "chance": 0.0
-        },
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.03
-        },
-        {
-          "npcId": 260575,
-          "bossId": 10,
-          "chance": 0.26
-        },
-        {
-          "npcId": 266590,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 266592,
-          "bossId": 10,
-          "chance": 0.07
-        },
-        {
-          "npcId": 266605,
-          "bossId": 10,
-          "chance": 0.35
-        },
-        {
-          "npcId": 267531,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 267533,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 267799,
-          "bossId": 10,
-          "chance": 0.33
-        },
-        {
-          "npcId": 267834,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 267968,
-          "bossId": 10,
-          "chance": 0.2
-        },
-        {
-          "npcId": 271411,
-          "bossId": 10,
-          "chance": 0.11
-        }
-      ]
-    },
-    {
-      "id": 279308,
-      "name": "Plans: Ironwood Blade",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259913,
-          "bossId": 9,
-          "chance": 0.0
-        },
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.02
-        },
-        {
-          "npcId": 260433,
-          "bossId": 10,
-          "chance": 0.35
-        },
-        {
-          "npcId": 260451,
-          "bossId": 10,
-          "chance": 0.09
-        },
-        {
-          "npcId": 265713,
-          "bossId": 10,
-          "chance": 0.45
-        },
-        {
-          "npcId": 266590,
-          "bossId": 10,
-          "chance": 0.11
-        },
-        {
-          "npcId": 267533,
-          "bossId": 10,
-          "chance": 0.08
-        },
-        {
-          "npcId": 267967,
-          "bossId": 10,
-          "chance": 0.23
-        },
-        {
-          "npcId": 271405,
-          "bossId": 10,
-          "chance": 0.07
-        }
-      ]
-    },
-    {
-      "id": 279319,
-      "name": "Pattern: Cloak of Earth and Sky",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Unknown"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 259913,
-          "bossId": 9,
-          "chance": 0.0
-        },
-        {
-          "npcId": 260152,
-          "bossId": 10,
-          "chance": 0.01
-        },
-        {
-          "npcId": 260433,
-          "bossId": 10,
-          "chance": 0.17
-        },
-        {
-          "npcId": 260455,
-          "bossId": 10,
-          "chance": 0.12
-        },
-        {
-          "npcId": 265694,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 266598,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 266749,
-          "bossId": 10,
-          "chance": 0.06
-        },
-        {
-          "npcId": 267531,
-          "bossId": 10,
-          "chance": 0.18
-        },
-        {
-          "npcId": 267834,
-          "bossId": 10,
-          "chance": 0.16
-        },
-        {
-          "npcId": 271405,
-          "bossId": 10,
-          "chance": 0.07
-        }
-      ]
-    },
-    {
-      "id": 279503,
-      "name": "Talons of the Iron Raven",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Hands"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 665113,
-          "bossId": 7,
-          "chance": 0.0
-        }
-      ]
-    },
-    {
-      "id": 280573,
-      "name": "Right Tusk of Umbrinoth",
-      "quality": 4,
-      "icon": "inv_misc_questionmark.jpg",
-      "tooltip": "",
-      "slots": [
-        "Trinket"
-      ],
-      "types": [
-        "Unknown"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 651023,
-          "bossId": 8,
-          "chance": 0.0
-        }
-      ]
-    },
     {
       "id": 18204,
       "name": "Eskhandar's Pelt",
@@ -4297,6 +3224,11 @@
           "chance": 3.63
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 8.55
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 12.39
@@ -4589,6 +3521,11 @@
           "chance": 0.39
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.85
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.86
@@ -4815,6 +3752,11 @@
           "chance": 0.83
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 1.28
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 1.5
@@ -5034,6 +3976,11 @@
           "npcId": 271356,
           "bossId": 10,
           "chance": 0.66
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 1.28
         },
         {
           "npcId": 271405,
@@ -5259,6 +4206,11 @@
           "chance": 0.33
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.07
@@ -5333,6 +4285,11 @@
           "npcId": 266749,
           "bossId": 10,
           "chance": 0.13
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.28
         },
         {
           "npcId": 271405,
@@ -5516,6 +4473,11 @@
           "chance": 0.11
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.28
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.29
@@ -5687,6 +4649,11 @@
           "chance": 0.61
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.57
@@ -5794,6 +4761,11 @@
           "npcId": 267969,
           "bossId": 10,
           "chance": 0.7
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
         },
         {
           "npcId": 271411,
@@ -6271,6 +5243,11 @@
           "chance": 0.11
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.28
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.43
@@ -6485,6 +5462,11 @@
           "chance": 0.61
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 1.57
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 1.86
@@ -6577,6 +5559,11 @@
           "npcId": 269090,
           "bossId": 10,
           "chance": 1.82
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
         }
       ]
     },
@@ -6893,6 +5880,11 @@
           "npcId": 267532,
           "bossId": 10,
           "chance": 0.13
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
         },
         {
           "npcId": 271412,
@@ -9136,6 +8128,100 @@
       ]
     },
     {
+      "id": 279298,
+      "name": "Formula: Totem of Urgency",
+      "quality": 4,
+      "icon": "inv_scroll_06.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Enchanting Formulae"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.03
+        },
+        {
+          "npcId": 260451,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 260455,
+          "bossId": 10,
+          "chance": 0.12
+        },
+        {
+          "npcId": 265694,
+          "bossId": 10,
+          "chance": 0.55
+        },
+        {
+          "npcId": 266590,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 266592,
+          "bossId": 10,
+          "chance": 0.07
+        },
+        {
+          "npcId": 266598,
+          "bossId": 10,
+          "chance": 0.08
+        },
+        {
+          "npcId": 266605,
+          "bossId": 10,
+          "chance": 0.35
+        },
+        {
+          "npcId": 267531,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 267532,
+          "bossId": 10,
+          "chance": 0.06
+        },
+        {
+          "npcId": 267799,
+          "bossId": 10,
+          "chance": 0.33
+        },
+        {
+          "npcId": 267967,
+          "bossId": 10,
+          "chance": 0.23
+        },
+        {
+          "npcId": 271411,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 271412,
+          "bossId": 10,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
       "id": 279299,
       "name": "Formula: Idol of Swiftness",
       "quality": 4,
@@ -9280,6 +8366,90 @@
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.07
+        },
+        {
+          "npcId": 271411,
+          "bossId": 10,
+          "chance": 0.11
+        }
+      ]
+    },
+    {
+      "id": 279301,
+      "name": "Pattern: Elderwild Waistcord",
+      "quality": 4,
+      "icon": "inv_scroll_06.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Leatherworking Patterns"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.03
+        },
+        {
+          "npcId": 260575,
+          "bossId": 10,
+          "chance": 0.26
+        },
+        {
+          "npcId": 266590,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 266592,
+          "bossId": 10,
+          "chance": 0.07
+        },
+        {
+          "npcId": 266605,
+          "bossId": 10,
+          "chance": 0.35
+        },
+        {
+          "npcId": 267531,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 267533,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 267799,
+          "bossId": 10,
+          "chance": 0.33
+        },
+        {
+          "npcId": 267834,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 267968,
+          "bossId": 10,
+          "chance": 0.2
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
         },
         {
           "npcId": 271411,
@@ -9519,6 +8689,11 @@
           "chance": 0.33
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.07
@@ -9670,6 +8845,70 @@
           "npcId": 271411,
           "bossId": 10,
           "chance": 0.11
+        }
+      ]
+    },
+    {
+      "id": 279308,
+      "name": "Plans: Ironwood Blade",
+      "quality": 4,
+      "icon": "inv_scroll_06.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Blacksmithing Plans"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.02
+        },
+        {
+          "npcId": 260433,
+          "bossId": 10,
+          "chance": 0.35
+        },
+        {
+          "npcId": 260451,
+          "bossId": 10,
+          "chance": 0.09
+        },
+        {
+          "npcId": 265713,
+          "bossId": 10,
+          "chance": 0.45
+        },
+        {
+          "npcId": 266590,
+          "bossId": 10,
+          "chance": 0.11
+        },
+        {
+          "npcId": 267533,
+          "bossId": 10,
+          "chance": 0.08
+        },
+        {
+          "npcId": 267967,
+          "bossId": 10,
+          "chance": 0.23
+        },
+        {
+          "npcId": 271405,
+          "bossId": 10,
+          "chance": 0.07
         }
       ]
     },
@@ -9953,6 +9192,11 @@
           "chance": 0.14
         },
         {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
+        },
+        {
           "npcId": 271405,
           "bossId": 10,
           "chance": 0.14
@@ -10050,6 +9294,68 @@
           "npcId": 271411,
           "bossId": 10,
           "chance": 0.11
+        }
+      ]
+    },
+    {
+      "id": 279319,
+      "name": "Pattern: Cloak of Earth and Sky",
+      "quality": 4,
+      "icon": "inv_scroll_06.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Tailoring Patterns"
+      ],
+      "classes": [
+        "Shaman",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 260152,
+          "bossId": 10,
+          "chance": 0.01
+        },
+        {
+          "npcId": 260433,
+          "bossId": 10,
+          "chance": 0.17
+        },
+        {
+          "npcId": 260455,
+          "bossId": 10,
+          "chance": 0.12
+        },
+        {
+          "npcId": 265694,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 266598,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 266749,
+          "bossId": 10,
+          "chance": 0.06
+        },
+        {
+          "npcId": 267531,
+          "bossId": 10,
+          "chance": 0.18
+        },
+        {
+          "npcId": 267834,
+          "bossId": 10,
+          "chance": 0.16
+        },
+        {
+          "npcId": 271405,
+          "bossId": 10,
+          "chance": 0.07
         }
       ]
     },
@@ -10275,6 +9581,11 @@
           "npcId": 260433,
           "bossId": 10,
           "chance": 0.17
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
         }
       ]
     },
@@ -10331,6 +9642,11 @@
           "npcId": 267532,
           "bossId": 10,
           "chance": 0.06
+        },
+        {
+          "npcId": 271381,
+          "bossId": 10,
+          "chance": 0.14
         }
       ]
     },
