@@ -24,6 +24,10 @@ import {
   Tooltip,
 } from "@mantine/core"
 
+// true: show Wowhead's live tooltip (needs the script in index.html);
+// false: show the tooltip HTML stored in the instance data
+const USE_WOWHEAD_TOOLTIPS = true
+
 export const ItemNameAndIcon = (
   {
     item,
@@ -60,6 +64,89 @@ export const ItemNameAndIcon = (
 
   const padding = 6
 
+  const row = (
+    <Flex
+      justify="space-between"
+      wrap="nowrap"
+      className={`list-element ${
+        highlight || (hovered && !isTouchScreen) ? "list-element-highlight" : ""
+      }`}
+    >
+      <Box
+        p={padding}
+        onClick={(e) => {
+          if (allowImageClick) {
+            globalThis.open(
+              `https://www.wowhead.com/forever/item=${item.id}`,
+            )
+            e.stopPropagation()
+          }
+        }}
+      >
+        {(item.id == 0)
+          ? (
+            <Box h={24} w={24}>
+            </Box>
+          )
+          : (
+            <Image
+              style={{
+                filter: "drop-shadow(0px 0px 2px)",
+                border: "1px solid rgba(255,255,255,0.3)",
+              }}
+              className={`q${item.quality}`}
+              radius="sm"
+              h={24}
+              w={24}
+              src={`https://wow.zamimg.com/images/wow/icons/large/${item.icon}`}
+            />
+          )}
+      </Box>
+      <Box
+        ref={ref}
+        flex={1}
+        p={padding}
+        {...handlers()}
+      >
+        <Text
+          fs={(item.id == 0) ? "italic" : undefined}
+          fw={(item.id == 0) ? 200 : undefined}
+          size="sm"
+          flex={1}
+          className={`q${item.quality}`}
+          style={{ overflowWrap: "anywhere" }}
+          lineClamp={1}
+        >
+          {item.name}
+        </Text>
+      </Box>
+      {rightSection
+        ? (
+          <Flex
+            onClick={onRightSectionClick}
+            px={padding}
+            align="center"
+          >
+            {rightSection}
+          </Flex>
+        )
+        : null}
+    </Flex>
+  )
+
+  if (USE_WOWHEAD_TOOLTIPS && item.id != 0) {
+    return (
+      <a
+        href={`https://www.wowhead.com/forever/item=${item.id}`}
+        data-wowhead={`item=${item.id}&domain=forever`}
+        onClick={(e) => e.preventDefault()}
+        style={{ display: "block", color: "inherit", textDecoration: "none" }}
+      >
+        {row}
+      </a>
+    )
+  }
+
   return (
     <Tooltip
       m={0}
@@ -76,75 +163,7 @@ export const ItemNameAndIcon = (
         />
       }
     >
-      <Flex
-        justify="space-between"
-        wrap="nowrap"
-        className={`list-element ${
-          highlight || (hovered && !isTouchScreen)
-            ? "list-element-highlight"
-            : ""
-        }`}
-      >
-        <Box
-          p={padding}
-          onClick={(e) => {
-            if (allowImageClick) {
-              globalThis.open(
-                `https://www.wowhead.com/forever/item=${item.id}`,
-              )
-              e.stopPropagation()
-            }
-          }}
-        >
-          {(item.id == 0)
-            ? (
-              <Box h={24} w={24}>
-              </Box>
-            )
-            : (
-              <Image
-                style={{
-                  filter: "drop-shadow(0px 0px 2px)",
-                  border: "1px solid rgba(255,255,255,0.3)",
-                }}
-                className={`q${item.quality}`}
-                radius="sm"
-                h={24}
-                w={24}
-                src={`https://wow.zamimg.com/images/wow/icons/large/${item.icon}`}
-              />
-            )}
-        </Box>
-        <Box
-          ref={ref}
-          flex={1}
-          p={padding}
-          {...handlers()}
-        >
-          <Text
-            fs={(item.id == 0) ? "italic" : undefined}
-            fw={(item.id == 0) ? 200 : undefined}
-            size="sm"
-            flex={1}
-            className={`q${item.quality}`}
-            style={{ overflowWrap: "anywhere" }}
-            lineClamp={1}
-          >
-            {item.name}
-          </Text>
-        </Box>
-        {rightSection
-          ? (
-            <Flex
-              onClick={onRightSectionClick}
-              px={padding}
-              align="center"
-            >
-              {rightSection}
-            </Flex>
-          )
-          : null}
-      </Flex>
+      {row}
     </Tooltip>
   )
 }
