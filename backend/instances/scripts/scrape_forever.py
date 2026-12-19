@@ -27,9 +27,62 @@ EXTRA_SOURCES = {
         ("Del'lynar Songwood", "object", 665113), # Del'lynar's Effects
         ("Umbrinoth", "npc", 259913),             # secret boss
 	("Trash", "zone", 16871),
+	("Trash", "npc", 260151),  # Hoarfrost Revenant
+        ("Trash", "npc", 260152),  # Frost Elemental
+        ("Trash", "npc", 260154),  # Frost Giant
+        ("Trash", "npc", 260433),  # Fungal Abomination
+        ("Trash", "npc", 260451),  # Forlorn Sentinel
+        ("Trash", "npc", 260452),  # Phantom Druid
+        ("Trash", "npc", 260455),  # Doomed Naturalist
+        ("Trash", "npc", 260456),  # Spectral Wildkin
+        ("Trash", "npc", 260575),  # Deathvenom Spider
+        ("Trash", "npc", 265694),  # Deathvenom Crawler
+        ("Trash", "npc", 265713),  # Fungal Brute
+        ("Trash", "npc", 266586),  # Deepfrost Weaver
+        ("Trash", "npc", 266590),  # Deepscar Yeti
+        ("Trash", "npc", 266592),  # Deepscar Wendigo
+        ("Trash", "npc", 266595),  # Deepscar Seer
+        ("Trash", "npc", 266598),  # Deepscar Brute
+        ("Trash", "npc", 266605),  # Deepfrost Matriarch
+        ("Trash", "npc", 266749),  # Ice Elemental
+        ("Trash", "npc", 267527),  # Blackmaw Totemic
+        ("Trash", "npc", 267528),  # Blackmaw Avenger
+        ("Trash", "npc", 267530),  # Blackmaw Augur
+        ("Trash", "npc", 267531),  # Blackmaw Defender
+        ("Trash", "npc", 267532),  # Blackmaw Shaman
+        ("Trash", "npc", 267533),  # Blackmaw Warrior
+        ("Trash", "npc", 267535),  # Blackmaw Ursa
+        ("Trash", "npc", 267799),  # Blackmaw Hunter
+        ("Trash", "npc", 267834),  # Crystal Revenant
+        ("Trash", "npc", 267967),  # Vor'danaar Huntress
+        ("Trash", "npc", 267968),  # Vor'danaar Sentinel
+        ("Trash", "npc", 267969),  # Vor'danaar Priestess
+        ("Trash", "npc", 268017),  # Vor'danaar Wildkin
+        ("Trash", "npc", 268252),  # Nightsaber
+        ("Trash", "npc", 269090),  # Hungering Felhound
+        ("Trash", "npc", 271356),  # Stone Giant
+        ("Trash", "npc", 271381),  # Rime Elemental
+        ("Trash", "npc", 271405),  # Legashi Spiritcaller
+        ("Trash", "npc", 271411),  # Legashi Warlock
+        ("Trash", "npc", 271412),  # Legashi Slayer
+        ("Trash", "npc", 271418),  # Fel Imp
+        ("Trash", "npc", 271494),  # Vor'danaar Jailer
     ],
     "hyjal-summit": [
         ("Trash", "zone", 16597),
+	("Trash", "npc", 253745),  # Steelbark Ancient
+        ("Trash", "npc", 256477),  # Druid of the Talon
+        ("Trash", "npc", 256478),  # Druid of the Claw
+        ("Trash", "npc", 256502),  # Frostsaber
+        ("Trash", "npc", 256506),  # Blackthorne Ranger
+        ("Trash", "npc", 260786),  # Stone Giant
+        ("Trash", "npc", 260787),  # Elder Frostsaber
+        ("Trash", "npc", 262443),  # Underdusk Frenzy
+        ("Trash", "npc", 263298),  # Dryad
+        ("Trash", "npc", 263338),  # Rotting Keeper
+        ("Trash", "npc", 265016),  # Seeping Wretch
+        ("Trash", "npc", 265265),  # Howling Matriarch
+        ("Trash", "npc", 265272),  # Blackthorne Ranger
     ],
 }
 # Bosses whose pages can't be worked out automatically: guide slug -> {guide section name: [(kind, id, page name)]}
@@ -153,10 +206,10 @@ def source_drops(kind, source_id):
     # On a zone page, the 'drops' listview includes BOTH boss drops and zone/trash drops.
     # Only keep rows where sourcemore has the zone ID ("z") and no NPC/boss fields ("t", "bd").
     if kind == "zone":
-        rows = [
-            r for r in rows
-            if any("z" in s and "t" not in s and "bd" not in s for s in r.get("sourcemore", []))
-        ]
+    	rows = [
+        	r for r in rows
+        	if not any(s.get("bd") for s in r.get("sourcemore", []))
+    	]
     return {r["id"]: r for r in rows if "id" in r}
 
 def npc_drops(npc_id):

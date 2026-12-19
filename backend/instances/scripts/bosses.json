@@ -102,6 +102,206 @@
           "kind": "zone",
           "id": 16871,
           "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260151,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260152,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260154,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260433,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260451,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260452,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260455,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260456,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260575,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 265694,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 265713,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266586,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266590,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266592,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266595,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266598,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266605,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 266749,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267527,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267528,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267530,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267531,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267532,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267533,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267535,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267799,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267834,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267967,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267968,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 267969,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 268017,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 268252,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 269090,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271356,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271381,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271405,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271411,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271412,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271418,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 271494,
+          "name": "Trash"
         }
       ]
     }
@@ -243,6 +443,71 @@
         {
           "kind": "zone",
           "id": 16597,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 253745,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 256477,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 256478,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 256502,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 256506,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260786,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 260787,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 262443,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 263298,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 263338,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 265016,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 265265,
+          "name": "Trash"
+        },
+        {
+          "kind": "npc",
+          "id": 265272,
           "name": "Trash"
         }
       ]
