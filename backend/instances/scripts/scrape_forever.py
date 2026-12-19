@@ -1,5 +1,5 @@
 """Rebuild backend/instances/forever/*.json from Wowhead's Forever loot guides (item lists) and boss pages (drop chances).
-Usage: python scrape_forever.py [barrow hyjal ony] [--discover | --import FILE | --refresh | --fix-slots]   (needs: requests)
+Usage: python scrape_forever.py [barrow hyjal ony] [--discover | --import FILE | --refresh | --fix-slots | --strip-tooltips]   (needs: requests)
 Wowhead blocks scripts on boss pages, so their drop tables come from your browser:
   1. --discover (once)   finds each boss page using the loot guides; writes bosses.json and browser_export.js
   2. paste browser_export.js into the browser console on wowhead.com; it saves wowhead_drops.json
@@ -175,7 +175,7 @@ def item(item_id):
     limit = re.search(r"Classes:(.*?)(?:<br|</div|</td)", tip, re.S)
     classes = [c for c in CLASSES if limit and c in limit.group(1)] or CLASSES
     return {"id": item_id, "name": x.findtext("name"), "quality": int(x.find("quality").get("id")),
-            "icon": x.findtext("icon") + ".jpg", "tooltip": tip,
+            "icon": x.findtext("icon") + ".jpg", "tooltip": tip if STORE_TOOLTIPS else "",
             "slots": [slot] if slot else [], "types": [kind] if kind else [],
             "classes": classes, "dropsFrom": [],
             "chance": float(chance.group(1)) if chance else 0}
@@ -227,6 +227,9 @@ def sources(item_id):
     return [{"kind": SOURCE_KINDS[m["t"]], "id": m["ti"], "name": m.get("n", ""), "zone": m.get("z"), "boss": bool(m.get("bd"))}
             for m in more if m.get("t") in SOURCE_KINDS and "ti" in m]
 
+# The site shows Wowhead's live tooltip on hover, so the tooltip HTML no longer needs to be stored.
+# Set to True to store it again (only needed if USE_WOWHEAD_TOOLTIPS is false in frontend/src/item.tsx).
+STORE_TOOLTIPS = False
 MIN_QUALITY = 3      # 2 = green, 3 = blue, 4 = epic
 BLUE_MAX_CHANCE = 75 # blues that drop more often than this (shards, currencies) are left out; epics are always kept
 
@@ -378,6 +381,15 @@ if __name__ == "__main__":
         for key, rows in data.items():
             (CACHE / (key.replace(":", "_") + ".json")).write_text(json.dumps(rows))
         print(f"imported {len(data)} boss/chest drop tables")
+        sys.exit(0)
+    if "--strip-tooltips" in sys.argv:  # empty the stored tooltip HTML in the existing files, no downloads
+        for f in sorted(OUT.glob("*.json")):
+            data = json.loads(f.read_text())
+            before = f.stat().st_size
+            for it in data["items"]:
+                it["tooltip"] = ""
+            f.write_text(json.dumps(data, indent=2) + "\n")
+            print(f"{f.stem}: {before // 1024} KB -> {f.stat().st_size // 1024} KB")
         sys.exit(0)
     if "--fix-slots" in sys.argv:  # patch the existing files, no downloads
         for f in sorted(OUT.glob("*.json")):
