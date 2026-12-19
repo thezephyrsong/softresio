@@ -614,6 +614,35 @@
       ]
     },
     {
+      "id": 277172,
+      "name": "Corrupted Chillhowl Shard",
+      "quality": 3,
+      "icon": "inv_jewelcrafting_gem_10.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Other (Miscellaneous)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259867,
+          "bossId": 1,
+          "chance": 90.3
+        }
+      ]
+    },
+    {
       "id": 278659,
       "name": "Webwoven Sash",
       "quality": 4,
@@ -920,6 +949,35 @@
           "npcId": 259902,
           "bossId": 2,
           "chance": 2.49
+        }
+      ]
+    },
+    {
+      "id": 277174,
+      "name": "Corrupted Dreadspinner Shard",
+      "quality": 3,
+      "icon": "inv_misc_gem_x4_rare_cut_blue.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Other (Miscellaneous)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259902,
+          "bossId": 2,
+          "chance": 89.86
         }
       ]
     },
@@ -1234,6 +1292,35 @@
       ]
     },
     {
+      "id": 277179,
+      "name": "Corrupted Amethrax Shard",
+      "quality": 3,
+      "icon": "jewelcrafting_cut-standart-gem_color1.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Other (Miscellaneous)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259907,
+          "bossId": 3,
+          "chance": 90.82
+        }
+      ]
+    },
+    {
       "id": 278668,
       "name": "The Tangleclaw",
       "quality": 4,
@@ -1544,6 +1631,35 @@
       ]
     },
     {
+      "id": 277175,
+      "name": "Corrupted Tangleclaw Shard",
+      "quality": 3,
+      "icon": "inv_misc_uncutgemsuperior6.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Other (Miscellaneous)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259904,
+          "bossId": 4,
+          "chance": 90.61
+        }
+      ]
+    },
+    {
       "id": 278661,
       "name": "Hexcalibur",
       "quality": 4,
@@ -1850,6 +1966,35 @@
           "npcId": 259866,
           "bossId": 5,
           "chance": 1.91
+        }
+      ]
+    },
+    {
+      "id": 277178,
+      "name": "Corrupted Sorrowful Shard",
+      "quality": 3,
+      "icon": "inv_jewelcrafting_gem_42.jpg",
+      "tooltip": "",
+      "slots": [],
+      "types": [
+        "Other (Miscellaneous)"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259866,
+          "bossId": 5,
+          "chance": 80.62
         }
       ]
     },
@@ -2841,6 +2986,130 @@
       ]
     },
     {
+      "id": 276786,
+      "name": "Quel'Shalla, the Perfect Darkness",
+      "quality": 4,
+      "icon": "inv_sword_1h_raidbarrowc60_d_01.jpg",
+      "tooltip": "",
+      "slots": [
+        "One-Hand"
+      ],
+      "types": [
+        "One-Handed Swords"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278944,
+      "name": "Waistguard of the Inexorable",
+      "quality": 4,
+      "icon": "inv_belt_34.jpg",
+      "tooltip": "",
+      "slots": [
+        "Waist"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278978,
+      "name": "Bracers of Unending Watch",
+      "quality": 4,
+      "icon": "inv_bracer_10.jpg",
+      "tooltip": "",
+      "slots": [
+        "Wrist"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 279503,
+      "name": "Talons of the Iron Raven",
+      "quality": 4,
+      "icon": "inv_gauntlets_13.jpg",
+      "tooltip": "",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 651023,
+          "bossId": 8,
+          "chance": 0
+        }
+      ]
+    },
+    {
       "id": 278926,
       "name": "Fallen World Girdle",
       "quality": 4,
@@ -3023,6 +3292,471 @@
           "npcId": 259913,
           "bossId": 9,
           "chance": 33.33
+        }
+      ]
+    },
+    {
+      "id": 278608,
+      "name": "Demonhide Harness",
+      "quality": 4,
+      "icon": "inv_chest_leather_05.jpg",
+      "tooltip": "",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278613,
+      "name": "Pit Lord Pauldrons",
+      "quality": 4,
+      "icon": "inv_shoulder_20.jpg",
+      "tooltip": "",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278655,
+      "name": "Felclaw Gauntlets",
+      "quality": 4,
+      "icon": "inv_gauntlets_12.jpg",
+      "tooltip": "",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278678,
+      "name": "Drazhuul, Harvester of Empires",
+      "quality": 4,
+      "icon": "inv_spear_03.jpg",
+      "tooltip": "",
+      "slots": [
+        "Two-Hand"
+      ],
+      "types": [
+        "Polearms"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278913,
+      "name": "Umbrinoth's Heart",
+      "quality": 4,
+      "icon": "inv_misc_organ_01.jpg",
+      "tooltip": "",
+      "slots": [
+        "Neck"
+      ],
+      "types": [
+        "Amulets"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278917,
+      "name": "Drape of the Black March",
+      "quality": 4,
+      "icon": "inv_cape_cloth_raidpriesthyjalc60_d_01.jpg",
+      "tooltip": "",
+      "slots": [
+        "Back"
+      ],
+      "types": [
+        "Cloaks"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278922,
+      "name": "Legion Commander Mantle",
+      "quality": 4,
+      "icon": "inv_shoulder_09.jpg",
+      "tooltip": "",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278923,
+      "name": "Grips of Tortured Worlds",
+      "quality": 4,
+      "icon": "inv_gauntlets_24.jpg",
+      "tooltip": "",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278924,
+      "name": "Mooncrusher Handguards",
+      "quality": 4,
+      "icon": "inv_gauntlets_08.jpg",
+      "tooltip": "",
+      "slots": [
+        "Hands"
+      ],
+      "types": [
+        "Leather Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278925,
+      "name": "Skullforged Pauldrons",
+      "quality": 4,
+      "icon": "inv_shoulder_71.jpg",
+      "tooltip": "",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Mail Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278946,
+      "name": "Deepburn Mantle",
+      "quality": 4,
+      "icon": "inv_shoulder_03.jpg",
+      "tooltip": "",
+      "slots": [
+        "Shoulder"
+      ],
+      "types": [
+        "Cloth Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278956,
+      "name": "Doomseer Breastplate",
+      "quality": 4,
+      "icon": "inv_chest_plate08.jpg",
+      "tooltip": "",
+      "slots": [
+        "Chest"
+      ],
+      "types": [
+        "Plate Armor"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278985,
+      "name": "Felbrand",
+      "quality": 4,
+      "icon": "inv_sword_31.jpg",
+      "tooltip": "",
+      "slots": [
+        "Main Hand"
+      ],
+      "types": [
+        "One-Handed Swords"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 278990,
+      "name": "Left Tusk of Umbrinoth",
+      "quality": 4,
+      "icon": "inv_misc_horn_05.jpg",
+      "tooltip": "",
+      "slots": [
+        "Trinket"
+      ],
+      "types": [
+        "Trinkets"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
+        }
+      ]
+    },
+    {
+      "id": 280573,
+      "name": "Right Tusk of Umbrinoth",
+      "quality": 4,
+      "icon": "inv_misc_horn_03.jpg",
+      "tooltip": "",
+      "slots": [
+        "Trinket"
+      ],
+      "types": [
+        "Trinkets"
+      ],
+      "classes": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock",
+        "Druid"
+      ],
+      "dropsFrom": [
+        {
+          "npcId": 259913,
+          "bossId": 9,
+          "chance": 0
         }
       ]
     },

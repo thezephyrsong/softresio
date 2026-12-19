@@ -105,6 +105,28 @@ BOSS_ORDER = {
                      "Anara Chillwind", "Elder Minderel", "Tracker Stillwind",
                      "Council of Thorns", "Nythus the Dreambound", "The Wild King"],
 }
+# Drops that Wowhead's boss tables don't list (yet): raid file -> {boss name: [item ids]}.
+# They are added to every build whatever their quality or drop chance (so the 90% blue shards stay in).
+# Sources: guides and loot lists; move an item if Wowhead later shows it dropping from another boss.
+MANUAL_DROPS = {
+    "barrow": {
+        "Chillhowl": [277172],                  # Corrupted Chillhowl Shard
+        "Khalith the Dreadspinner": [277174],   # Corrupted Dreadspinner Shard
+        "Elder Tangleclaw": [277175],           # Corrupted Tangleclaw Shard
+        "Well of Sorrow": [277178],             # Corrupted Sorrowful Shard
+        "Amethrax": [277179],                   # Corrupted Amethrax Shard
+        "Sonya Darkhollow": [
+            276786,  # Quel'Shalla, the Perfect Darkness (quest reward from her Darkened Glaive)
+            278944,  # Waistguard of the Inexorable
+            278978,  # Bracers of Unending Watch
+            279503,  # Talons of the Iron Raven
+        ],
+        "Umbrinoth": [
+            278608, 278613, 278655, 278678, 278913, 278917, 278922, 278923, 278924, 278925,
+            278946, 278956, 278985, 278990, 280573,
+        ],
+    },
+}
 # Guide sections to leave out, e.g. one that an extra source above replaces: guide slug -> [section names]
 DROP_SECTIONS = {}
 
@@ -275,7 +297,7 @@ def chance(row):
     """Drop chance in percent from a boss/chest row; 0 (shown as <1%) when Wowhead has no kill counts for it."""
     return round(100 * row["count"] / row["outof"], 2) if row.get("outof") and row.get("count") else 0
 
-def build_from_bosses(iid, name, short, bosses_cfg):
+def build_from_bosses(iid, name, short, bosses_cfg, manual=None):
     """Build an instance straight from its boss/chest pages: bosses_cfg = [{"name", "sources": [{"kind", "id", "name"}]}]."""
     items, bosses, npcs = {}, [], []
     for b in bosses_cfg:
@@ -299,6 +321,17 @@ def build_from_bosses(iid, name, short, bosses_cfg):
             if rows and not found:
                 first = next(iter(rows.values()))
                 print(f"{b['name']}: {len(rows)} rows but none counted as gear, first row: {first}", file=sys.stderr)
+        for item_id in (manual or {}).get(b["name"], []):  # hand-listed drops of this boss
+            if not any(n["bossId"] == boss_id for n in npcs):  # its page gave nothing: use the first source as the NPC
+                npcs.append({"id": b["sources"][0]["id"], "name": b["sources"][0].get("name", b["name"]), "bossId": boss_id})
+            npc_id = next(n["id"] for n in npcs if n["bossId"] == boss_id)
+            if item_id not in items:
+                items[item_id] = item(item_id)
+            if not any(d["bossId"] == boss_id for d in items[item_id]["dropsFrom"]):
+                items[item_id]["dropsFrom"].append({"npcId": npc_id, "bossId": boss_id,
+                                                    "chance": items[item_id].get("chance", 0)})
+                found += 1
+            items[item_id].pop("chance", None)
         if found:
             bosses.append({"id": boss_id, "name": b["name"]})
         else:
@@ -447,7 +480,7 @@ if __name__ == "__main__":
                 print(f"{file}: found {len(config[file])} bosses")
                 continue
             elif file in config:
-                data = build_from_bosses(*raid[:3], config[file])
+                data = build_from_bosses(*raid[:3], config[file], MANUAL_DROPS.get(file))
             else:
                 raise RuntimeError("boss list not set up yet: run once with --discover")
         except Exception as e:  # keep the existing file if a raid fails
