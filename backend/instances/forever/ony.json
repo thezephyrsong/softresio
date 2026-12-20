@@ -2409,7 +2409,8 @@
           "bossId": 1,
           "chance": 42.84
         }
-      ]
+      ],
+      "faction": "horde"
     },
     {
       "id": 18423,
@@ -2436,7 +2437,8 @@
           "bossId": 1,
           "chance": 38.8
         }
-      ]
+      ],
+      "faction": "alliance"
     },
     {
       "id": 18600,
