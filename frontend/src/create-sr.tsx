@@ -34,14 +34,17 @@ import { modals } from "@mantine/modals"
 import { formatCharacterName } from "../shared/utils.ts"
 
 export const CreateSr = (
-  { instance, raid, loadRaid, user, itemPickerOpen }: {
+  { instance, raid, loadRaid, user, itemPickerOpen, targetUser, onDone }: {
     instance: Instance
     raid: Raid
     loadRaid: (raid?: Raid) => void
     user: User
     itemPickerOpen: boolean
+    targetUser?: User // admins: edit this raider (or add a new one) instead of yourself
+    onDone?: () => void
   },
 ) => {
+  const subject = targetUser ?? user
   const [selectedClass, setSelectedClass] = useState<string | null>()
   const [selectedSpec, setSelectedSpec] = useState<string | null>()
   // WoW: Forever characters have a first name and a surname, entered in two boxes
@@ -81,6 +84,7 @@ export const CreateSr = (
       raidId: raid.id,
       character,
       selectedItemIds: (selectedItemIds.length == 0) ? [0] : selectedItemIds,
+      forUser: targetUser,
     }
     fetch("/api/sr/create", { method: "POST", body: JSON.stringify(request) })
       .then((r) => r.json())
@@ -89,12 +93,15 @@ export const CreateSr = (
           alert(j.error.message)
         } else if (j.data) {
           loadRaid(j.data)
+          onDone?.()
         }
       })
   }
 
   const findAttendeeMe = (): Attendee | undefined =>
-    raid.attendees.filter((attendee) => attendee.user.userId === user.userId)[0]
+    raid.attendees.filter((attendee) =>
+      attendee.user.userId === subject.userId
+    )[0]
 
   const srChanged = () => {
     const attendeeMe = findAttendeeMe()
@@ -141,7 +148,7 @@ export const CreateSr = (
         sr.itemId
       ) || [],
     )
-  }, [user])
+  }, [subject.userId])
 
   const openConfirmSrsModal = () =>
     modals.openConfirmModal({
@@ -169,7 +176,11 @@ export const CreateSr = (
             withAsterisk={!firstName}
             value={firstName}
             onFocus={loadCharacters} // because people are testing it and want to see their new signup
-            onChange={(value) => setFirstName(formatNamePart(value))}
+            onChange={(value) =>
+              // picking a saved character (or pasting a full name) sends both names here
+              value.trim().includes(" ")
+                ? setCharacterName(value)
+                : setFirstName(formatNamePart(value))}
             onOptionSubmit={(value) => {
               const choice = myCharacters.filter((c) => c.id == value)[0]
               setSelectedSpec(choice.character.spec)
@@ -243,7 +254,8 @@ export const CreateSr = (
           itemPickerOpen={itemPickerOpen}
         />
         <Button
-          disabled={raid.locked || !selectedClass || !selectedSpec ||
+          disabled={(raid.locked && !targetUser) || !selectedClass ||
+            !selectedSpec ||
             !characterName ||
             (selectedItemIds && (selectedItemIds.length > raid.srCount)) ||
             !srChanged()}
@@ -251,7 +263,7 @@ export const CreateSr = (
             ? openConfirmSrsModal
             : submitSr}
         >
-          {raid.locked ? "Raid is locked" : "Submit"}
+          {raid.locked && !targetUser ? "Raid is locked" : "Submit"}
         </Button>
       </Stack>
     </Paper>

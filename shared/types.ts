@@ -157,6 +157,7 @@ export interface CreateSrRequest {
   raidId: string
   character: Character
   selectedItemIds: number[]
+  forUser?: User // raid admins only: change this raider's character and reserves instead of your own
 }
 
 export interface DropsFrom {

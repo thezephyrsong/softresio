@@ -36,6 +36,7 @@ app.post("/api/sr/create", async (c) => {
       raidId: raidIdSchema,
       character: characterSchema,
       selectedItemIds: z.array(z.number()),
+      forUser: userSchema.optional(),
     })
     .safeParse(await c.req.json())
 
@@ -50,7 +51,11 @@ app.post("/api/sr/create", async (c) => {
     return c.json(response, 400)
   }
 
-  const { raidId, character, selectedItemIds }: CreateSrRequest = request.data
+  const { raidId, character, selectedItemIds, forUser }: CreateSrRequest =
+    request.data
+  // admins can enter reserves (and rename characters) for other raiders
+  const target = forUser ?? user
+  const forSomeoneElse = target.userId != user.userId
 
   const softReserves: SoftReserve[] = selectedItemIds.map((itemId) => ({
     itemId,
@@ -60,7 +65,7 @@ app.post("/api/sr/create", async (c) => {
   const attendee: Attendee = {
     character,
     softReserves,
-    user,
+    user: target,
   }
   const response: [CreateSrResponse, ContentfulStatusCode] =
     await beginWithTimeout(async (tx) => {
@@ -72,7 +77,31 @@ app.post("/api/sr/create", async (c) => {
       } as never} for update;`
       const raid = result?.raid
       if (!raid) return [{ user, error: { message: "Raid not found" } }, 404]
-      if (raid.locked) {
+      // keep the stored user (e.g. their Discord name) when editing an existing raider
+      const existingUser = raid.attendees.find((a) =>
+        a.user.userId == target.userId
+      )?.user
+      if (existingUser) attendee.user = existingUser
+      const isAdmin = raid.admins.some((u) => u.userId == user.userId)
+      if (forSomeoneElse) {
+        if (!isAdmin) {
+          return [{
+            user,
+            error: {
+              message: "Only raid admins can change someone else's reserves",
+            },
+          }, 400]
+        }
+        const nameTaken = raid.attendees.some((a) =>
+          a.character.name == character.name && a.user.userId != target.userId
+        )
+        if (nameTaken) {
+          return [{
+            user,
+            error: { message: `${character.name} is already in the raid` },
+          }, 400]
+        }
+      } else if (raid.locked) {
         return [{ user, error: { message: "Raid is locked" } }, 400]
       }
       if (raid.faction) {
@@ -96,7 +125,7 @@ app.post("/api/sr/create", async (c) => {
       const oldNameCharacter = raid.attendees.find(
         (attendee) =>
           attendee.character.name != character.name &&
-          attendee.user.userId == user.userId,
+          attendee.user.userId == target.userId,
       )
 
       // need to diff
@@ -162,7 +191,7 @@ app.post("/api/sr/create", async (c) => {
       raid.attendees = raid.attendees.filter(
         (attendee) =>
           attendee.character.name !== character.name &&
-          attendee.user.userId !== user.userId,
+          attendee.user.userId !== target.userId,
       )
       raid.attendees = [...raid.attendees, attendee]
       await tx`update raids set ${
@@ -256,7 +285,7 @@ app.post("/api/srplus", async (c) => {
   const request = z
     .object({
       guildId: uuidSchema,
-      characterName: z.string().max(12).min(1),
+      characterName: z.string().max(30).min(1),
       itemId: z.number(),
       value: z.number().min(-1000).max(1000),
     })

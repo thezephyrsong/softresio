@@ -32,6 +32,7 @@ import {
   Button,
   Group,
   Image,
+  Modal,
   Paper,
   Skeleton,
   Stack,
@@ -52,6 +53,7 @@ import {
   IconLogs,
   IconRefreshAlert,
   IconUserFilled,
+  IconUserPlus,
 } from "@tabler/icons-react"
 import {
   filterInstanceBosses,
@@ -125,6 +127,7 @@ export const RaidElement = (
   const [instance, setInstance] = useState<Instance>()
   const [instances, setInstances] = useState<Instance[]>()
   const [gargulString, setGargulString] = useState("")
+  const [editingRaider, setEditingRaider] = useState<User | undefined>()
   const [exportedLast, setExportedLast] = useState<{
     attendees: Attendee[]
     hardReserves: number[]
@@ -460,6 +463,18 @@ export const RaidElement = (
                     hardReserves: raid.hardReserves.sort(),
                   })}
               />
+              <Button
+                size="xs"
+                variant="light"
+                leftSection={<IconUserPlus size={14} />}
+                onClick={() =>
+                  setEditingRaider({
+                    userId: crypto.randomUUID(),
+                    issuer: "added-by-admin",
+                  })}
+              >
+                Add raider
+              </Button>
               <Group gap={3} miw={45}>
                 <IconUserFilled size={20} />
                 <Title order={6}>{raid.attendees.length}</Title>
@@ -474,11 +489,37 @@ export const RaidElement = (
                 user={user}
                 deleteSr={deleteSr}
                 editAdmin={editAdmin}
+                editRaider={setEditingRaider}
                 srPluses={srPluses || []}
               />
             )
             : null}
         </Paper>
+        <Modal
+          opened={!!editingRaider}
+          onClose={() => setEditingRaider(undefined)}
+          title={raid.attendees.some((a) =>
+              a.user.userId == editingRaider?.userId
+            )
+            ? "Edit raider"
+            : "Add raider"}
+          size="lg"
+        >
+          {editingRaider
+            ? (
+              <CreateSr
+                key={editingRaider.userId}
+                loadRaid={loadRaid}
+                instance={instance}
+                raid={raid}
+                user={user}
+                targetUser={editingRaider}
+                itemPickerOpen={false}
+                onDone={() => setEditingRaider(undefined)}
+              />
+            )
+            : null}
+        </Modal>
         <RaidUpdater
           raidId={raid.id}
           loadRaid={loadRaid}

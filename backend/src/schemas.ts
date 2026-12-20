@@ -14,5 +14,5 @@ export const characterSchema = z.object({
 
 export const userSchema = z.object({
   userId: z.string().max(36).min(15),
-  issuer: z.string().min(1).max(20),
+  issuer: z.string().min(1).max(255),
 })

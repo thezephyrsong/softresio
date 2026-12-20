@@ -33,7 +33,7 @@ import { classes, renderClass } from "./class.tsx"
 import { nothingItem } from "./mock-item.ts"
 import { sumSrPlus } from "../shared/utils.ts"
 import { SrPlusLog } from "./sr-plus-log.tsx"
-import { IconShieldFilled, IconTrash } from "@tabler/icons-react"
+import { IconPencil, IconShieldFilled, IconTrash } from "@tabler/icons-react"
 import { modals } from "@mantine/modals"
 
 type ListElement = { attendee: Attendee; softReserve: SoftReserve }
@@ -48,6 +48,7 @@ export const SrListElement = (
     user,
     owner,
     editAdmin,
+    editRaider,
     deleteSr,
     locked,
     srPluses,
@@ -64,6 +65,7 @@ export const SrListElement = (
     owner: User
     user: User
     editAdmin: (user: User, remove: boolean) => void
+    editRaider: (user: User) => void
     deleteSr: () => void
     guildId?: string
     showSrPlus?: boolean
@@ -242,6 +244,16 @@ export const SrListElement = (
         </Table.Tr>
       </Menu.Target>
       <Menu.Dropdown>
+        {admins.find((a) => a.userId == user.userId)
+          ? (
+            <Menu.Item
+              leftSection={<IconPencil size={14} />}
+              onClick={() => editRaider(attendee.user)}
+            >
+              Edit name / reserves
+            </Menu.Item>
+          )
+          : null}
         {promoteRemoveAdmin()}
         <Menu.Item
           onClick={openConfirmDeleteSrModal}
@@ -260,12 +272,13 @@ export const SrListElement = (
 }
 
 export const SrList = (
-  { raid, items, user, editAdmin, deleteSr, srPluses }: {
+  { raid, items, user, editAdmin, editRaider, deleteSr, srPluses }: {
     srPluses: SrPlus[]
     raid: Raid
     items: Item[]
     user: User
     editAdmin: (user: User, remove: boolean) => void
+    editRaider: (user: User) => void
     deleteSr: (user: User, itemId: number) => void
   },
 ) => {
@@ -436,6 +449,7 @@ export const SrList = (
             admins={raid.admins}
             owner={raid.owner}
             editAdmin={editAdmin}
+            editRaider={editRaider}
             srPluses={srPluses?.filter((sr) =>
               sr.characterName == e.attendee.character.name &&
               sr.itemId == e.softReserve.itemId
