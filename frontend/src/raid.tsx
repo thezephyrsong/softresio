@@ -128,8 +128,10 @@ export const RaidElement = (
   const navigate = useNavigate()
 
   useEffect(() => {
-    if (raid && instance) gargulExport(raid, instance).then(setGargulString)
-  }, [raid, instance])
+    if (raid && instance) {
+      gargulExport(raid, instance, srPluses).then(setGargulString)
+    }
+  }, [raid, instance, srPluses])
 
   const loadRaid = (raid?: Raid) => {
     if (raid) {

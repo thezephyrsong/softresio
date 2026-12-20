@@ -12,17 +12,18 @@ export const rollForExport = (
   },
   softreserves: raid.attendees.map((attendee) => ({
     name: attendee.character.name,
-    items: attendee.softReserves.map((sr) => ({
-      id: sr.itemId,
-      sr_plus: srPluses
+    items: attendee.softReserves.map((sr) => {
+      const bonus = srPluses
         ? sumSrPlus(
-          srPluses?.filter((srPlus) =>
+          srPluses.filter((srPlus) =>
             srPlus.characterName == attendee.character.name &&
             srPlus.itemId == sr.itemId
           ),
         )
-        : undefined,
-    })),
+        : 0
+      // RollFor treats any number, 0 included, as an SR+ bonus, so leave it out when empty.
+      return { id: sr.itemId, sr_plus: bonus > 0 ? bonus : undefined }
+    }),
   })),
   hardreserves: raid.hardReserves.map((id) => ({
     id,
