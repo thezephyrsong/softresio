@@ -26,6 +26,7 @@ import { ItemSelect } from "./item-select.tsx"
 import type {
   CreateEditRaidRequest,
   CreateEditRaidResponse,
+  Faction,
   GameServer,
   GetInstancesResponse,
   GetMyGuildsResponse,
@@ -37,6 +38,7 @@ import type {
 import { deepEqual } from "fast-equals"
 import {
   filterInstanceBosses,
+  filterInstanceFaction,
   parseRaidIdFromLink,
   raidIdToUrl,
 } from "../shared/utils.ts"
@@ -60,6 +62,7 @@ export const CreateRaid = (
   const [selectedGuildId, setSelectedGuildId] = useState<string>()
   const [hardReserves, setHardReserves] = useState<number[]>([])
   const [excludedBossIds, setExcludedBossIds] = useState<number[]>([])
+  const [faction, setFaction] = useState<Faction | undefined>()
   const [selectedServer, setSelectedServer] = useState<GameServer | null>(
     () => {
       const saved = localStorage.getItem("selectedServer")
@@ -107,6 +110,7 @@ export const CreateRaid = (
       guildId: selectedGuildId,
       previousRaidId,
       excludedBossIds,
+      faction,
     }
     fetch("/api/raid/create", { method: "POST", body: JSON.stringify(request) })
       .then((r) => r.json())
@@ -158,6 +162,7 @@ export const CreateRaid = (
             setInstance(instances.find((i) => i.id == raid.instanceId))
             setHardReserves(raid.hardReserves)
             setExcludedBossIds(raid.excludedBossIds || [])
+            setFaction(raid.faction)
             setDescription(raid.description)
             setAllowDuplicateSr(raid.allowDuplicateSr)
             setUseHr(raid.hardReserves.length > 0)
@@ -200,6 +205,7 @@ export const CreateRaid = (
       instanceId: raidBeforeEdit.instanceId,
       hardReserves: raidBeforeEdit.hardReserves.sort(),
       excludedBossIds: (raidBeforeEdit.excludedBossIds || []).sort(),
+      faction: raidBeforeEdit.faction,
       description: raidBeforeEdit.description,
       useSrPlus: raidBeforeEdit.useSrPlus,
       allowDuplicateSr: raidBeforeEdit.allowDuplicateSr,
@@ -212,6 +218,7 @@ export const CreateRaid = (
       instanceId: instance?.id,
       hardReserves: hardReserves.sort(),
       excludedBossIds: excludedBossIds.sort(),
+      faction,
       description,
       useSrPlus,
       allowDuplicateSr,
@@ -230,8 +237,14 @@ export const CreateRaid = (
   )
 
   const filteredInstance = instance
-    ? filterInstanceBosses(instance, excludedBossIds)
+    ? filterInstanceFaction(
+      filterInstanceBosses(instance, excludedBossIds),
+      faction,
+    )
     : undefined
+
+  // only offer a faction choice for raids that have loot only one faction can get
+  const hasFactionItems = !!instance?.items.some((i) => i.faction)
 
   return (
     <>
@@ -291,12 +304,51 @@ export const CreateRaid = (
               if (newInstance?.id == raidBeforeEdit?.instanceId) {
                 if (useHr) setHardReserves(raidBeforeEdit?.hardReserves || [])
                 setExcludedBossIds(raidBeforeEdit?.excludedBossIds || [])
+                setFaction(raidBeforeEdit?.faction)
               } else {
                 setHardReserves([])
                 setExcludedBossIds([])
+                setFaction(undefined)
               }
             }}
           />
+          <Collapse in={hasFactionItems}>
+            <Stack gap={4}>
+              <Text size="sm" fw={500}>Faction</Text>
+              <SegmentedControl
+                data={[
+                  { value: "any", label: "Any" },
+                  { value: "alliance", label: "Alliance" },
+                  { value: "horde", label: "Horde" },
+                ]}
+                w="100%"
+                withItemsBorders={false}
+                value={faction || "any"}
+                onChange={(value: string) => {
+                  const newFaction = value == "any"
+                    ? undefined
+                    : value as Faction
+                  setFaction(newFaction)
+                  if (instance) {
+                    const stillAllowed = filterInstanceFaction(
+                      instance,
+                      newFaction,
+                    )
+                    setHardReserves((prev) =>
+                      prev.filter((id) =>
+                        stillAllowed.items.some((i) => i.id == id)
+                      )
+                    )
+                  }
+                }}
+              />
+              <Text size="xs" c="dimmed">
+                Hides loot that only the other faction can get (like the Head of
+                Onyxia). Changing this on an existing raid removes any reserves
+                for the other faction's items.
+              </Text>
+            </Stack>
+          </Collapse>
           <Collapse in={(instance?.bosses.length || 0) > 1}>
             <MultiSelect
               label="Bosses not being attempted"

@@ -58,6 +58,8 @@ export interface AdminChanged extends BaseActivity {
   user: User
 }
 
+export type Faction = "alliance" | "horde"
+
 export interface Raid {
   id: string
   deleted: boolean
@@ -76,6 +78,7 @@ export interface Raid {
   guildId?: string // uuidv4
   previousRaidId?: string // 5-char raid id; SR+ baseline for raids without a guild
   excludedBossIds: number[] // bosses not attempted this raid (e.g. Sartharion drake tiers, ZA timed chests never opened) - their loot is hidden from SR/HR pickers
+  faction?: Faction // set: loot that is only for the other faction (e.g. Head of Onyxia) is hidden and can't be reserved; unset: every item is shown
 }
 
 interface GenericResponse<T> {
@@ -99,6 +102,7 @@ export interface CreateEditRaidRequest {
   guildId?: string //uuidv4
   previousRaidId?: string
   excludedBossIds: number[]
+  faction?: Faction
 }
 
 export interface CreateGuildRequest {
@@ -171,6 +175,7 @@ export interface Item {
   dropsFrom: DropsFrom[]
   classes: string[]
   quality: 1 | 2 | 3 | 4 | 5
+  faction?: Faction // only set for items one faction can get; unset = both
 }
 
 export interface Npc {

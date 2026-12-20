@@ -16,7 +16,9 @@ import {
   User,
 } from "../shared/types.ts"
 import { beginWithTimeout, sql } from "./database.ts"
+import { instances } from "./instances.ts"
 import { raidIdSchema, userSchema, uuidSchema } from "./schemas.ts"
+import { itemIsForFaction } from "../shared/utils.ts"
 import { generateRaidId, getOrCreateUser } from "./utils.ts"
 
 const app = new Hono()
@@ -105,6 +107,7 @@ app.post("/api/raid/create", async (c) => {
       guildId: uuidSchema.optional(),
       previousRaidId: raidIdSchema.optional(),
       excludedBossIds: z.array(z.number()).default([]),
+      faction: z.enum(["alliance", "horde"]).optional(),
     })
     .safeParse(await c.req.json())
 
@@ -131,6 +134,7 @@ app.post("/api/raid/create", async (c) => {
     guildId,
     previousRaidId,
     excludedBossIds,
+    faction,
   }: CreateEditRaidRequest = request.data
 
   const raidId = editRaidId || generateRaidId()
@@ -207,12 +211,32 @@ app.post("/api/raid/create", async (c) => {
           guildId,
           previousRaidId,
           excludedBossIds,
+          faction,
         }
 
         if (raid?.instanceId !== updatedRaid.instanceId) {
           updatedRaid.attendees = []
           // bossIds are only meaningful within the instance they came from
           updatedRaid.excludedBossIds = []
+        }
+
+        if (faction) {
+          // items the other faction can't get can't stay reserved
+          const wrongSide = new Set(
+            instances.find((i) => i.id == instanceId)?.items
+              .filter((item) => !itemIsForFaction(item, faction))
+              .map((item) => item.id),
+          )
+          if (wrongSide.size > 0) {
+            updatedRaid.hardReserves = updatedRaid.hardReserves.filter((id) =>
+              !wrongSide.has(id)
+            )
+            for (const attendee of updatedRaid.attendees) {
+              attendee.softReserves = attendee.softReserves.filter((sr) =>
+                !wrongSide.has(sr.itemId)
+              )
+            }
+          }
         }
 
         const change = raid ? "edited" : "created"

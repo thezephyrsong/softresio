@@ -1,4 +1,4 @@
-import type { Instance, SrPlus } from "../shared/types.ts"
+import type { Faction, Instance, SrPlus } from "../shared/types.ts"
 
 type RemoveOneType = <T>(filter: (e: T) => boolean, list: T[]) => T[]
 
@@ -105,5 +105,24 @@ export const filterInstanceBosses = (
         dropsFrom: item.dropsFrom.filter((df) => !excluded.has(df.bossId)),
       }))
       .filter((item) => item.dropsFrom.length > 0),
+  }
+}
+
+// Items that only one faction can get (e.g. the two Heads of Onyxia). With a
+// faction set, the other faction's items are dropped from the instance; with
+// none set (or for items that both factions can get) nothing is removed.
+export const itemIsForFaction = (
+  item: { faction?: Faction },
+  faction?: Faction,
+): boolean => !faction || !item.faction || item.faction === faction
+
+export const filterInstanceFaction = (
+  instance: Instance,
+  faction?: Faction,
+): Instance => {
+  if (!faction) return instance
+  return {
+    ...instance,
+    items: instance.items.filter((item) => itemIsForFaction(item, faction)),
   }
 }

@@ -18,6 +18,7 @@ import {
   Select,
   Stack,
   Text,
+  TextInput,
 } from "@mantine/core"
 import { classes } from "./class.tsx"
 import "../css/tooltip.css"
@@ -43,7 +44,17 @@ export const CreateSr = (
 ) => {
   const [selectedClass, setSelectedClass] = useState<string | null>()
   const [selectedSpec, setSelectedSpec] = useState<string | null>()
-  const [characterName, setCharacterName] = useState("")
+  // WoW: Forever characters have a first name and a surname, entered in two boxes
+  const [firstName, setFirstName] = useState("")
+  const [surname, setSurname] = useState("")
+  const characterName = firstName && surname ? `${firstName} ${surname}` : ""
+  const formatNamePart = (name: string) =>
+    formatCharacterName(name).replace(/ /g, "")
+  const setCharacterName = (name: string) => {
+    const [first, ...rest] = name.trim().split(" ")
+    setFirstName(formatNamePart(first || ""))
+    setSurname(formatNamePart(rest.join("")))
+  }
   const [selectedItemIds, setSelectedItemIds] = useState<number[]>([])
   const [myCharacters, setMyCharacters] = useState<CharacterWithId[]>([])
 
@@ -124,7 +135,7 @@ export const CreateSr = (
     const attendeeMe = findAttendeeMe()
     setSelectedClass(attendeeMe?.character.class)
     setSelectedSpec(attendeeMe?.character.spec)
-    setCharacterName(formatCharacterName(attendeeMe?.character.name || ""))
+    setCharacterName(attendeeMe?.character.name || "")
     setSelectedItemIds(
       attendeeMe?.softReserves.filter((sr) => sr.itemId != 0).map((sr) =>
         sr.itemId
@@ -153,29 +164,37 @@ export const CreateSr = (
   return (
     <Paper shadow="sm" p="sm">
       <Stack>
-        <Autocomplete
-          withAsterisk={!characterName}
-          value={characterName}
-          onFocus={loadCharacters} // because people are testing it and want to see their new signup
-          onChange={(value) => {
-            setCharacterName(formatCharacterName(value))
-          }}
-          onOptionSubmit={(value) => {
-            const choice = myCharacters.filter((c) => c.id == value)[0]
-            setSelectedSpec(choice.character.spec)
-            setSelectedClass(choice.character.class)
-            setCharacterName(formatCharacterName(choice.character.name))
-          }}
-          renderOption={renderClassSpec(myCharacters)}
-          w="200"
-          maxLength={30}
-          label="Character name"
-          placeholder="Character name"
-          data={myCharacters.map((e) => ({
-            label: e.character.name,
-            value: e.id,
-          }))}
-        />
+        <Group grow wrap="nowrap" align="flex-start">
+          <Autocomplete
+            withAsterisk={!firstName}
+            value={firstName}
+            onFocus={loadCharacters} // because people are testing it and want to see their new signup
+            onChange={(value) => setFirstName(formatNamePart(value))}
+            onOptionSubmit={(value) => {
+              const choice = myCharacters.filter((c) => c.id == value)[0]
+              setSelectedSpec(choice.character.spec)
+              setSelectedClass(choice.character.class)
+              setCharacterName(choice.character.name)
+            }}
+            renderOption={renderClassSpec(myCharacters)}
+            maxLength={15}
+            label="First name"
+            placeholder="First name"
+            data={myCharacters.map((e) => ({
+              label: e.character.name,
+              value: e.id,
+            }))}
+          />
+          <TextInput
+            withAsterisk={!surname}
+            value={surname}
+            onChange={(event) =>
+              setSurname(formatNamePart(event.currentTarget.value))}
+            maxLength={15}
+            label="Surname"
+            placeholder="Surname"
+          />
+        </Group>
         <Group wrap="nowrap">
           <Select
             placeholder="Class"

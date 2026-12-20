@@ -252,6 +252,8 @@ def sources(item_id):
 # The site shows Wowhead's live tooltip on hover, so the tooltip HTML no longer needs to be stored.
 # Set to True to store it again (only needed if USE_WOWHEAD_TOOLTIPS is false in frontend/src/item.tsx).
 STORE_TOOLTIPS = False
+# Wowhead marks items only one faction can get with a "side" on the boss table rows (1 Alliance, 2 Horde)
+FACTION_SIDES = {1: "alliance", 2: "horde"}
 MIN_QUALITY = 3      # 2 = green, 3 = blue, 4 = epic
 BLUE_MAX_CHANCE = 75 # blues that drop more often than this (shards, currencies) are left out; epics are always kept
 
@@ -314,6 +316,10 @@ def build_from_bosses(iid, name, short, bosses_cfg, manual=None):
                 if is_gear(row):
                     if i not in items:
                         items[i] = item(i)
+                    side = FACTION_SIDES.get(row.get("side"))
+                    if side and items[i].get("faction") != side:
+                        items[i]["faction"] = side
+                        print(f"  faction: {items[i]['name']} is {side}-only")
                     items[i].pop("chance", None)
                     items[i]["dropsFrom"].append({"npcId": src["id"], "bossId": boss_id,
                                                   "chance": chance(row)})

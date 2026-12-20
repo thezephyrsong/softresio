@@ -1,6 +1,6 @@
 import { Hono } from "hono"
 import z from "zod"
-import { diff, removeOne } from "../shared/utils.ts"
+import { diff, itemIsForFaction, removeOne } from "../shared/utils.ts"
 import {
   Attendee,
   Character,
@@ -23,6 +23,7 @@ import {
   userSchema,
   uuidSchema,
 } from "./schemas.ts"
+import { instances } from "./instances.ts"
 import { getOrCreateUser } from "./utils.ts"
 import { ContentfulStatusCode } from "hono/utils/http-status"
 
@@ -73,6 +74,22 @@ app.post("/api/sr/create", async (c) => {
       if (!raid) return [{ user, error: { message: "Raid not found" } }, 404]
       if (raid.locked) {
         return [{ user, error: { message: "Raid is locked" } }, 400]
+      }
+      if (raid.faction) {
+        const instance = instances.find((i) => i.id == raid.instanceId)
+        const wrongSide = selectedItemIds.some((itemId) => {
+          const item = instance?.items.find((i) => i.id == itemId)
+          return item && !itemIsForFaction(item, raid.faction)
+        })
+        if (wrongSide) {
+          return [{
+            user,
+            error: {
+              message:
+                `This is a ${raid.faction} raid: you can't reserve items for the other faction`,
+            },
+          }, 400]
+        }
       }
 
       // need to delete all and add all new

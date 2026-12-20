@@ -118,6 +118,13 @@ export const ItemNameAndIcon = (
           lineClamp={1}
         >
           {item.name}
+          {item.faction
+            ? (
+              <Text span size="xs" c="dimmed">
+                {" "}({item.faction == "horde" ? "Horde" : "Alliance"})
+              </Text>
+            )
+            : null}
         </Text>
       </Box>
       {rightSection

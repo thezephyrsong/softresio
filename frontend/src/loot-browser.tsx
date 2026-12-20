@@ -1,5 +1,10 @@
 import { useEffect, useState } from "react"
-import type { GetInstancesResponse, Instance } from "../shared/types.ts"
+import type {
+  Faction,
+  GetInstancesResponse,
+  Instance,
+} from "../shared/types.ts"
+import { filterInstanceFaction } from "../shared/utils.ts"
 import { Paper, SegmentedControl, Select, Stack } from "@mantine/core"
 import { ItemPicker } from "./item-picker.tsx"
 import { instanceFilter, instanceOrder, renderInstance } from "./instances.tsx"
@@ -11,6 +16,7 @@ export const LootBrowser = (
   const [instances, setInstances] = useState<Instance[]>([])
   const [instanceId, setInstanceId] = useState<number>()
   const [worldBoss, setWorldBoss] = useState(false)
+  const [faction, setFaction] = useState<Faction | undefined>()
 
   const navigate = useNavigate()
 
@@ -66,11 +72,28 @@ export const LootBrowser = (
           }}
         />
       </Stack>
+      {instance?.items.some((i) => i.faction)
+        ? (
+          <SegmentedControl
+            mt="md"
+            fullWidth
+            data={[
+              { value: "any", label: "Both factions" },
+              { value: "alliance", label: "Alliance" },
+              { value: "horde", label: "Horde" },
+            ]}
+            withItemsBorders={false}
+            value={faction || "any"}
+            onChange={(value: string) =>
+              setFaction(value == "any" ? undefined : value as Faction)}
+          />
+        )
+        : null}
       {instance
         ? (
           <ItemPicker
             itemPickerOpen={itemPickerOpen}
-            instance={instance}
+            instance={filterInstanceFaction(instance, faction)}
           />
         )
         : null}
