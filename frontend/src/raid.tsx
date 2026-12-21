@@ -419,7 +419,7 @@ export const RaidElement = (
               Log
             </Button>
             <Group>
-              <CopyClipboardButton
+            {/*  <CopyClipboardButton
                 toClipboard={rollForExport(raid, srPluses)}
                 label="RollFor"
                 tooltip="Copy RollFor export"
@@ -440,7 +440,7 @@ export const RaidElement = (
                     attendees: raid.attendees,
                     hardReserves: raid.hardReserves.sort(),
                   })}
-              />
+              /> */}
               <CopyClipboardButton
                 toClipboard={gargulString}
                 label="Gargul"
