@@ -36,6 +36,8 @@ export const ItemPicker = ({
   sameItemLimit = 0,
   itemPickerOpen,
   instance,
+  onClose,
+  zIndex,
 }: {
   selectedItemIds?: number[]
   setSelectedItemIds?: (itemIds: number[]) => void
@@ -47,6 +49,8 @@ export const ItemPicker = ({
   sameItemLimit?: number
   itemPickerOpen: boolean
   instance: Instance
+  onClose?: () => void // set when the picker is opened without changing the page address
+  zIndex?: number
 }) => {
   const [showTooltipElement, setShowTooltipElement] = useState<NpcItem>()
   const [slotFilter, setSlotFilter] = useState<string>()
@@ -56,6 +60,7 @@ export const ItemPicker = ({
   const [debouncedSearch] = useDebounce(search, 100)
   const [filteredItems, setFilteredItems] = useState(instance.items)
   const navigate = useNavigate()
+  const closePicker = () => onClose ? onClose() : navigate(-1)
 
   const possibleSlots = [
     ...new Set(
@@ -200,8 +205,9 @@ export const ItemPicker = ({
         setSlotFilter(undefined)
         setTypeFilter(undefined)
         setBossFilter(undefined)
-        navigate(-1)
+        closePicker()
       }}
+      zIndex={zIndex}
       withCloseButton={false}
       styles={{
         body: { height: "90dvh" },
@@ -229,7 +235,7 @@ export const ItemPicker = ({
           <CloseButton
             onClick={() => {
               setShowTooltipElement(undefined)
-              navigate(-1)
+              closePicker()
             }}
           />
         </Group>

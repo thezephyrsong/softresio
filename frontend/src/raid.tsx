@@ -45,7 +45,7 @@ import { CopyClipboardButton, raidIdToUrl } from "./copy-clipboard-button.tsx"
 import { CreateSr } from "./create-sr.tsx"
 import { SrList } from "./sr-list.tsx"
 import { ActivityLog } from "./activity-log.tsx"
-// import { rollForExport } from "./rollfor-export.ts"
+import { rollForExport } from "./rollfor-export.ts"
 import { gargulExport } from "./gargul-export.ts"
 import useWebSocket from "react-use-websocket"
 import {
@@ -64,6 +64,10 @@ import { IconLock, IconLockOpen2, IconShieldFilled } from "@tabler/icons-react"
 import { useNavigate } from "react-router"
 import { deepEqual } from "fast-equals"
 import { HardReserves } from "./hard-reserves.tsx"
+
+// Export buttons shown to raid admins: set to false to hide one
+const SHOW_ROLLFOR_EXPORT = false
+const SHOW_GARGUL_EXPORT = true
 
 const raidImage = (key: string) => {
   switch (key) {
@@ -419,50 +423,58 @@ export const RaidElement = (
               Log
             </Button>
             <Group>
-            {/*  <CopyClipboardButton
-                toClipboard={rollForExport(raid, srPluses)}
-                label="RollFor"
-                tooltip="Copy RollFor export"
-                onClick={() =>
-                  setExportedLast({
-                    attendees: raid.attendees,
-                    hardReserves: raid.hardReserves.sort(),
-                  })}
-                icon={exportedLast &&
-                    !deepEqual(exportedLast, {
-                      attendees: raid.attendees,
-                      hardReserves: raid.hardReserves.sort(),
-                    })
-                  ? <IconRefreshAlert size={16} />
-                  : <IconCopy size={16} />}
-                orange={exportedLast &&
-                  !deepEqual(exportedLast, {
-                    attendees: raid.attendees,
-                    hardReserves: raid.hardReserves.sort(),
-                  })}
-              /> */}
-              <CopyClipboardButton
-                toClipboard={gargulString}
-                label="Gargul"
-                tooltip="Copy Gargul export"
-                onClick={() =>
-                  setExportedLast({
-                    attendees: raid.attendees,
-                    hardReserves: raid.hardReserves.sort(),
-                  })}
-                icon={exportedLast &&
-                    !deepEqual(exportedLast, {
-                      attendees: raid.attendees,
-                      hardReserves: raid.hardReserves.sort(),
-                    })
-                  ? <IconRefreshAlert size={16} />
-                  : <IconCopy size={16} />}
-                orange={exportedLast &&
-                  !deepEqual(exportedLast, {
-                    attendees: raid.attendees,
-                    hardReserves: raid.hardReserves.sort(),
-                  })}
-              />
+              {SHOW_ROLLFOR_EXPORT
+                ? (
+                  <CopyClipboardButton
+                    toClipboard={rollForExport(raid, srPluses)}
+                    label="RollFor"
+                    tooltip="Copy RollFor export"
+                    onClick={() =>
+                      setExportedLast({
+                        attendees: raid.attendees,
+                        hardReserves: raid.hardReserves.sort(),
+                      })}
+                    icon={exportedLast &&
+                        !deepEqual(exportedLast, {
+                          attendees: raid.attendees,
+                          hardReserves: raid.hardReserves.sort(),
+                        })
+                      ? <IconRefreshAlert size={16} />
+                      : <IconCopy size={16} />}
+                    orange={exportedLast &&
+                      !deepEqual(exportedLast, {
+                        attendees: raid.attendees,
+                        hardReserves: raid.hardReserves.sort(),
+                      })}
+                  />
+                )
+                : null}
+              {SHOW_GARGUL_EXPORT
+                ? (
+                  <CopyClipboardButton
+                    toClipboard={gargulString}
+                    label="Gargul"
+                    tooltip="Copy Gargul export"
+                    onClick={() =>
+                      setExportedLast({
+                        attendees: raid.attendees,
+                        hardReserves: raid.hardReserves.sort(),
+                      })}
+                    icon={exportedLast &&
+                        !deepEqual(exportedLast, {
+                          attendees: raid.attendees,
+                          hardReserves: raid.hardReserves.sort(),
+                        })
+                      ? <IconRefreshAlert size={16} />
+                      : <IconCopy size={16} />}
+                    orange={exportedLast &&
+                      !deepEqual(exportedLast, {
+                        attendees: raid.attendees,
+                        hardReserves: raid.hardReserves.sort(),
+                      })}
+                  />
+                )
+                : null}
               <Button
                 size="xs"
                 variant="light"

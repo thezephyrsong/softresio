@@ -252,6 +252,7 @@ export const CreateSr = (
           hardReserves={raid.hardReserves}
           sameItemLimit={raid.allowDuplicateSr ? raid.srCount : 1}
           itemPickerOpen={itemPickerOpen}
+          localPicker={!!targetUser}
         />
         <Button
           disabled={(raid.locked && !targetUser) || !selectedClass ||

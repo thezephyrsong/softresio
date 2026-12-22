@@ -6,6 +6,7 @@ import { ItemPicker } from "./item-picker.tsx"
 import { SelectableItem } from "./item.tsx"
 import { nothingItem } from "./mock-item.ts"
 import { useNavigate } from "react-router"
+import { useState } from "react"
 
 export const ItemSelect = (
   {
@@ -21,6 +22,7 @@ export const ItemSelect = (
     sameItemLimit,
     itemPickerOpen,
     withAsterisk,
+    localPicker = false,
   }: {
     value: number[]
     label: string
@@ -34,9 +36,13 @@ export const ItemSelect = (
     sameItemLimit: number
     itemPickerOpen: boolean
     withAsterisk: boolean
+    // open the picker without changing the page address, for forms inside a pop-up
+    localPicker?: boolean
   },
 ) => {
   const navigate = useNavigate()
+  const [localOpen, setLocalOpen] = useState(false)
+  const openPicker = () => localPicker ? setLocalOpen(true) : navigate("items")
   return (
     <Stack gap={0}>
       <Group mb={3} p={0} gap={3}>
@@ -64,7 +70,7 @@ export const ItemSelect = (
               onRightSectionClick={() => {
                 onChange(removeOne((e) => e == itemId, value))
               }}
-              onClick={() => navigate("items")}
+              onClick={openPicker}
               deleteMode
               hideChance
               user={user}
@@ -79,7 +85,7 @@ export const ItemSelect = (
                 key={i}
                 fullWidth
                 h={36}
-                onClick={() => navigate("items")}
+                onClick={openPicker}
                 variant="default"
               >
                 {itemLimit
@@ -106,7 +112,9 @@ export const ItemSelect = (
         selectMode
         hardReserves={hardReserves}
         sameItemLimit={sameItemLimit}
-        itemPickerOpen={itemPickerOpen}
+        itemPickerOpen={localPicker ? localOpen : itemPickerOpen}
+        onClose={localPicker ? () => setLocalOpen(false) : undefined}
+        zIndex={localPicker ? 400 : undefined}
       />
     </Stack>
   )
